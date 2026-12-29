@@ -23,15 +23,17 @@ discovered_date: "2026-12-29"
 viewer: table
 viewer_data:
   table:
-    columns: ["Publication", "Participants", "Result reported"]
+    columns: ["Published", "Source", "Newspaper excerpt"]
     rows:
-      - ["18 Mar 1909", "Hamilton and McGregor", "None seen"]
-      - ["25 Jun 1929", "Hamilton and McGregor", "One seen in 1912"]
-      - ["6 Jul 1929, first trip", "McGregor and companion", "Call heard"]
-      - ["6 Jul 1929, second trip", "Hamilton and McGregor’s party", "Neither seen nor heard by searchers"]
+      - ["18 Mar 1909", "Hamilton, New Zealand Times", "“none were seen”"]
+      - ["25 Jun 1929", "Wanganui Chronicle", "“it is known that one bird was seen”"]
+      - ["6 Jul 1929", "McGregor, first trip", "“we both distinctly heard the call of the huia”"]
+      - ["6 Jul 1929", "McGregor, second trip", "“We saw nor heard none of them”"]
     mark: [2]
-    caption: "Publication dates are not observation dates. The last two rows are from one recollection."
-images: {cutout: null, figure: null, before: null, after: null}
+    caption: "The highlighted claim concerns 1912. Both July excerpts come from McGregor’s account in the Wanganui Chronicle. Hamilton joined only the second trip."
+images:
+  cutout: "findings/assets/huia-expedition-accounts-1929-001/three-huia.webp"
+  cutout_label: "Three Huia, J. G. Keulemans, c. 1900. Museum of New Zealand Te Papa Tongarewa. Public domain."
 coords: {lat_deg: null, lon_deg: null, uncertainty_m: null}
 observed_dates: []
 identifiers: [NZTIM19090318.2.75, WC19290625.2.29, WC19290706.2.104]
@@ -45,10 +47,10 @@ credit:
   measured_by: "Not applicable"
   found_by: "AI-assisted archival comparison, pending independent review"
 data:
-  source: "National Library of New Zealand, Papers Past, New Zealand Times and Wanganui Chronicle"
+  source: "New Zealand Times and Wanganui Chronicle via Papers Past, National Library of New Zealand. John Gerrard Keulemans, Three Huia, c. 1900, Museum of New Zealand Te Papa Tongarewa, via Wikimedia Commons."
   release: "1909 and 1929 issues examined 2026-12-29"
-  license: "Linked sources only. Rights remain with the respective holders; no facsimiles embedded."
-  usage_rules: "Consult each item’s reuse notice before reproducing images."
+  license: "Public-domain painting and faithful reproduction. Short newspaper quotations for historical criticism; no newspaper scans reproduced."
+  usage_rules: "Painting resized and converted to WebP. Newspaper rights remain with the respective holders."
 known_check:
   date: "2026-12-29"
   sources:
@@ -68,7 +70,7 @@ The [Wanganui Chronicle, 25 June 1929, p. 6](https://paperspast.natlib.govt.nz/n
 
 ## Introduction
 
-The 1912 statement appears as background to a separate report of nesting near Mangaweka. It names both men but cites no diary, letter or interview for the sighting. The question is whether the documented joint expedition supports that statement.
+The 1912 statement appears as background to a separate report of nesting near Mangaweka. It names both men but cites no diary, letter or interview for the sighting. The illustration, [Three Huia by John Gerrard Keulemans](https://commons.wikimedia.org/wiki/File:J._G._Keulemans_-_Three_Huia_%28Heteralocha_acutirostris%29_-_Google_Art_Project.jpg), predates the searches and does not depict an encounter reported here.
 
 ## Methods
 

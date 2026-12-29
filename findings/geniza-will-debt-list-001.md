@@ -26,7 +26,7 @@ human_remains: false
 exposes_living_people: false
 discoverer: "Joshua Wolk (@WoshuaJolk)"
 discovered_date: "2026-12-28"
-viewer: data-plot
+viewer: figure
 images:
   cutout: null
   cutout_label: null
@@ -35,8 +35,8 @@ images:
   after: null
   after_label: null
   width_m: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/geniza-will-debt-list-001/debts-compared.webp"
+  figure_caption: "The debts in each document, side by side. This is a diagram, not a photograph. Amounts are in gold dinars unless marked silver (dirhams). Struck-out numbers were corrected in the list."
 coords:
   lat_deg: null
   lon_deg: null
@@ -58,16 +58,7 @@ summary_rows:
     value: "One debtor's name differs"
   - label: "Specialist review"
     value: "None yet"
-viewer_data:
-  plot:
-    title: "Amounts in the list and in the will"
-    x_label: "Entry number in the list"
-    y_label: "Amount (dinars; silver dirhams for entries 6 and 7)"
-    series:
-      - label: "Debt list, after corrections"
-        points: [[1, 26], [2, 14], [3, 6], [4, 28], [5, 8], [6, 80], [7, 60], [8, 40], [9, 76], [10, 3], [11, 3]]
-      - label: "Will, where confirmed in the photograph"
-        points: [[2, 14], [4, 28], [5, 8], [7, 60], [9, 76]]
+viewer_data: {}
 reproduce:
   command: "python3 findings/code/geniza-will-debt-list-001/check_match.py PGP_TEXT_DIR PGP_METADATA_DIR"
   files:

@@ -35,8 +35,8 @@ images:
   after: null
   after_label: null
   width_m: null
-  figure: "findings/assets/geniza-will-debt-list-001/debts-compared.webp"
-  figure_caption: "The debts in each document, side by side. This is a diagram, not a photograph. Amounts are in gold dinars unless marked silver (dirhams). Struck-out numbers were corrected in the list."
+  figure: "findings/assets/geniza-will-debt-list-001/manuscripts.webp"
+  figure_caption: "The fronts of the debt list (left) and the torn will (right), not to the same scale. Photographs: Cambridge University Library, T-S NS 325.8 and T-S NS J347. Shown with permission and not covered by this entry's license."
 coords:
   lat_deg: null
   lon_deg: null
@@ -75,10 +75,10 @@ credit:
   measured_by: "Claude (Anthropic AI model), from the transcriptions and Cambridge's online photographs"
   found_by: "Claude (Anthropic AI model), working for Joshua Wolk"
 data:
-  source: "Princeton Geniza Project transcriptions and catalogue; Cambridge University Digital Library photographs (viewed, not reproduced)"
+  source: "Princeton Geniza Project transcriptions and catalogue; Cambridge University Digital Library photographs"
   release: "2026-12-28"
-  license: "Princeton Geniza Project data: CC BY-NC 4.0. Cambridge photographs: fair use and fair dealing only, with permission needed to show them on the public web, so they are linked and not included"
-  usage_rules: "Only facts and short credited quotations are given here. Follow the links for the full texts and photographs"
+  license: "Princeton Geniza Project data: CC BY-NC 4.0. Cambridge photographs: rights rest with Cambridge University Library, shown with permission as confirmed by the submitter, and not covered by this entry's CC BY 4.0 license"
+  usage_rules: "To reuse the photographs, contact Cambridge University Library. Otherwise only facts and short credited quotations are given here. Follow the links for the full texts and photographs"
 known_check:
   date: "2026-12-28"
   sources:
@@ -98,13 +98,15 @@ A list of debts from medieval Cairo was catalogued with a note that the will it 
 ## Introduction
 Both papers come from the Cairo Geniza, a synagogue store of worn-out writings, and are in Judaeo-Arabic (Arabic in Hebrew letters). [T-S NS 325.8](https://geniza.princeton.edu/en/documents/4287/) is an undated list of 11 debts owed to Abū l-Baqāʾ. The catalogue says it once accompanied his will. [T-S NS J347](https://geniza.princeton.edu/en/documents/4321/) is the left half of a will made in Fustat (Old Cairo).
 
-Cambridge University Library has photographs of [the debt list](https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00325-00008/1) and [the will](https://cudl.lib.cam.ac.uk/view/MS-TS-NS-J-00347/1). Rights in the photographs rest with the library, and this entry's license does not cover them. The transcriptions and catalogue descriptions come from the Princeton Geniza Project (CC BY-NC 4.0).
+Cambridge University Library has larger photographs of [the debt list](https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00325-00008/1) and [the will](https://cudl.lib.cam.ac.uk/view/MS-TS-NS-J-00347/1). Rights in the photographs rest with the library, and this entry's license does not cover them. The transcriptions and catalogue descriptions come from the Princeton Geniza Project (CC BY-NC 4.0).
 
 ## Methods
 An AI model searched 7,906 transcribed Geniza documents for pairs that share rare names, then compared this pair entry by entry. The name search was designed after a broader phrase search returned mostly standard formulas. As a control, the same search was run on text with its words shuffled.
 
 ## Results
 The search gave 105 pairs that the catalogue does not link, and this one ranked 22nd. Five shuffled runs gave 0 to 2. We chose it by reading the candidates, not by its rank. Two full names, Sayyid al-Ahl al-Qāhirī and Makārim al-Maḥallī, occur in only these two of the transcribed documents.
+
+![Diagram: the debts in each document, side by side. Amounts are in gold dinars unless marked silver (dirhams). Struck-out numbers were corrected in the list.](findings/assets/geniza-will-debt-list-001/debts-compared.webp)
 
 | List entry | List | Will (lines 15–19) |
 |---|---|---|

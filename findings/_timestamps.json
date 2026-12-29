@@ -8,6 +8,10 @@
       "at": "2026-12-29T00:30:02Z",
       "sha": "e8ab480"
     },
+    "huia-expedition-accounts-1929-001": {
+      "at": "2026-12-29T18:17:34Z",
+      "sha": "a78502d"
+    },
     "lincoln-late-order-1865-001": {
       "at": "2026-12-29T17:21:22Z",
       "sha": "c82b8f2"
@@ -30,6 +34,7 @@
     "8": "/telegraph-insider-trading-1865-001",
     "9": "/lincoln-late-order-1865-001",
     "10": "/butler-wedding-telegram-1864-001",
-    "11": "/butler-wedding-telegram-1864-001"
+    "11": "/butler-wedding-telegram-1864-001",
+    "12": "/huia-expedition-accounts-1929-001"
   }
 }

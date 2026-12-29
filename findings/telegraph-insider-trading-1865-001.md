@@ -1,8 +1,8 @@
 ---
 id: telegraph-insider-trading-1865-001
-name: "Eckert's operators, 1865"
+name: "Coded telegrams, February to July 1865"
 batch_count: null
-short_description: "Coded 1865 telegrams show the Union's telegraph chief suspected operators of leaking news to speculators"
+short_description: "The telegraph chief who suspected Civil War insider trading"
 claim: "Read together, five entries in the Eckert ledgers from February to July 1865 trace a hidden worry about insider trading on the US Military Telegraph: a gold order held for approval, a suspected daily leak from Grant's base at City Point, and bribed operators across the South. Candidate link between them. One of the five had already been decoded online."
 claim_type: new reading
 kind: new-reading
@@ -37,6 +37,10 @@ images:
   after_label: null
   width_m: null
   figures:
+    - label: "Telegraph operators"
+      detail: "Union army headquarters, Petersburg, August 1864"
+      src: "findings/assets/telegraph-insider-trading-1865-001/operators.webp"
+      large: "findings/assets/telegraph-insider-trading-1865-001/operators-large.webp"
     - label: "Gold order"
       detail: "Fort Monroe, 20 February 1865"
       src: "findings/assets/telegraph-insider-trading-1865-001/gold-order.webp"
@@ -53,7 +57,7 @@ images:
       detail: "Washington, 14 July 1865"
       src: "findings/assets/telegraph-insider-trading-1865-001/order.webp"
       large: "findings/assets/telegraph-insider-trading-1865-001/order-large.webp"
-  figure_caption: "Thomas T. Eckert Papers, mssEC 25 pages 366 and 384, mssEC 12 page 310 and mssEC 19 page 363, The Huntington Library, San Marino, California. Cropped."
+  figure_caption: "Photo of operators: Library of Congress, Prints and Photographs Division, LC-DIG-cwpb-03988. It shows the kind of men who did this work. Nothing links the men pictured to the leaks. Telegrams: Thomas T. Eckert Papers, mssEC 25 pages 366 and 384, mssEC 12 page 310 and mssEC 19 page 363, The Huntington Library, San Marino, California. Cropped."
 coords:
   lat_deg: null
   lon_deg: null
@@ -135,7 +139,7 @@ data:
   source: "Thomas T. Eckert Papers, The Huntington Library, San Marino, California, 2026-12-29"
   release: ""
   license: "1865 military telegraph records, out of copyright. The library says that in most cases it owns no copyright in its holdings and can neither grant nor deny permission to publish."
-  usage_rules: "Credit the Thomas T. Eckert Papers, The Huntington Library, San Marino, California"
+  usage_rules: "Credit the Thomas T. Eckert Papers, The Huntington Library, San Marino, California. The photo is from the Library of Congress, Prints and Photographs Division, no known restrictions on publication"
 known_check:
   date: "2026-12-29"
   sources:

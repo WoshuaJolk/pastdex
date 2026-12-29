@@ -1,8 +1,8 @@
 ---
 id: butler-wedding-telegram-1864-001
-name: "Eckert Papers mssEC 25, p. 105"
+name: "General Butler's telegram, 3 May 1864"
 batch_count: null
-short_description: "A coded 1864 'wedding invitation' from a Union general seems to announce the invasion he launched the next night"
+short_description: "The Civil War 'wedding invitation' that may have meant invasion"
 claim: "A telegram of 3 May 1864 from Gen. Benjamin Butler to Assistant Navy Secretary Gustavus Fox, kept in two copies in the Fort Monroe cipher ledger, invites him to a 'party of pleasure' and 'marriage' on Wednesday evening. Butler had orders to launch the Bermuda Hundred expedition that same evening. Candidate reading of the invitation as notice of the sailing."
 claim_type: new reading
 kind: new-reading
@@ -37,6 +37,10 @@ images:
   after_label: null
   width_m: null
   figures:
+    - label: "General Butler"
+      detail: "At a field camp, between 1861 and 1865"
+      src: "findings/assets/butler-wedding-telegram-1864-001/butler.webp"
+      large: "findings/assets/butler-wedding-telegram-1864-001/butler-large.webp"
     - label: "Nearly plain copy"
       detail: "Yorktown to Fort Monroe, 3 May 1864"
       src: "findings/assets/butler-wedding-telegram-1864-001/first-copy.webp"
@@ -45,7 +49,7 @@ images:
       detail: "Fort Monroe to Washington, 3 May 1864"
       src: "findings/assets/butler-wedding-telegram-1864-001/coded-copy.webp"
       large: "findings/assets/butler-wedding-telegram-1864-001/coded-copy-large.webp"
-  figure_caption: "Thomas T. Eckert Papers, mssEC 25, page 105, The Huntington Library, San Marino, California. Cropped. Not to the same scale."
+  figure_caption: "Photo of Butler: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-35233. Telegrams: Thomas T. Eckert Papers, mssEC 25, page 105, The Huntington Library, San Marino, California. Cropped. Not to the same scale."
 coords:
   lat_deg: null
   lon_deg: null
@@ -130,7 +134,7 @@ data:
   source: "Thomas T. Eckert Papers, The Huntington Library, San Marino, California, 2026-12-28"
   release: ""
   license: "1864 military telegraph record, out of copyright. The library says that in most cases it owns no copyright in its holdings and can neither grant nor deny permission to publish."
-  usage_rules: "Credit the Thomas T. Eckert Papers, mssEC 25, The Huntington Library, San Marino, California"
+  usage_rules: "Credit the Thomas T. Eckert Papers, mssEC 25, The Huntington Library, San Marino, California. The photo is from the Library of Congress, Prints and Photographs Division, no known restrictions on publication"
 known_check:
   date: "2026-12-28"
   sources:

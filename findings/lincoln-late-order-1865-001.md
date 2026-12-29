@@ -1,8 +1,8 @@
 ---
 id: lincoln-late-order-1865-001
-name: "Lincoln's late order, 1865"
+name: "Coded telegram to Grant, 9 April 1865"
 batch_count: null
-short_description: "Decoded: Lincoln ordered Grant to offer Lee no better terms, hours after Lee had already surrendered"
+short_description: "Lincoln's order to Grant came hours after Lee surrendered"
 claim: "A coded telegram of 8 p.m. on 9 April 1865 passes on an order from Lincoln: give Lee no terms better than those already offered, and push until they are met. Lee had surrendered that afternoon. We found no earlier decoding or printing."
 claim_type: new reading
 kind: new-reading
@@ -37,6 +37,10 @@ images:
   after_label: null
   width_m: null
   figures:
+    - label: "Abraham Lincoln"
+      detail: "Portrait by Alexander Gardner, published 1865"
+      src: "findings/assets/lincoln-late-order-1865-001/lincoln.webp"
+      large: "findings/assets/lincoln-late-order-1865-001/lincoln-large.webp"
     - label: "Telegram"
       detail: "Washington to Grant, 9 April 1865, 8 p.m."
       src: "findings/assets/lincoln-late-order-1865-001/telegram.webp"
@@ -49,7 +53,7 @@ images:
       detail: "Jaunt and Javelin both mean Lee"
       src: "findings/assets/lincoln-late-order-1865-001/lee.webp"
       large: "findings/assets/lincoln-late-order-1865-001/lee-large.webp"
-  figure_caption: "Thomas T. Eckert Papers, mssEC 18 page 322 and mssEC 47 pages 13 and 17, The Huntington Library, San Marino, California. Cropped."
+  figure_caption: "Portrait: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-19217. Telegram and codebook: Thomas T. Eckert Papers, mssEC 18 page 322 and mssEC 47 pages 13 and 17, The Huntington Library, San Marino, California. Cropped."
 coords:
   lat_deg: null
   lon_deg: null
@@ -123,7 +127,7 @@ data:
   source: "Thomas T. Eckert Papers, The Huntington Library, San Marino, California, 2026-12-29"
   release: ""
   license: "1865 military telegraph records, out of copyright. The library says that in most cases it owns no copyright in its holdings and can neither grant nor deny permission to publish."
-  usage_rules: "Credit the Thomas T. Eckert Papers, The Huntington Library, San Marino, California"
+  usage_rules: "Credit the Thomas T. Eckert Papers, The Huntington Library, San Marino, California. The photo is from the Library of Congress, Prints and Photographs Division, no known restrictions on publication"
 known_check:
   date: "2026-12-29"
   sources:

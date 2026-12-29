@@ -37,10 +37,10 @@ images:
   after_label: null
   width_m: null
   figures:
-    - label: "Telegraph operators"
-      detail: "Union army headquarters, Petersburg, August 1864"
-      src: "findings/assets/telegraph-insider-trading-1865-001/operators.webp"
-      large: "findings/assets/telegraph-insider-trading-1865-001/operators-large.webp"
+    - label: "Operators and the gold order"
+      detail: "Photo, August 1864. Telegram detail, 20 February 1865"
+      src: "findings/assets/telegraph-insider-trading-1865-001/lead.webp"
+      large: "findings/assets/telegraph-insider-trading-1865-001/lead-large.webp"
     - label: "Gold order"
       detail: "Fort Monroe, 20 February 1865"
       src: "findings/assets/telegraph-insider-trading-1865-001/gold-order.webp"
@@ -57,7 +57,7 @@ images:
       detail: "Washington, 14 July 1865"
       src: "findings/assets/telegraph-insider-trading-1865-001/order.webp"
       large: "findings/assets/telegraph-insider-trading-1865-001/order-large.webp"
-  figure_caption: "Photo of operators: Library of Congress, Prints and Photographs Division, LC-DIG-cwpb-03988. It shows the kind of men who did this work. Nothing links the men pictured to the leaks. Telegrams: Thomas T. Eckert Papers, mssEC 25 pages 366 and 384, mssEC 12 page 310 and mssEC 19 page 363, The Huntington Library, San Marino, California. Cropped."
+  figure_caption: "First picture: a photo set above a detail of the gold order, with the ink darkened so it reads at small size. Photo of operators: Library of Congress, Prints and Photographs Division, LC-DIG-cwpb-03988. It shows the kind of men who did this work. Nothing links the men pictured to the leaks. Telegrams: Thomas T. Eckert Papers, mssEC 25 pages 366 and 384, mssEC 12 page 310 and mssEC 19 page 363, The Huntington Library, San Marino, California. Cropped."
 coords:
   lat_deg: null
   lon_deg: null

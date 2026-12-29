@@ -37,10 +37,10 @@ images:
   after_label: null
   width_m: null
   figures:
-    - label: "General Butler"
-      detail: "At a field camp, between 1861 and 1865"
-      src: "findings/assets/butler-wedding-telegram-1864-001/butler.webp"
-      large: "findings/assets/butler-wedding-telegram-1864-001/butler-large.webp"
+    - label: "Butler and his invitation"
+      detail: "Photo, 1861-1865. Telegram detail, 3 May 1864"
+      src: "findings/assets/butler-wedding-telegram-1864-001/lead.webp"
+      large: "findings/assets/butler-wedding-telegram-1864-001/lead-large.webp"
     - label: "Nearly plain copy"
       detail: "Yorktown to Fort Monroe, 3 May 1864"
       src: "findings/assets/butler-wedding-telegram-1864-001/first-copy.webp"
@@ -49,7 +49,7 @@ images:
       detail: "Fort Monroe to Washington, 3 May 1864"
       src: "findings/assets/butler-wedding-telegram-1864-001/coded-copy.webp"
       large: "findings/assets/butler-wedding-telegram-1864-001/coded-copy-large.webp"
-  figure_caption: "Photo of Butler: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-35233. Telegrams: Thomas T. Eckert Papers, mssEC 25, page 105, The Huntington Library, San Marino, California. Cropped. Not to the same scale."
+  figure_caption: "First picture: a photo set beside a detail of the nearly plain copy, with the ink darkened so it reads at small size. Photo of Butler: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-35233. Telegrams: Thomas T. Eckert Papers, mssEC 25, page 105, The Huntington Library, San Marino, California. Cropped. Not to the same scale."
 coords:
   lat_deg: null
   lon_deg: null

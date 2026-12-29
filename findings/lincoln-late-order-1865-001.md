@@ -37,10 +37,10 @@ images:
   after_label: null
   width_m: null
   figures:
-    - label: "Abraham Lincoln"
-      detail: "Portrait by Alexander Gardner, published 1865"
-      src: "findings/assets/lincoln-late-order-1865-001/lincoln.webp"
-      large: "findings/assets/lincoln-late-order-1865-001/lincoln-large.webp"
+    - label: "Lincoln and his order"
+      detail: "Portrait, published 1865. Telegram detail, 9 April 1865"
+      src: "findings/assets/lincoln-late-order-1865-001/lead.webp"
+      large: "findings/assets/lincoln-late-order-1865-001/lead-large.webp"
     - label: "Telegram"
       detail: "Washington to Grant, 9 April 1865, 8 p.m."
       src: "findings/assets/lincoln-late-order-1865-001/telegram.webp"
@@ -53,7 +53,7 @@ images:
       detail: "Jaunt and Javelin both mean Lee"
       src: "findings/assets/lincoln-late-order-1865-001/lee.webp"
       large: "findings/assets/lincoln-late-order-1865-001/lee-large.webp"
-  figure_caption: "Portrait: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-19217. Telegram and codebook: Thomas T. Eckert Papers, mssEC 18 page 322 and mssEC 47 pages 13 and 17, The Huntington Library, San Marino, California. Cropped."
+  figure_caption: "First picture: a portrait set beside a detail of the telegram, with the ink darkened so it reads at small size. Portrait: Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-19217. Telegram and codebook: Thomas T. Eckert Papers, mssEC 18 page 322 and mssEC 47 pages 13 and 17, The Huntington Library, San Marino, California. Cropped."
 coords:
   lat_deg: null
   lon_deg: null

@@ -2,7 +2,7 @@
 id: huia-expedition-accounts-1929-001
 name: "Hamilton and McGregor’s huia searches"
 batch_count: null
-short_description: "A newspaper claimed two men saw a huia in 1912. Their documented joint search found none."
+short_description: "Did the huia survive five years longer than previously thought?"
 claim: "The Wanganui Chronicle’s 1912 sighting claim cannot be supported by the documented joint Aorangi search. Hamilton reported no sighting in 1909, and McGregor placed a reported call on a different outing."
 claim_type: correction
 kind: document-match
@@ -66,11 +66,15 @@ community_contact: null
 
 ## Plain-language summary
 
-The [Wanganui Chronicle, 25 June 1929, p. 6](https://paperspast.natlib.govt.nz/newspapers/WC19290625.2.29) told readers that museum director Augustus Hamilton and Gregor McGregor had seen a huia together in 1912. Eleven days later, the same paper published [McGregor’s account of two trips](https://paperspast.natlib.govt.nz/newspapers/WC19290706.2.104): he reported hearing a call on the first and finding no huia on the trip with Hamilton.
+The [last widely accepted sighting of the huia](https://www.nzbirdsonline.org.nz/species/huia) was in 1907. But a [newspaper reported](https://paperspast.natlib.govt.nz/newspapers/WC19290625.2.29) that two researchers had seen the now-extinct bird alive in 1912.
+
+We tracked down their original accounts. [One described hearing a call](https://paperspast.natlib.govt.nz/newspapers/WC19290706.2.104). Neither confirmed seeing the bird on [their joint expedition](https://paperspast.natlib.govt.nz/newspapers/NZTIM19090318.2.75).
 
 ## Introduction
 
-The 1912 statement appears as background to a separate report of nesting near Mangaweka. It names both men but cites no diary, letter or interview for the sighting. The illustration, [Three Huia by John Gerrard Keulemans](https://commons.wikimedia.org/wiki/File:J._G._Keulemans_-_Three_Huia_%28Heteralocha_acutirostris%29_-_Google_Art_Project.jpg), predates the searches and does not depict an encounter reported here.
+For extinct species, the difference between a sighting and a secondhand story can mean years of uncertainty about when the last individuals disappeared. This finding calls into question one piece of evidence that the huia survived beyond 1907.
+
+The [Wanganui Chronicle, 25 June 1929, p. 6](https://paperspast.natlib.govt.nz/newspapers/WC19290625.2.29) names museum director Augustus Hamilton and Gregor McGregor but cites no diary, letter or interview for the sighting. The illustration, [Three Huia by John Gerrard Keulemans](https://commons.wikimedia.org/wiki/File:J._G._Keulemans_-_Three_Huia_%28Heteralocha_acutirostris%29_-_Google_Art_Project.jpg), predates the searches and does not depict an encounter reported here.
 
 ## Methods
 

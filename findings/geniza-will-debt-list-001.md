@@ -50,6 +50,10 @@ identifiers:
 summary_rows:
   - label: "Held by"
     value: "Cambridge University Library"
+  - label: "Photo rights"
+    value: "Cambridge University Library"
+  - label: "Transcriptions"
+    value: "S. D. Goitein, Princeton Geniza Project"
   - label: "Entries that line up"
     value: "8 of 11, in the same order"
   - label: "Amounts that agree"
@@ -94,7 +98,7 @@ A list of debts from medieval Cairo was catalogued with a note that the will it 
 ## Introduction
 Both papers come from the Cairo Geniza, a synagogue store of worn-out writings, and are in Judaeo-Arabic (Arabic in Hebrew letters). [T-S NS 325.8](https://geniza.princeton.edu/en/documents/4287/) is an undated list of 11 debts owed to Abū l-Baqāʾ. The catalogue says it once accompanied his will. [T-S NS J347](https://geniza.princeton.edu/en/documents/4321/) is the left half of a will made in Fustat (Old Cairo).
 
-Cambridge University Library has photographs of [the debt list](https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00325-00008/1) and [the will](https://cudl.lib.cam.ac.uk/view/MS-TS-NS-J-00347/1).
+Cambridge University Library has photographs of [the debt list](https://cudl.lib.cam.ac.uk/view/MS-TS-NS-00325-00008/1) and [the will](https://cudl.lib.cam.ac.uk/view/MS-TS-NS-J-00347/1). Rights in the photographs rest with the library, and this entry's license does not cover them. The transcriptions and catalogue descriptions come from the Princeton Geniza Project (CC BY-NC 4.0).
 
 ## Methods
 An AI model searched 7,906 transcribed Geniza documents for pairs that share rare names, then compared this pair entry by entry. The name search was designed after a broader phrase search returned mostly standard formulas. As a control, the same search was run on text with its words shuffled.

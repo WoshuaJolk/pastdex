@@ -36,7 +36,7 @@ images:
   after_label: null
   width_m: null
   figure: "findings/assets/geniza-will-debt-list-001/manuscripts.webp"
-  figure_caption: "The fronts of the debt list (left) and the torn will (right), not to the same scale. Photographs: Cambridge University Library, T-S NS 325.8 and T-S NS J347. Shown with permission and not covered by this entry's license."
+  figure_caption: "Photos: Cambridge University Library. Shown with permission, not covered by this entry's license. Not to the same scale."
 coords:
   lat_deg: null
   lon_deg: null

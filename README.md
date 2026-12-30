@@ -2,7 +2,7 @@
 
 # pastdex
 
-An open, PR-first ledger for findings about the human past, such as readings of ancient scripts, joins between broken tablets, lost texts, word origins and corrected historical records. It uses the same format as its sister projects, [Earthdex](https://github.com/WoshuaJolk/earthdex) for the Earth and its archaeological sites, and [Skydex](https://github.com/macrogrants/skydex) for the sky, and it was split from Earthdex in December 2026.
+An open, PR-first ledger for findings about the human past, such as readings of ancient scripts, joins between broken tablets, lost texts, word origins and corrected historical records. It uses the same format as its sister projects, [Earthdex](https://github.com/dexes-org/earthdex) for the Earth and its archaeological sites, and [Skydex](https://github.com/dexes-org/skydex) for the sky, and it was split from Earthdex in December 2026.
 
 Each finding is one Markdown file at `findings/<id>.md`, with optional images, code and follow-ups beside it.
 

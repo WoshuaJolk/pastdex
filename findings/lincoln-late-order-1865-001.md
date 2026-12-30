@@ -129,20 +129,21 @@ data:
   license: "1865 military telegraph records, out of copyright. The library says that in most cases it owns no copyright in its holdings and can neither grant nor deny permission to publish."
   usage_rules: "Credit the Thomas T. Eckert Papers, The Huntington Library, San Marino, California. The photo is from the Library of Congress, Prints and Photographs Division, no known restrictions on publication"
 known_check:
-  date: "2026-12-29"
+  date: "2026-12-30"
   sources:
     - "Read as full machine text: Official Records I, vol. 46, part 3; Lincoln's Collected Works, vol. 8; Lincoln Day by Day, vol. 3; Bates; Plum; Nicolay and Hay, vol. 10; Badeau, vol. 3; Flower and Gorham on Stanton"
     - "Searched by phrase in the Internet Archive: Papers of Ulysses S. Grant, vol. 14, which prints Stanton's telegrams to Grant of 1, 9:30 and 11 p.m. that day but not this one; Thomas and Hyman's Stanton; Varon's Appomattox; Calkins's Appomattox Campaign"
+    - "Searched by phrase, 30 December: the diary of telegraph operator David Homer Bates (The Telegraph Goes to War, 2003), which records the surrender on 9 April; and Stahr's Stanton in Google Books, which shows only parts of the book. Neither search found this order"
     - "cyphersolver, cipher-lab and undeciphered.ca: the last decoded the entries above and below this one, but not this one"
     - "Searched by hand in a browser: Google Books and HathiTrust full text for 'more favorable than you offered', and Google Books for 'President has just reached here' with Grant and Lee. No exact match in either"
     - "Decoding the Civil War volunteer boards, web searches, OpenAlex, Pastdex"
-  result: "No earlier decoding, printing or discussion found. Google Books and HathiTrust do not hold every book, and some may word it differently. Not checked: the page images of the Grant volume, the Stanton lives by Stahr and Marvel and Marvel's Appomattox books as books in hand, Stanton's papers at the Library of Congress, and National Archives telegram copies."
+  result: "No earlier decoding, printing or discussion found. Google Books and HathiTrust do not hold every book, and some may word it differently. Not checked: the page images of the Grant volume, the full text of Stahr's Stanton, Marvel's life of Stanton and Appomattox books, Trudeau's Lincoln's Greatest Journey, Stanton's papers at the Library of Congress, and National Archives telegram copies."
 reported_to: "not yet"
 community_contact: null
 ---
 
 ## Plain-language summary
-On the evening Lee's surrender ended the main fight of the American Civil War, Lincoln sent Grant an order: do not offer Lee anything better. Lee had surrendered hours earlier. Washington did not know yet.
+On the evening Lee's surrender ended the main fight of the American Civil War, Lincoln sent Grant an order: do not offer Lee anything better. Lee had surrendered hours earlier. Washington apparently did not know yet.
 
 ## Introduction
 Lincoln spent 9 April 1865 on a steamer coming home from the front. That morning Grant had telegraphed his letters to and from Lee to Edwin Stanton, the Secretary of War. In them Grant asked for one thing: Lee's men must not fight again until exchanged.
@@ -158,7 +159,9 @@ The message says "The College has just reached here" and "give Jaunt no terms mo
 It is timed 8 p.m., twice: in figures and in code. Grant had reported the surrender at 4:30 p.m. At 9 p.m. Stanton told New York that the news had "just" come in.
 
 ## Discussion
-This shows what Lincoln wanted on Lee's terms before knowing the war's biggest army had given up: Grant's offer, and not a step beyond it.
+This shows what Lincoln wanted on Lee's terms, apparently before he knew Lee had given up: Grant's offer, and not a step beyond it.
+
+The telegram conflicts with a published memory. Lincoln's bodyguard, William H. Crook, wrote in 1907 that they heard of the surrender in the street that evening, driving home from the wharf. We trust the telegram more: it was written that night, and Crook wrote 42 years later.
 
 Grant had by then written more into the terms. Officers kept their side-arms and horses, and every man could go home, "not to be disturbed by United States authority". In June, Grant used the terms to argue that Lee could not be tried for treason. Whether those additions broke the order is a matter of opinion. Lee called the final terms "substantially the same" as the offer, and Grant later said Lincoln heartily approved of them.
 

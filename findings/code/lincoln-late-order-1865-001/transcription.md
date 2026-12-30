@@ -73,4 +73,6 @@ Phrase searches used words that any quotation of the decoded text would contain:
 | Calkins, The Appomattox Campaign | phrase search | Not found |
 | Google Books, all books | by hand: "more favorable than you offered"; "President has just reached here" Grant Lee | No exact match for either |
 | HathiTrust, full text of all items | by hand: "more favorable than you offered" | 0 results |
-| Stahr, Stanton; Marvel, Lincoln's Autocrat and Appomattox books | not searched one by one; covered only as far as Google Books and HathiTrust hold their text | Not checked directly |
+| Bates, The Telegraph Goes to War (his diary, printed 2003) | phrase search, 30 December | Not found. Records the surrender on 9 April |
+| Stahr, Stanton | phrase search in Google Books, which shows only parts of the book, 30 December | Not found. Page 411 says Lincoln returned on Sunday evening |
+| Marvel, Lincoln's Autocrat and Appomattox books; Trudeau, Lincoln's Greatest Journey | no direct text search available; covered only as far as Google Books and HathiTrust hold their text | Not checked directly |

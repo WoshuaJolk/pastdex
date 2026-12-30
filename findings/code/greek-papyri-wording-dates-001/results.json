@@ -1,0 +1,63 @@
+{
+ "texts": {
+  "greek100": 36448.0,
+  "secure": 16239.0,
+  "loose_ge_100y": 8902.0
+ },
+ "heldout": {
+  "n": 3967.0,
+  "volumes": 153.0,
+  "median": 15.5,
+  "w100": 0.95,
+  "right_century": 0.77
+ },
+ "heldout_shuffled": [
+  [
+   83.5,
+   0.36
+  ],
+  [
+   85.0,
+   0.34
+  ],
+  [
+   81.0,
+   0.36
+  ],
+  [
+   83.5,
+   0.37
+  ],
+  [
+   84.0,
+   0.37
+  ]
+ ],
+ "heldout_no_date_words": {
+  "n": 275.0,
+  "median": 25.0,
+  "right_century": 0.65
+ },
+ "loose_one_century": {
+  "n": 5634.0,
+  "ok": 0.39,
+  "no_date_words": 0.76,
+  "ok_no_date_words": 0.38,
+  "ok_with": 0.42
+ },
+ "cv": {
+  "n": 16239.0,
+  "median": 18.5,
+  "ok": 0.74,
+  "ok_loose_mix": 0.67,
+  "nodate_n": 1311.0,
+  "nodate_ok": 0.57,
+  "nodate_ok_loose_mix": 0.57,
+  "loose_nodate": 0.38
+ },
+ "drop_nodate_ci95": [
+  0.15,
+  0.19,
+  0.22
+ ]
+}

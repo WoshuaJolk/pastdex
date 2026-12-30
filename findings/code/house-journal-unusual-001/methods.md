@@ -1,0 +1,11 @@
+# Reading key
+
+The claim covers the journal sentence alone. In readings.csv each row omits the article label. Codex read both images visually. Independent human review is pending. The Library of Congress electronic text uses singular “punishment.” It agrees on the adjective. The original and its transcript are the direct comparison. Later texts have distinct editorial histories and cannot substitute for the manuscript. Printed long s is read as s.
+
+The accompanying screen includes unrelated comparisons and controls for transparency. In differences.csv, i to j and u to v are zero-based, end-exclusive token spans in the left and right texts. Words and individual punctuation count separately. Whitespace is ignored, and wrapped words in the PDFs are joined. The alignment minimizes unit-cost insertions, substitutions and deletions. An optional neighborhood score uses a 64-token local alignment with an eight-token band on either side. The score never filters a difference.
+
+The Constitution rows compare National Archives text with the Senate and the congressional Literal Print. The bor rows compare proposed articles III through XII with later editions. LOC rows compare different copies, and the New York readings are provisional visual transcriptions. Legislative differences can reflect real changes in the text. The journal rows are targeted follow-up, including nearby slips. They give no estimate of the error rate of the archive.
+
+The injection file records 100 trials per class in 64-token windows with seed 17890925. The first numeral generator selected two unchanged 11s. It alerted on 98 of 100 attempts. The included rerun forces a change at both locations. The tests measure text comparison and do not test handwriting recognition. Check the original images by eye.
+
+The June comparisons cover nine proposals in the teaching handout. June_proposals uses the University of Chicago edition. June_Founders uses an indexed copy of the historical text from Founders Online. That row in sources.csv gives the hash of the cached extract. The original web request did not return text. Neither edition is a transcription of the handwritten outline. The direct journal comparison includes the label VIII and its period in differences.csv, shifting the zero-based index to 17. The sentence in readings.csv omits both.

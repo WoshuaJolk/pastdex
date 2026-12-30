@@ -1,0 +1,574 @@
+pair,role,kind,op,i,j,u,v,left,right,before,after,band_score
+heading,known,lexical,replace,3,4,3,4,1787,1789,"June 8 ,",,6
+constitution,edition,lexical,replace,28,29,28,29,defence,defense,"Tranquility , provide for the common",", promote the general Welfare ,",125
+constitution,edition,punctuation,replace,1309,1310,1309,1310,;,:,the President of the United States,If he approve he shall sign,125
+constitution,edition,case,replace,1425,1426,1425,1426,yeas,Yeas,both Houses shall be determined by,"and Nays , and the Names",125
+constitution,edition,punctuation,replace,2253,2254,2253,2254,:,;,one State over those of another,"nor shall Vessels bound to ,",125
+constitution,edition,lexical,replace,2479,2480,2479,2480,it,its,may be absolutely necessary for executing,' s inspection Laws : and,117
+constitution,edition,lexical,delete,2480,2482,2480,2480,' s,,be absolutely necessary for executing it,inspection Laws : and the net,117
+constitution,edition,lexical,replace,2528,2529,2526,2527,Controul,Control,be subject to the Revision and,of the Congress . No State,125
+constitution,edition,punctuation,insert,2645,2645,2643,2644,,:,", be elected , as follows","Each State shall appoint , in",124
+constitution,edition,lexical,replace,2933,2934,2932,2933,Representation,Representatives,"be taken by States , the",from each State having one Vote,122
+constitution,edition,case,replace,2941,2942,2940,2941,A,a,each State having one Vote ;,quorum for this Purpose shall consist,122
+constitution,edition,punctuation,insert,3025,3025,3024,3025,,-,from them by Ballot the Vice,President . The Congress may determine,124
+constitution,edition,case,replace,3098,3099,3098,3099,Person,person,of President ; neither shall any,be eligible to that Office who,125
+constitution,edition,case,replace,3419,3420,3419,3420,grant,Grant,and he shall have Power to,Reprieves and Pardons for Offences against,125
+constitution,edition,case,replace,3711,3712,3711,3712,civil,Civil,"President , Vice President and all","Officers of the United States ,",125
+constitution,edition,case,replace,3869,3870,3869,3870,Ministers,ministers,"Cases affecting Ambassadors , other public",and Consuls ; — to all,125
+constitution,edition,punctuation,replace,3914,3915,3914,3915,",",;,State and Citizens of another State,— between Citizens of different States,122
+constitution,edition,punctuation,replace,3921,3922,3921,3922,",",;,— between Citizens of different States,— between Citizens of the same,122
+constitution,edition,case,replace,4786,4787,4786,4787,State,state,the Constitution or Laws of any,to the Contrary notwithstanding . The,125
+constitution,edition,case,replace,4887,4888,4887,4888,done,Done,States so ratifying the Same .,in Convention by the Unanimous Consent,122
+constitution,edition,lexical,replace,4919,4920,4919,4920,Independance,Independence,and Eighty seven and of the,of the United States of America,92
+constitution,edition,case,replace,4929,4930,4929,4930,witness,Witness,States of America the Twelfth In,whereof We have hereunto subscribed our,72
+bor02_avalon,edition,punctuation,insert,2,2,2,3,,-,A well,"regulated Militia , being necessary to",54
+bor02_avalon,edition,case,replace,3,4,4,5,Militia,militia,A well regulated,", being necessary to the security",54
+bor02_avalon,edition,case,replace,24,25,25,26,Arms,arms,the people to keep and bear,", shall not be infringed .",54
+bor03_avalon,edition,case,replace,1,2,1,2,Soldier,soldier,No,"shall , in time of peace",68
+bor03_avalon,edition,case,replace,19,20,19,20,Owner,owner,", without the consent of the",", nor in time of war",68
+bor04_avalon,edition,case,replace,32,33,32,33,Warrants,warrants,"not be violated , and no","shall issue , but upon probable",120
+bor04_avalon,edition,case,replace,43,44,43,44,Oath,oath,"upon probable cause , supported by","or affirmation , and particularly describing",98
+bor05_avalon,edition,case,replace,41,42,41,42,Militia,militia,"naval forces , or in the",", when in actual service in",119
+bor05_avalon,edition,case,replace,50,51,50,51,War,war,in actual service in time of,or public danger ; nor shall,119
+bor05_avalon,edition,lexical,replace,64,65,64,65,offence,offense,person be subject for the same,to be twice put in jeopardy,119
+bor05_avalon,edition,punctuation,delete,117,118,117,117,",",,property be taken for public use,without just compensation .,66
+bor06_avalon,edition,case,replace,82,83,82,83,Assistance,assistance,"favor , and to have the",of Counsel for his defence .,65
+bor06_avalon,edition,case,replace,84,85,84,85,Counsel,counsel,and to have the Assistance of,for his defence .,61
+bor06_avalon,edition,lexical,replace,87,88,87,88,defence,defense,the Assistance of Counsel for his,.,55
+bor07_nara,edition,case,replace,1,2,1,2,suits,Suits,In,"at common law , where the",113
+bor07_senate,edition,case,replace,1,2,1,2,suits,Suits,In,"at common law , where the",113
+bor07_house,edition,case,replace,1,2,1,2,suits,Suits,In,"at common law , where the",113
+bor07_avalon,edition,punctuation,delete,33,34,33,33,",",,no fact tried by a jury,shall be otherwise re - examined,92
+bor07_avalon,edition,lexical,replace,37,38,36,37,re,reexamined,"a jury , shall be otherwise",- examined in any Court of,84
+bor07_avalon,edition,lexical,delete,38,40,37,37,- examined,,"jury , shall be otherwise re",in any Court of the United,82
+bor07_avalon,edition,case,replace,42,43,39,40,Court,court,otherwise re - examined in any,"of the United States , than",74
+XII_senate,edition,lexical,replace,128,130,128,130,- -,— The,the President of the Senate ;,the President of the Senate shall,114
+XII_senate,edition,lexical,delete,130,131,130,130,the,,of the Senate ; - -,"President of the Senate shall ,",111
+XII_senate,edition,punctuation,replace,160,161,159,160,-,—,votes shall then be counted ;,- The person having the greatest,116
+XII_senate,edition,punctuation,delete,161,162,160,160,-,,shall then be counted ; -,The person having the greatest number,118
+XII_senate,edition,case,replace,167,168,165,166,number,Number,- The person having the greatest,"of votes for President , shall",118
+XII_senate,edition,punctuation,delete,292,293,290,290,[,,be necessary to a choice .,And if the House of Representatives,124
+XII_senate,edition,punctuation,replace,347,348,344,345,.,—,other constitutional disability of the President,- - ] The person having,113
+XII_senate,edition,punctuation,delete,348,351,345,345,- - ],,constitutional disability of the President .,The person having the greatest number,113
+XII_house,edition,punctuation,insert,8,8,8,9,,",",shall meet in their respective states,and vote by ballot for President,124
+XII_house,edition,lexical,replace,128,130,129,131,- -,— The,the President of the Senate ;,the President of the Senate shall,114
+XII_house,edition,lexical,delete,130,131,131,131,the,,of the Senate ; - -,"President of the Senate shall ,",111
+XII_house,edition,punctuation,replace,160,161,160,161,-,—,votes shall then be counted ;,- The person having the greatest,119
+XII_house,edition,punctuation,delete,161,162,161,161,-,,shall then be counted ; -,The person having the greatest number,121
+XII_house,edition,punctuation,delete,292,293,291,291,[,,be necessary to a choice .,And if the House of Representatives,124
+XII_house,edition,punctuation,replace,348,349,346,347,-,—,constitutional disability of the President .,- ] The person having the,117
+XII_house,edition,punctuation,delete,349,351,347,347,- ],,disability of the President . -,The person having the greatest number,117
+salary,later enactment,punctuation,delete,2,3,2,2,",",,No law,varying the compensation for the services,48
+salary,later enactment,punctuation,delete,14,15,13,13,",",,services of the Senators and Representatives,"shall take effect , until an",48
+NH01,parallel witnesses,punctuation,insert,1,1,1,2,,—,First,That it be Explicitly declared that,47
+NH01,parallel witnesses,case,replace,4,5,5,6,Explicitly,explicitly,First That it be,declared that all Powers not expressly,47
+NH01,parallel witnesses,case,replace,13,14,14,15,Delegated,delegated,all Powers not expressly & particularly,by the aforesaid Constitution are reserved,47
+NH01,parallel witnesses,punctuation,delete,26,27,27,27,",",,to the several States to be,by them Exercised . -,47
+NH01,parallel witnesses,case,replace,29,30,29,30,Exercised,exercised,"States to be , by them",. -,47
+NH01,parallel witnesses,punctuation,replace,31,32,31,32,-,—,"be , by them Exercised .",,47
+MA_NH01,legislative,punctuation,delete,1,2,1,1,",",,First,That it be explicitly declared that,39
+MA_NH01,legislative,case,replace,5,6,4,5,explicitly,Explicitly,"First , That it be",declared that all Powers not expressly,39
+MA_NH01,legislative,lexical,insert,12,12,11,13,,& particularly,declared that all Powers not expressly,delegated by the aforesaid Constitution are,39
+MA_NH01,legislative,case,replace,12,13,13,14,delegated,Delegated,declared that all Powers not expressly,by the aforesaid Constitution are reserved,39
+MA_NH01,legislative,punctuation,insert,25,25,26,27,,",",to the several States to be,by them exercised .,39
+MA_NH01,legislative,case,replace,27,28,29,30,exercised,Exercised,several States to be by them,.,39
+MA_NH01,legislative,punctuation,insert,29,29,31,32,,-,to be by them exercised .,,39
+NH02,parallel witnesses,punctuation,replace,1,2,1,2,",",—,Secondly,That there shall be one Representative,48
+NH02,parallel witnesses,case,replace,11,12,11,12,thousand,Thousand,be one Representative to every Thirty,Persons according to the Census mentioned,48
+NH02,parallel witnesses,punctuation,delete,21,22,21,21,",",,the Census mentioned in the Constitution,untill the whole number of Representatives,48
+NH02,parallel witnesses,lexical,replace,28,29,27,28,amount,amounts,untill the whole number of Representatives,to Two hundred . -,48
+NH02,parallel witnesses,case,replace,30,31,29,30,Two,two,whole number of Representatives amount to,hundred . -,48
+NH02,parallel witnesses,punctuation,replace,32,33,31,32,.,—,of Representatives amount to Two hundred,-,47
+NH02,parallel witnesses,punctuation,delete,33,34,32,32,-,,Representatives amount to Two hundred .,,45
+MA_NH02,legislative,case,replace,7,8,7,8,representative,Representative,", That there shall be one",to every thirty thousand persons according,45
+MA_NH02,legislative,case,replace,10,11,10,11,thirty,Thirty,shall be one representative to every,thousand persons according to the Census,45
+MA_NH02,legislative,case,replace,12,13,12,13,persons,Persons,one representative to every thirty thousand,according to the Census mentioned in,45
+MA_NH02,legislative,punctuation,insert,21,21,21,22,,",",the Census mentioned in the Constitution,until the whole number of the,45
+MA_NH02,legislative,lexical,replace,21,22,22,23,until,untill,the Census mentioned in the Constitution,the whole number of the Representatives,45
+MA_NH02,legislative,lexical,delete,26,27,27,27,the,,Constitution until the whole number of,Representatives amounts to Two hundred .,45
+MA_NH02,legislative,lexical,replace,28,29,28,29,amounts,amount,the whole number of the Representatives,to Two hundred .,45
+MA_NH02,legislative,punctuation,insert,33,33,33,34,,-,Representatives amounts to Two hundred .,,39
+NH03,parallel witnesses,punctuation,insert,1,1,1,2,,—,Thirdly,That Congress do not Exercise the,108
+NH03,parallel witnesses,punctuation,delete,11,12,12,12,",",,Exercise the Powers vested in them,by the fourth Section of the,108
+NH03,parallel witnesses,case,replace,34,35,34,35,Regulations,regulations,neglect or refuse to make the,"therein mentioned , or shall make",109
+NH03,parallel witnesses,case,replace,42,43,42,43,Subversive,subversive,"mentioned , or shall make regulations",of the rights of the People,107
+NH03,parallel witnesses,lexical,replace,57,59,57,59,. Nor,", nor",free and equal Representation in Congress,shall Congress in any Case make,77
+NH03,parallel witnesses,case,replace,63,64,63,64,Case,case,. Nor shall Congress in any,make regulations contrary to a free,65
+NH03,parallel witnesses,punctuation,replace,73,74,73,74,.,—,to a free and equal Representation,-,51
+NH03,parallel witnesses,punctuation,delete,74,75,74,74,-,,a free and equal Representation .,,49
+MA_NH03,legislative,punctuation,delete,1,2,1,1,",",,Thirdly,That Congress do not exercise the,80
+MA_NH03,legislative,case,replace,6,7,5,6,exercise,Exercise,"Thirdly , That Congress do not",the powers vested in them by,80
+MA_NH03,legislative,case,replace,8,9,7,8,powers,Powers,That Congress do not exercise the,vested in them by the fourth,80
+MA_NH03,legislative,punctuation,insert,12,12,11,12,,",",exercise the powers vested in them,by the fourth Section of the,80
+MA_NH03,legislative,case,replace,19,20,19,20,article,Article,the fourth Section of the first,", but in cases when a",80
+MA_NH03,legislative,case,replace,23,24,23,24,cases,Cases,"the first article , but in",when a State shall neglect or,80
+MA_NH03,legislative,case,replace,34,35,34,35,regulations,Regulations,neglect or refuse to make the,therein mentioned or shall make regulations,74
+MA_NH03,legislative,punctuation,insert,37,37,37,38,,",",to make the regulations therein mentioned,or shall make regulations subversive of,72
+MA_NH03,legislative,case,replace,41,42,42,43,subversive,Subversive,therein mentioned or shall make regulations,of the rights of the People,68
+MA_NH03,legislative,lexical,replace,51,52,52,53,&,and,of the People to a free,equal representation in Congress agreeably to,51
+MA_NH03,legislative,case,replace,53,54,54,55,representation,Representation,People to a free & equal,in Congress agreeably to the Constitution,50
+MA_NH03,legislative,lexical,insert,56,56,57,66,,. Nor shall Congress in any Case make regulations,free & equal representation in Congress,agreeably to the Constitution .,44
+MA_NH03,legislative,lexical,replace,56,57,66,67,agreeably,contrary,free & equal representation in Congress,to the Constitution .,4
+MA_NH03,legislative,lexical,insert,58,58,68,71,,a free and,equal representation in Congress agreeably to,the Constitution .,4
+MA_NH03,legislative,lexical,replace,58,60,71,73,the Constitution,equal Representation,equal representation in Congress agreeably to,.,7
+MA_NH03,legislative,punctuation,insert,61,61,74,75,,-,Congress agreeably to the Constitution .,,7
+NH04,parallel witnesses,punctuation,insert,1,1,1,2,,—,Fourthly,That Congress do not lay direct,91
+NH04,parallel witnesses,lexical,replace,17,18,18,19,and,&,"money arising from Impost , Excise",their other resources are insufficient for,91
+NH04,parallel witnesses,punctuation,delete,30,31,31,31,",",,the Publick Exigencies ; nor then,untill Congress shall have first made,91
+NH04,parallel witnesses,case,replace,38,39,38,39,Requisition,requisition,Congress shall have first made a,"upon the States , to Assess",90
+NH04,parallel witnesses,punctuation,delete,42,43,42,42,",",,made a Requisition upon the States,"to Assess , Levy , &",90
+NH04,parallel witnesses,case,replace,44,45,43,44,Assess,assess,"Requisition upon the States , to",", Levy , & pay their",90
+NH04,parallel witnesses,punctuation,delete,45,46,44,44,",",,"upon the States , to Assess","Levy , & pay their respective",90
+NH04,parallel witnesses,lexical,replace,47,48,45,46,",",and,"States , to Assess , Levy","& pay their respective proportions ,",89
+NH04,parallel witnesses,punctuation,delete,48,49,46,46,&,,", to Assess , Levy ,","pay their respective proportions , of",89
+NH04,parallel witnesses,punctuation,delete,53,54,50,50,",",,", & pay their respective proportions",of such requisitions agreeably to the,85
+NH04,parallel witnesses,lexical,replace,56,57,52,53,requisitions,requisition,"their respective proportions , of such",agreeably to the Census fixed in,83
+NH04,parallel witnesses,lexical,replace,69,70,65,66,&,and,the said Constitution in such way,manner as the Legislature of the,74
+NH04,parallel witnesses,punctuation,insert,80,80,76,77,,",",of the State shall think best,and in such Case if any,84
+NH04,parallel witnesses,lexical,replace,80,81,77,78,and,&,of the State shall think best,in such Case if any State,84
+NH04,parallel witnesses,case,replace,83,84,80,81,Case,case,shall think best and in such,"if any State shall neglect ,",83
+NH04,parallel witnesses,punctuation,delete,89,90,86,86,",",,Case if any State shall neglect,then Congress may Assess & Levy,86
+NH04,parallel witnesses,case,replace,93,94,89,90,Assess,assess,"shall neglect , then Congress may",& Levy such States proportion together,82
+NH04,parallel witnesses,lexical,insert,97,97,93,95,,State ’,Congress may Assess & Levy such,States proportion together with the Interest,74
+NH04,parallel witnesses,lexical,replace,97,98,95,96,States,s,Congress may Assess & Levy such,proportion together with the Interest thereon,71
+NH04,parallel witnesses,case,replace,102,103,100,101,Interest,interest,such States proportion together with the,thereon at the rate of six,63
+NH04,parallel witnesses,case,replace,109,110,107,108,per,Per,thereon at the rate of six,Cent per Annum from the Time,54
+NH04,parallel witnesses,lexical,insert,111,111,109,110,,pr,the rate of six per Cent,per Annum from the Time of,52
+NH04,parallel witnesses,lexical,replace,111,112,110,111,per,.,the rate of six per Cent,Annum from the Time of payment,51
+NH04,parallel witnesses,punctuation,replace,122,123,121,122,-,—,of payment prescribed in such requisition,,37
+MA_NH04,legislative,punctuation,delete,1,2,1,1,",",,Fourthly,That Congress do not lay direct,57
+MA_NH04,legislative,lexical,replace,12,13,11,12,Monies,money,lay direct Taxes but when the,arising from the Impost & Excise,57
+MA_NH04,legislative,lexical,delete,15,16,14,14,the,,but when the Monies arising from,Impost & Excise are insufficient for,57
+MA_NH04,legislative,punctuation,replace,17,18,15,16,&,",",the Monies arising from the Impost,Excise are insufficient for the publick,57
+MA_NH04,legislative,lexical,insert,19,19,17,21,,and their other resources,arising from the Impost & Excise,are insufficient for the publick exigencies,57
+MA_NH04,legislative,lexical,insert,23,23,25,26,,Publick,& Excise are insufficient for the,publick exigencies nor then until Congress,57
+MA_NH04,legislative,lexical,replace,23,25,26,28,publick exigencies,Exigencies ;,& Excise are insufficient for the,nor then until Congress shall have,57
+MA_NH04,legislative,punctuation,insert,27,27,30,31,,",",for the publick exigencies nor then,until Congress shall have first made,57
+MA_NH04,legislative,lexical,replace,27,28,31,32,until,untill,for the publick exigencies nor then,Congress shall have first made a,59
+MA_NH04,legislative,case,replace,34,35,38,39,requisition,Requisition,Congress shall have first made a,upon the States to assess levy,57
+MA_NH04,legislative,punctuation,insert,38,38,42,43,,",",made a requisition upon the States,to assess levy & pay their,63
+MA_NH04,legislative,lexical,insert,39,39,44,46,,"Assess ,",a requisition upon the States to,assess levy & pay their respective,64
+MA_NH04,legislative,lexical,replace,39,41,46,48,assess levy,"Levy ,",a requisition upon the States to,& pay their respective proportions of,68
+MA_NH04,legislative,punctuation,insert,46,46,53,54,,",",levy & pay their respective proportions,of such Requisition agreeably to the,68
+MA_NH04,legislative,lexical,replace,48,49,56,57,Requisition,requisitions,pay their respective proportions of such,agreeably to the Census fixed in,72
+MA_NH04,legislative,punctuation,delete,58,59,66,66,;,,Census fixed in the said Constitution,in such way & manner as,65
+MA_NH04,legislative,lexical,replace,69,70,76,77,States,State,manner as the Legislature of the,"shall think best , & in",62
+MA_NH04,legislative,lexical,replace,73,74,80,81,",",and,of the States shall think best,& in such case if any,58
+MA_NH04,legislative,punctuation,delete,74,75,81,81,&,,"the States shall think best ,",in such case if any State,56
+MA_NH04,legislative,case,replace,77,78,83,84,case,Case,"think best , & in such",if any State shall neglect or,52
+MA_NH04,legislative,lexical,replace,83,84,89,90,or,",",case if any State shall neglect,refuse to pay its proportion pursuant,43
+MA_NH04,legislative,lexical,delete,84,93,90,90,refuse to pay its proportion pursuant to such requisition,,if any State shall neglect or,then Congress may assess & levy,41
+MA_NH04,legislative,case,replace,96,97,93,94,assess,Assess,to such requisition then Congress may,& levy such State ' s,32
+MA_NH04,legislative,case,replace,98,99,95,96,levy,Levy,requisition then Congress may assess &,such State ' s proportion together,32
+MA_NH04,legislative,lexical,replace,100,101,97,98,State,States,Congress may assess & levy such,' s proportion together with interest,32
+MA_NH04,legislative,lexical,delete,101,103,98,98,' s,,may assess & levy such State,proportion together with interest thereon at,32
+MA_NH04,legislative,lexical,insert,106,106,101,102,,the,State ' s proportion together with,interest thereon at the rate of,32
+MA_NH04,legislative,case,replace,106,107,102,103,interest,Interest,State ' s proportion together with,thereon at the rate of Six,32
+MA_NH04,legislative,case,replace,112,113,108,109,Six,six,interest thereon at the rate of,per cent per annum from the,32
+MA_NH04,legislative,case,replace,114,115,110,111,cent,Cent,at the rate of Six per,per annum from the time of,32
+MA_NH04,legislative,case,replace,116,117,112,113,annum,Annum,rate of Six per cent per,from the time of payment prescribed,32
+MA_NH04,legislative,case,replace,119,120,115,116,time,Time,per cent per annum from the,of payment prescribed in such requisition,32
+MA_NH04,legislative,punctuation,insert,126,126,122,123,,-,of payment prescribed in such requisition,,29
+NH05,parallel witnesses,punctuation,insert,1,1,1,2,,—,Fifthly,That Congress shall erect no Company,24
+NH05,parallel witnesses,lexical,delete,3,4,4,4,shall,,Fifthly That Congress,erect no Company of Merchants with,24
+NH05,parallel witnesses,punctuation,replace,15,16,15,16,-,—,with exclusive advantages of Commerce .,,24
+MA_NH05,legislative,punctuation,delete,1,2,1,1,",",,Fifthly,That Congress erect no Company of,21
+MA_NH05,legislative,lexical,insert,4,4,3,4,,shall,"Fifthly , That Congress",erect no Company of Merchants with,21
+MA_NH05,legislative,case,replace,13,14,13,14,commerce,Commerce,of Merchants with exclusive advantages of,.,21
+MA_NH05,legislative,punctuation,insert,15,15,15,16,,-,with exclusive advantages of commerce .,,21
+NH06,parallel witnesses,punctuation,insert,1,1,1,2,,—,Sixthly,That no Person shall be Tryed,70
+NH06,parallel witnesses,case,replace,2,3,3,4,no,No,Sixthly That,Person shall be Tryed for any,70
+NH06,parallel witnesses,case,replace,16,18,17,19,Infamous Punishment,infamous punishment,by which he may incur an,", or loss of Life ,",70
+NH06,parallel witnesses,punctuation,delete,18,19,19,19,",",,he may incur an Infamous Punishment,"or loss of Life , untill",70
+NH06,parallel witnesses,punctuation,delete,23,24,23,23,",",,"Punishment , or loss of Life",untill he first be indicted by,70
+NH06,parallel witnesses,lexical,insert,26,26,25,26,,be,"loss of Life , untill he",first be indicted by a Grand,70
+NH06,parallel witnesses,lexical,replace,27,28,27,28,be,Indicted,"of Life , untill he first",indicted by a Grand Jury except,70
+NH06,parallel witnesses,lexical,delete,28,29,28,28,indicted,,"Life , untill he first be",by a Grand Jury except in,70
+NH06,parallel witnesses,lexical,replace,44,45,43,44,regulation,regulations,may arise in the Government and,of the Land & Naval Forces,47
+NH06,parallel witnesses,case,replace,50,51,49,50,Forces,forces,regulation of the Land & Naval,. -,45
+NH06,parallel witnesses,punctuation,replace,52,53,51,52,-,—,the Land & Naval Forces .,,41
+MA_NH06,legislative,punctuation,delete,1,2,1,1,",",,Sixthly,That no person shall be tried,59
+MA_NH06,legislative,case,replace,4,5,3,4,person,Person,"Sixthly , That no",shall be tried for any Crime,59
+MA_NH06,legislative,lexical,replace,7,8,6,7,tried,Tryed,", That no person shall be",for any Crime by which he,59
+MA_NH06,legislative,lexical,insert,17,17,16,17,,Infamous,by which he may incur an,infamous punishment or loss of life,59
+MA_NH06,legislative,lexical,replace,17,19,17,19,infamous punishment,"Punishment ,",by which he may incur an,or loss of life until he,59
+MA_NH06,legislative,lexical,insert,22,22,22,23,,Life,an infamous punishment or loss of,life until he be first indicted,59
+MA_NH06,legislative,lexical,replace,22,24,23,25,life until,", untill",an infamous punishment or loss of,he be first indicted by a,59
+MA_NH06,legislative,lexical,insert,25,25,26,27,,first,or loss of life until he,be first indicted by a Grand,59
+MA_NH06,legislative,lexical,delete,26,27,28,28,first,,loss of life until he be,"indicted by a Grand Jury ,",59
+MA_NH06,legislative,punctuation,delete,32,33,33,33,",",,first indicted by a Grand Jury,except in such cases as may,56
+MA_NH06,legislative,case,replace,36,37,36,37,cases,Cases,"Grand Jury , except in such",as may arise in the Government,53
+MA_NH06,legislative,lexical,replace,43,44,43,44,&,and,as may arise in the Government,regulation of the Land & Naval,41
+MA_NH06,legislative,case,replace,50,51,50,51,forces,Forces,regulation of the Land & Naval,.,37
+MA_NH06,legislative,punctuation,insert,52,52,52,53,,-,the Land & Naval forces .,,37
+NH07,parallel witnesses,punctuation,insert,1,1,1,2,,—,Seventhly,All Common Law Cases between Citizens,82
+NH07,parallel witnesses,punctuation,insert,10,10,11,12,,",",Cases between Citizens of different States,shall be commenced in the Common,82
+NH07,parallel witnesses,punctuation,delete,17,18,19,19,-,,be commenced in the Common Law,Courts of the respective States &,82
+NH07,parallel witnesses,lexical,replace,23,24,24,25,&,and,- Courts of the respective States,no appeal shall be allowed to,82
+NH07,parallel witnesses,case,replace,31,32,32,33,Federal,federal,appeal shall be allowed to the,Court in such Cases unless the,82
+NH07,parallel witnesses,punctuation,insert,36,36,37,38,,",",the Federal Court in such Cases,unless the sum or value of,72
+NH07,parallel witnesses,case,replace,45,46,47,48,Controversy,controversy,or value of the thing in,amount to three Thousand Dollars .,56
+NH07,parallel witnesses,case,replace,48,49,50,51,three,Three,the thing in Controversy amount to,Thousand Dollars . -,52
+NH07,parallel witnesses,punctuation,replace,52,53,54,55,-,—,amount to three Thousand Dollars .,,45
+MA_NH07,legislative,lexical,replace,1,5,1,5,", The Supreme Judicial",All Common Law Cases,Seventhly,Federal Court shall have no jurisdiction,10
+MA_NH07,legislative,lexical,delete,5,13,5,5,Federal Court shall have no jurisdiction of Causes,,"Seventhly , The Supreme Judicial",between Citizens of different States unless,10
+MA_NH07,legislative,lexical,replace,18,21,10,13,unless the matter,shall be commenced,Causes between Citizens of different States,in dispute whether it concerns the,10
+MA_NH07,legislative,lexical,delete,22,26,14,14,dispute whether it concerns,,different States unless the matter in,the realty or personally be of,10
+MA_NH07,legislative,lexical,replace,27,31,15,19,realty or personally be,Common Law - Courts,in dispute whether it concerns the,of the value of three thousand,10
+MA_NH07,legislative,lexical,replace,33,42,21,30,value of three thousand dollars at the least .,respective States & no appeal shall be allowed to,realty or personally be of the,nor shall the Federal Judicial Powers,10
+MA_NH07,legislative,lexical,delete,42,44,30,30,nor shall,,thousand dollars at the least .,the Federal Judicial Powers extend to,10
+MA_NH07,legislative,lexical,replace,46,47,32,33,Judicial,Court,least . nor shall the Federal,Powers extend to any actions between,4
+MA_NH07,legislative,lexical,delete,47,60,33,33,Powers extend to any actions between Citizens of different States where the matter,,. nor shall the Federal Judicial,in dispute whether it concerns the,4
+MA_NH07,legislative,lexical,replace,61,64,34,37,dispute whether it,such Cases unless,different States where the matter in,concerns the Realty or personally is,4
+MA_NH07,legislative,lexical,delete,64,65,37,37,concerns,,the matter in dispute whether it,the Realty or personally is not,4
+MA_NH07,legislative,lexical,replace,66,67,38,39,Realty,sum,in dispute whether it concerns the,or personally is not of the,4
+MA_NH07,legislative,lexical,replace,68,69,40,41,personally,value,whether it concerns the Realty or,is not of the value of,4
+MA_NH07,legislative,lexical,delete,69,71,41,41,is not,,it concerns the Realty or personally,of the value of Fifteen hundred,4
+MA_NH07,legislative,lexical,replace,73,81,43,51,value of Fifteen hundred dollars at the least,thing in Controversy amount to three Thousand Dollars,or personally is not of the,.,4
+MA_NH07,legislative,punctuation,insert,82,82,52,53,,-,hundred dollars at the least .,,4
+NH08,parallel witnesses,punctuation,insert,1,1,1,2,,—,Eighthly,In Civil Actions between Citizens of,45
+NH08,parallel witnesses,punctuation,insert,9,9,10,11,,",",Actions between Citizens of different States,every Issue of Fact arising in,45
+NH08,parallel witnesses,case,replace,12,13,14,15,Fact,fact,of different States every Issue of,arising in Actions at Common Law,45
+NH08,parallel witnesses,punctuation,insert,19,19,21,22,,",",arising in Actions at Common Law,"shall be Tryed by Jury ,",45
+NH08,parallel witnesses,lexical,replace,21,22,24,25,Tryed,Tried,Actions at Common Law shall be,"by Jury , if the Parties",45
+NH08,parallel witnesses,lexical,insert,23,23,26,27,,a,Common Law shall be Tryed by,"Jury , if the Parties ,",45
+NH08,parallel witnesses,punctuation,delete,24,25,28,28,",",,Law shall be Tryed by Jury,"if the Parties , or either",45
+NH08,parallel witnesses,case,replace,27,28,30,31,Parties,parties,"Tryed by Jury , if the",", or either of them request",45
+NH08,parallel witnesses,punctuation,delete,28,29,31,31,",",,"by Jury , if the Parties",or either of them request it,45
+NH08,parallel witnesses,punctuation,replace,35,36,37,38,-,—,or either of them request it,,35
+MA_NH08,legislative,punctuation,delete,1,2,1,1,",",,Eighthly,In civil actions between Citizens of,34
+MA_NH08,legislative,case,replace,3,5,2,4,civil actions,Civil Actions,"Eighthly , In",between Citizens of different States every,34
+MA_NH08,legislative,case,replace,11,12,10,11,issue,Issue,between Citizens of different States every,of fact arising in Actions at,34
+MA_NH08,legislative,case,replace,13,14,12,13,fact,Fact,of different States every issue of,arising in Actions at common law,34
+MA_NH08,legislative,case,replace,18,20,17,19,common law,Common Law,of fact arising in Actions at,shall be tried by a Jury,34
+MA_NH08,legislative,lexical,replace,22,23,21,22,tried,Tryed,Actions at common law shall be,by a Jury if the parties,34
+MA_NH08,legislative,lexical,replace,24,26,23,25,a Jury,"Jury ,",common law shall be tried by,if the parties or either of,34
+MA_NH08,legislative,lexical,insert,28,28,27,28,,Parties,tried by a Jury if the,parties or either of them request,34
+MA_NH08,legislative,lexical,replace,28,29,28,29,parties,",",tried by a Jury if the,or either of them request it,34
+MA_NH08,legislative,punctuation,replace,35,36,35,36,.,-,or either of them request it,,32
+NH09,parallel witnesses,punctuation,replace,1,2,1,2,-,—,Ninthly,Congress shall at no Time consent,67
+NH09,parallel witnesses,punctuation,insert,3,3,3,4,,",",Ninthly - Congress,shall at no Time consent that,67
+NH09,parallel witnesses,case,replace,6,7,7,8,Time,time,Ninthly - Congress shall at no,consent that any Person holding an,67
+NH09,parallel witnesses,lexical,replace,24,25,25,26,any,an,under the United States shall accept,Title of Nobility or any other,67
+NH09,parallel witnesses,case,replace,31,32,32,33,Title,title,Title of Nobility or any other,"or Office from any King ,",66
+NH09,parallel witnesses,punctuation,delete,39,40,40,40,",",,"Office from any King , Prince",or Foreign State . -,57
+NH09,parallel witnesses,case,replace,41,42,41,42,Foreign,foreign,"any King , Prince , or",State . -,53
+NH09,parallel witnesses,punctuation,replace,44,45,44,45,-,—,"Prince , or Foreign State .",,47
+MA_NH09,legislative,punctuation,replace,1,2,1,2,",",-,Ninthly,Congress shall at no time consent,52
+MA_NH09,legislative,case,replace,6,7,6,7,time,Time,"Ninthly , Congress shall at no",consent that any person holding an,52
+MA_NH09,legislative,case,replace,10,11,10,11,person,Person,at no time consent that any,holding an office of trust or,52
+MA_NH09,legislative,case,replace,13,14,13,14,office,Office,consent that any person holding an,of trust or profit under the,52
+MA_NH09,legislative,case,replace,15,16,15,16,trust,Trust,any person holding an office of,or profit under the United States,52
+MA_NH09,legislative,lexical,replace,24,26,24,26,of a,any Title,under the United States shall accept,title of Nobility or any other,52
+MA_NH09,legislative,lexical,delete,26,27,26,26,title,,United States shall accept of a,of Nobility or any other title,52
+MA_NH09,legislative,case,replace,32,33,31,32,title,Title,title of Nobility or any other,"or office from any King ,",51
+MA_NH09,legislative,case,replace,34,35,33,34,office,Office,Nobility or any other title or,"from any King , prince or",47
+MA_NH09,legislative,lexical,insert,39,39,38,39,,Prince,"or office from any King ,",prince or Foreign State .,40
+MA_NH09,legislative,lexical,replace,39,40,39,40,prince,",","or office from any King ,",or Foreign State .,40
+MA_NH09,legislative,punctuation,insert,44,44,44,45,,-,", prince or Foreign State .",,36
+NH10,parallel witnesses,lexical,replace,0,2,0,2,"Tenth ,",Tenthly —,,That no standing Army shall be,74
+NH10,parallel witnesses,case,replace,4,5,4,5,standing,Standing,"Tenth , That no",Army shall be Kept up in,74
+NH10,parallel witnesses,case,replace,8,9,8,9,Kept,kept,That no standing Army shall be,up in time of Peace unless,74
+NH10,parallel witnesses,case,replace,11,12,11,12,time,Time,Army shall be Kept up in,of Peace unless with the consent,74
+NH10,parallel witnesses,punctuation,insert,14,14,14,15,,",",Kept up in time of Peace,unless with the consent of three,74
+NH10,parallel witnesses,punctuation,delete,29,30,30,30,",",,Members of each branch of Congress,nor shall Soldiers in Time of,74
+NH10,parallel witnesses,case,replace,44,45,44,45,consent,Consent,quartered upon private Houses without the,- of the Owners . -,61
+NH10,parallel witnesses,punctuation,delete,45,46,45,45,-,,upon private Houses without the consent,of the Owners . -,59
+NH10,parallel witnesses,punctuation,replace,50,51,49,50,-,—,consent - of the Owners .,,49
+NH11,parallel witnesses,lexical,insert,0,0,0,1,,Eleventhly,,Eleventh Congress shall make no Laws,26
+NH11,parallel witnesses,lexical,replace,0,1,1,2,Eleventh,—,,Congress shall make no Laws touching,26
+NH11,parallel witnesses,punctuation,delete,8,9,9,9,",",,shall make no Laws touching Religion,or to infringe the rights of,26
+NH11,parallel witnesses,punctuation,replace,16,17,16,17,-,—,to infringe the rights of Conscience,,26
+NH12,parallel witnesses,lexical,insert,0,0,0,1,,Twelfthly,,Twelfth Congress shall never disarm any,29
+NH12,parallel witnesses,lexical,replace,0,1,1,2,Twelfth,—,,Congress shall never disarm any Citizen,29
+NH12,parallel witnesses,punctuation,insert,7,7,8,9,,",",Congress shall never disarm any Citizen,unless such as are or have,29
+NH12,parallel witnesses,case,replace,15,16,17,18,Actual,actual,as are or have been in,Rebellion . -,29
+NH12,parallel witnesses,punctuation,replace,18,19,20,21,-,—,have been in Actual Rebellion .,,29
+MA_NY_tax,legislative,punctuation,delete,0,1,0,0,",",,,That Congress do not lay direct,84
+MA_NY_tax,legislative,lexical,replace,16,17,15,16,&,and,the Monies arising from the Impost,Excise are insufficient for the publick,84
+MA_NY_tax,legislative,lexical,insert,18,18,17,18,,shall,arising from the Impost & Excise,are insufficient for the publick exigencies,84
+MA_NY_tax,legislative,lexical,replace,18,19,18,19,are,be,arising from the Impost & Excise,insufficient for the publick exigencies nor,84
+MA_NY_tax,legislative,lexical,insert,22,22,22,23,,Public,& Excise are insufficient for the,publick exigencies nor then until Congress,84
+MA_NY_tax,legislative,lexical,replace,22,24,23,25,publick exigencies,Exigencies .,& Excise are insufficient for the,nor then until Congress shall have,84
+MA_NY_tax,legislative,lexical,insert,29,29,30,31,,first,exigencies nor then until Congress shall,have first made a requisition upon,84
+MA_NY_tax,legislative,lexical,delete,30,31,32,32,first,,nor then until Congress shall have,made a requisition upon the States,83
+MA_NY_tax,legislative,case,replace,33,34,34,35,requisition,Requisition,Congress shall have first made a,upon the States to assess levy,81
+MA_NY_tax,legislative,lexical,replace,40,41,41,42,&,and,upon the States to assess levy,pay their respective proportions of such,73
+MA_NY_tax,legislative,punctuation,insert,48,48,49,50,,",",their respective proportions of such Requisition,agreeably to the Census fixed in,70
+MA_NY_tax,legislative,lexical,replace,48,49,50,51,agreeably,agreably,their respective proportions of such Requisition,to the Census fixed in the,70
+MA_NY_tax,legislative,punctuation,replace,57,58,59,60,;,",",Census fixed in the said Constitution,in such way & manner as,80
+MA_NY_tax,legislative,lexical,replace,61,62,63,64,&,and,said Constitution ; in such way,manner as the Legislature of the,82
+MA_NY_tax,legislative,lexical,replace,65,66,67,68,Legislature,Legislatures,such way & manner as the,of the States shall think best,82
+MA_NY_tax,legislative,lexical,insert,68,68,70,71,,respective,manner as the Legislature of the,"States shall think best , &",79
+MA_NY_tax,legislative,lexical,replace,70,71,73,74,think,judge,the Legislature of the States shall,"best , & in such case",76
+MA_NY_tax,legislative,lexical,replace,72,74,75,77,", &",; and,of the States shall think best,in such case if any State,72
+MA_NY_tax,legislative,lexical,insert,76,76,79,80,,Case,"think best , & in such",case if any State shall neglect,69
+MA_NY_tax,legislative,lexical,replace,76,77,80,81,case,",","think best , & in such",if any State shall neglect or,69
+MA_NY_tax,legislative,lexical,insert,91,91,95,96,,Requisition,pay its proportion pursuant to such,requisition then Congress may assess &,55
+MA_NY_tax,legislative,lexical,replace,91,92,96,97,requisition,",",pay its proportion pursuant to such,then Congress may assess & levy,55
+MA_NY_tax,legislative,lexical,replace,96,97,101,102,&,and,such requisition then Congress may assess,levy such State ' s proportion,52
+MA_NY_tax,legislative,lexical,replace,99,102,104,107,State ' s,"States proportion ,",Congress may assess & levy such,proportion together with interest thereon at,49
+MA_NY_tax,legislative,lexical,delete,102,103,107,107,proportion,,& levy such State ' s,together with interest thereon at the,49
+MA_NY_tax,legislative,case,replace,105,106,109,110,interest,Interest,State ' s proportion together with,thereon at the rate of Six,48
+MA_NY_tax,legislative,lexical,delete,106,107,110,110,thereon,,' s proportion together with interest,at the rate of Six per,48
+MA_NY_tax,legislative,case,replace,111,112,114,115,Six,six,interest thereon at the rate of,per cent per annum from the,40
+MA_NY_tax,legislative,lexical,insert,113,113,116,118,,C `,at the rate of Six per,cent per annum from the time,36
+MA_NY_tax,legislative,lexical,replace,113,114,118,119,cent,entum,at the rate of Six per,per annum from the time of,34
+MA_NY_tax,legislative,lexical,insert,115,115,120,121,,Annum,rate of Six per cent per,annum from the time of payment,30
+MA_NY_tax,legislative,lexical,replace,115,116,121,122,annum,",",rate of Six per cent per,from the time of payment prescribed,28
+MA_NY_tax,legislative,case,replace,120,121,126,127,payment,Payment,per annum from the time of,prescribed in such requisition,23
+MA_NY_tax,legislative,lexical,insert,124,124,130,131,,Requisition,time of payment prescribed in such,requisition,17
+MA_NY_tax,legislative,lexical,replace,124,125,131,132,requisition,.,time of payment prescribed in such,,17
+MA_NY_merchants,legislative,lexical,replace,0,2,0,2,", That",That the,,Congress erect no Company of Merchants,6
+MA_NY_merchants,legislative,lexical,insert,3,3,3,8,,do not grant Monopolies or,", That Congress",erect no Company of Merchants with,6
+MA_NY_merchants,legislative,lexical,replace,4,5,9,10,no,any,", That Congress erect",Company of Merchants with exclusive advantages,6
+MA_NY_merchants,legislative,lexical,delete,6,8,11,11,of Merchants,,", That Congress erect no Company",with exclusive advantages of commerce .,6
+MA_NY_merchants,legislative,case,replace,10,11,13,14,advantages,Advantages,no Company of Merchants with exclusive,of commerce .,6
+MA_NY_merchants,legislative,case,replace,12,13,15,16,commerce,Commerce,of Merchants with exclusive advantages of,.,6
+MA_VA_rep,legislative,lexical,insert,0,0,0,1,,Second,,", That there shall be one",40
+MA_VA_rep,legislative,lexical,replace,7,8,8,9,to,for,That there shall be one representative,every thirty thousand persons according to,40
+MA_VA_rep,legislative,lexical,replace,11,12,12,13,persons,",",one representative to every thirty thousand,according to the Census mentioned in,40
+MA_VA_rep,legislative,lexical,insert,15,15,16,18,,Enumeration or,thirty thousand persons according to the,Census mentioned in the Constitution until,40
+MA_VA_rep,legislative,punctuation,insert,20,20,23,24,,",",the Census mentioned in the Constitution,until the whole number of the,40
+MA_VA_rep,legislative,lexical,insert,25,25,29,45,,representatives amounts to two hundred ; after which that number shall be continued or encreased as,Constitution until the whole number of,the Representatives amounts to Two hundred,40
+MA_VA_rep,legislative,lexical,insert,26,26,46,60,,"Congress shall direct , upon the principles fixed by the Constitution by apportioning the",until the whole number of the,Representatives amounts to Two hundred .,2
+MA_VA_rep,legislative,lexical,insert,27,27,61,63,,of each,the whole number of the Representatives,amounts to Two hundred .,4
+MA_VA_rep,legislative,lexical,replace,27,28,63,64,amounts,State,the whole number of the Representatives,to Two hundred .,4
+MA_VA_rep,legislative,lexical,insert,29,29,65,75,,some greater number of people from time to time as,number of the Representatives amounts to,Two hundred .,4
+MA_VA_rep,legislative,lexical,replace,29,31,75,77,Two hundred,population encreases,number of the Representatives amounts to,.,4
+LOC_preface,different copies,punctuation,insert,5,5,5,6,,",",Congress of the United States,begun and held at the City,112
+LOC_preface,different copies,punctuation,delete,13,14,14,14,-,,held at the City of New,"York , on Wednesday the fourth",112
+LOC_preface,different copies,punctuation,insert,18,18,18,19,,",","New - York , on Wednesday","the fourth of March , one",112
+LOC_preface,different copies,lexical,insert,39,39,40,41,,having,of a number of the States,", having at the time of",116
+LOC_preface,different copies,lexical,delete,40,41,42,42,having,,"a number of the States ,",at the time of their adopting,114
+LOC_preface,different copies,lexical,replace,95,97,96,98,institution .,institutions ;,ensure the beneficent ends of its,RESOLVED by the Senate and House,109
+LOC_preface,different copies,punctuation,insert,98,98,99,100,,",",ends of its institution . RESOLVED,by the Senate and House of,109
+LOC_preface,different copies,punctuation,delete,111,112,113,113,",",,of the United States of America,"in Congress assembled , two thirds",109
+LOC_preface,different copies,punctuation,insert,117,117,118,119,,-,", in Congress assembled , two","thirds of both Houses concurring ,",106
+LOC_preface,different copies,case,replace,123,124,125,126,that,That,"thirds of both Houses concurring ,",the following Articles be proposed to,106
+LOC_preface,different copies,punctuation,replace,146,147,148,149,",",;,the Constitution of the United States,"all , or any of which",120
+LOC_preface,different copies,punctuation,replace,180,181,182,183,;,",",as part of the said Constitution,"viz [ superscript "" t """,101
+LOC_preface,different copies,lexical,delete,182,188,184,184,"[ superscript "" t "" ]",,of the said Constitution ; viz,". ARTICLES in addition to ,",101
+LOC01,different copies,punctuation,insert,6,6,6,7,,.,Article the first . . .,After the first enumeration required by,120
+LOC01,different copies,punctuation,insert,40,40,41,42,,",","to one hundred , after which",the proportion shall be so regulated,124
+LOC01,different copies,punctuation,replace,81,82,83,84,;,",",Representatives shall amount to two hundred,after which the proportion shall be,121
+LOC01,different copies,punctuation,insert,84,84,86,87,,",",to two hundred ; after which,the proportion shall be so regulated,117
+LOC02,different copies,punctuation,insert,6,6,6,7,,.,Article the second . . .,"No law , varying the compensation",66
+LOC03,different copies,punctuation,insert,6,6,6,7,,.,Article the third . . .,Congress shall make no law respecting,112
+LOC04,different copies,punctuation,insert,6,6,6,7,,.,Article the fourth . . .,"A well regulated Militia , being",69
+LOC04,different copies,case,replace,9,10,10,11,Militia,militia,. . . A well regulated,", being necessary to the security",69
+LOC05,different copies,punctuation,insert,6,6,6,7,,.,Article the fifth . . .,"No Soldier shall , in time",79
+LOC05,different copies,punctuation,insert,14,14,15,16,,",","shall , in time of peace","be quartered in any house ,",79
+LOC05,different copies,case,replace,25,26,27,28,Owner,owner,", without the consent of the",", nor in time of war",79
+LOC06,different copies,punctuation,insert,6,6,6,7,,.,Article the sixth . . .,The right of the people to,115
+LOC06,different copies,lexical,delete,28,30,29,29,and seizures,,"and effects , against unreasonable searches",", shall not be violated ,",115
+LOC06,different copies,case,replace,49,50,48,49,Oath,oath,"upon probable cause , supported by","or affirmation , and particularly describing",93
+LOC07,different copies,punctuation,insert,6,6,6,7,,.,Article the seventh . . .,No person shall be held to,118
+LOC07,different copies,case,replace,30,32,31,33,Grand Jury,grand jury,a presentment or indictment of a,", except in cases arising in",118
+LOC07,different copies,punctuation,insert,90,90,91,92,,",",be compelled in any criminal case,to be a witness against himself,124
+LOC07,different copies,punctuation,delete,123,124,125,125,",",,property be taken for public use,without just compensation .,66
+LOC08,different copies,punctuation,insert,6,6,6,7,,.,Article the eighth . . .,"In all criminal prosecutions , the",119
+LOC08,different copies,lexical,replace,17,18,18,19,to,of,the accused shall enjoy the right,"a speedy and public trial ,",119
+LOC08,different copies,punctuation,delete,23,24,24,24,",",,to a speedy and public trial,by an impartial jury of the,119
+LOC08,different copies,case,replace,88,89,88,89,Assistance,assistance,"favor , and to have the",of Counsel for his defence .,68
+LOC08,different copies,case,replace,90,91,90,91,Counsel,counsel,and to have the Assistance of,for his defence .,64
+LOC09,different copies,punctuation,insert,6,6,6,7,,.,Article the ninth . . .,"In suits at common law ,",117
+LOC09,different copies,punctuation,insert,35,35,36,37,,",","be preserved , and no fact","tried by a jury , shall",113
+LOC09,different copies,lexical,replace,47,48,49,50,any,and,be otherwise re - examined in,"Court of the United States ,",87
+LOC10,different copies,punctuation,insert,6,6,6,7,,.,Article the tenth . . .,Excessive bail shall not be required,48
+LOC11,different copies,punctuation,insert,6,6,6,7,,.,Article the eleventh . . .,"The enumeration in the Constitution ,",58
+LOC12,different copies,punctuation,insert,6,6,6,7,,.,Article the twelfth . . .,The powers not delegated to the,71
+LOC12,different copies,lexical,replace,31,32,32,33,respectively,respectivelt,", are reserved to the States",", or to the people .",67
+LOC_attest,different copies,case,replace,0,1,0,1,ATTEST,Attest,,", Frederick Augustus Muhlenberg , Speaker",79
+LOC_attest,different copies,punctuation,insert,12,12,12,13,,.,Speaker of the House of Representatives,"John Adams , Vice - President",79
+LOC_attest,different copies,punctuation,insert,28,28,29,30,,.,", and President of the Senate","John Beckley , Clerk of the",79
+LOC_attest,different copies,lexical,replace,31,32,33,34,Clerk,Clear,"of the Senate John Beckley ,",of the House of Representatives .,75
+LOC_attest,different copies,punctuation,insert,41,41,43,44,,.,of Representatives . Sam . A,Otis Secretary of the Senate,59
+LOC_attest,different copies,punctuation,insert,42,42,45,46,,",",Representatives . Sam . A Otis,Secretary of the Senate,55
+LOC_attest,different copies,punctuation,insert,46,46,50,51,,.,A Otis Secretary of the Senate,,45
+bor07_CRS,edition,case,replace,1,2,1,2,suits,Suits,In,"at common law , where the",109
+bor07_CRS,edition,punctuation,delete,33,34,33,33,",",,no fact tried by a jury,shall be otherwise re - examined,106
+XII_CRS,edition,lexical,replace,128,130,128,130,- -,— The,the President of the Senate ;,the President of the Senate shall,114
+XII_CRS,edition,lexical,delete,130,131,130,130,the,,of the Senate ; - -,"President of the Senate shall ,",111
+XII_CRS,edition,punctuation,replace,160,161,159,160,-,—,votes shall then be counted ;,- The person having the greatest,119
+XII_CRS,edition,punctuation,delete,161,162,160,160,-,,shall then be counted ; -,The person having the greatest number,121
+XII_CRS,edition,punctuation,delete,292,293,290,290,[,,be necessary to a choice .,And if the House of Representatives,124
+XII_CRS,edition,punctuation,replace,348,349,345,346,-,—,constitutional disability of the President .,- ] The person having the,117
+XII_CRS,edition,punctuation,delete,349,351,346,346,- ],,disability of the President . -,The person having the greatest number,117
+vote_avalon,followup,case,replace,1,2,1,2,Votes,votes,the,"shall be taken by States ,",24
+vote_avalon,followup,case,replace,9,10,9,10,Representation,representation,"be taken by States , the",from each State having one Vote,24
+vote_avalon,followup,case,replace,15,16,15,16,Vote,vote,Representation from each State having one,,24
+vote_CRS2012,followup,lexical,replace,9,10,9,10,Representation,Representatives,"be taken by States , the",from each State having one Vote,29
+vote_senate,followup,lexical,replace,9,10,9,10,Representation,Representatives,"be taken by States , the",from each State having one Vote,29
+HouseVIII_workbook,followup,lexical,replace,15,16,15,16,unusual,usual,"fines imposed , nor cruel and",punishments inflicted .,35
+HouseVIII_proposed,followup,lexical,replace,15,16,15,16,unusual,usual,"fines imposed , nor cruel and",punishments inflicted .,35
+HouseVIII_Madison,followup,lexical,replace,15,16,15,16,unusual,usual,"fines imposed , nor cruel and",punishments inflicted .,35
+constitution_CRS,edition,lexical,insert,2047,2047,2047,2049,,pur -,exercise like Authority over all Places,purchased by the Consent of the,117
+constitution_CRS,edition,lexical,replace,2047,2048,2049,2050,purchased,chased,exercise like Authority over all Places,by the Consent of the Legislature,117
+constitution_CRS,edition,case,replace,2249,2250,2251,2252,enumeration,Enumeration,in Proportion to the Census or,herein before directed to be taken,125
+constitution_CRS,edition,punctuation,replace,2524,2525,2526,2527,',’,be absolutely necessary for executing it,s inspection Laws : and the,125
+constitution_CRS,edition,punctuation,replace,3351,3352,3353,3354,"""",“,following Oath or Affirmation : —,I do solemnly swear ( or,125
+constitution_CRS,edition,punctuation,replace,3395,3396,3397,3398,"""",”,Constitution of the United States .,Section . 2 . The President,125
+constitution_CRS,edition,punctuation,replace,3598,3599,3600,3601,",",;,"Officers , as they think proper","in the President alone , in",125
+constitution_CRS,edition,punctuation,delete,3981,3982,3983,3983,—,,between two or more States ;,between a State and Citizens of,121
+constitution_CRS,edition,punctuation,replace,3990,3991,3991,3992,",",;,State and Citizens of another State,— between Citizens of different States,121
+constitution_CRS,edition,punctuation,replace,5002,5003,5003,5004,"""",“,"the Same . The Word ,","the , "" being interlined between",116
+constitution_CRS,edition,punctuation,replace,5005,5006,5006,5007,"""",”,"The Word , "" the ,",being interlined between the seventh and,116
+constitution_CRS,edition,punctuation,replace,5021,5022,5022,5023,"""",“,"the first Page , The Word","Thirty "" being partly written on",110
+constitution_CRS,edition,punctuation,replace,5023,5024,5024,5025,"""",”,"Page , The Word "" Thirty",being partly written on an Erazure,110
+constitution_CRS,edition,punctuation,replace,5041,5042,5042,5043,"""",“,"the first Page , The Words","is tried "" being interlined between",110
+constitution_CRS,edition,punctuation,replace,5044,5045,5045,5046,"""",”,", The Words "" is tried",being interlined between the thirty second,110
+constitution_CRS,edition,punctuation,replace,5062,5063,5063,5064,"""",“,the first Page and the Word,"the "" being interlined between the",116
+constitution_CRS,edition,punctuation,replace,5064,5065,5065,5066,"""",”,"Page and the Word "" the",being interlined between the forty third,116
+constitution_CRS,edition,lexical,replace,5116,5117,5117,5118,Independance,Independence,and Eighty seven and of the,of the United States of America,95
+journal_by,image reading,lexical,replace,2,3,2,3,by,buy,amendments made,the Committee,5
+journal_by,image reading,case,replace,4,5,4,5,Committee,committee,amendments made by the,,5
+journal_put,image reading,lexical,replace,2,3,2,3,put,just,question severally,thereupon,5
+journal_vested,image reading,lexical,replace,5,6,5,6,vested,vest,nor the Executive the powers,in the Legislative or Judicial ;,40
+journal_vested,image reading,lexical,replace,17,18,17,18,vested,vest,; nor the Judicial the powers,in the Legislative or Executive,40
+journal_words,image reading,lexical,replace,5,6,5,6,words,world,The Seventeenth Article in the,following,11
+journal_penalty,image reading,lexical,replace,17,18,17,18,unusual,usual,"fines imposed , nor cruel and",punishments inflicted .,39
+NY1790_01,state witness,case,replace,8,9,8,9,article,Article,first enumeration required by the first,"of the Constitution , there shall",113
+NY1790_01,state witness,punctuation,delete,12,13,12,12,",",,the first article of the Constitution,there shall be one Representative for,113
+NY1790_01,state witness,punctuation,delete,22,23,21,21,",",,one Representative for every thirty thousand,until the number shall amount to,113
+NY1790_01,state witness,punctuation,delete,42,43,40,40,",",,shall be so regulated by Congress,that there shall be not less,112
+NY1790_01,state witness,punctuation,delete,64,65,61,61,",",,Representative for every forty thousand persons,until the number of Representatives shall,113
+NY1790_01,state witness,punctuation,replace,75,76,71,72,;,",",Representatives shall amount to two hundred,after which the proportion shall be,117
+NY1790_01,state witness,punctuation,delete,86,87,82,82,",",,shall be so regulated by Congress,that there shall not be less,95
+NY1790_02,state witness,case,replace,5,6,5,6,compensation,Compensation,"No law , varying the",for the services of the Senators,46
+NY1790_02,state witness,punctuation,delete,18,19,18,18,",",,"and Representatives , shall take effect",until an election of Representatives shall,46
+NY1790_02,state witness,case,replace,21,22,20,21,election,Election,"shall take effect , until an",of Representatives shall have intervened .,46
+NY1790_03,state witness,case,replace,9,10,9,10,religion,Religion,no law respecting an establishment of,", or prohibiting the free exercise",75
+NY1790_03,state witness,punctuation,delete,10,11,10,10,",",,law respecting an establishment of religion,or prohibiting the free exercise thereof,75
+NY1790_03,state witness,punctuation,replace,17,18,16,17,;,",",or prohibiting the free exercise thereof,or abridging the freedom of speech,75
+NY1790_03,state witness,case,replace,23,24,22,23,speech,Speech,; or abridging the freedom of,", or of the press ;",75
+NY1790_03,state witness,punctuation,delete,24,25,23,23,",",,or abridging the freedom of speech,or of the press ; or,75
+NY1790_03,state witness,punctuation,replace,29,30,27,28,;,",","speech , or of the press",or the right of the people,75
+NY1790_03,state witness,case,replace,35,36,33,34,people,People,; or the right of the,"peaceably to assemble , and to",65
+NY1790_03,state witness,punctuation,delete,39,40,37,37,",",,of the people peaceably to assemble,and to petition the Government for,60
+NY1790_04,state witness,case,replace,3,4,3,4,Militia,militia,A well regulated,", being necessary to the security",42
+NY1790_04,state witness,punctuation,delete,4,5,4,4,",",,A well regulated Militia,being necessary to the security of,42
+NY1790_04,state witness,case,replace,9,10,8,9,security,Security,"Militia , being necessary to the","of a free State , the",42
+NY1790_04,state witness,case,replace,19,20,18,19,people,People,"State , the right of the","to keep and bear Arms ,",42
+NY1790_04,state witness,case,replace,24,25,23,24,Arms,arms,the people to keep and bear,", shall not be infringed .",42
+NY1790_04,state witness,punctuation,delete,25,26,24,24,",",,people to keep and bear Arms,shall not be infringed .,42
+NY1790_05,state witness,punctuation,insert,8,8,8,9,,",","shall , in time of peace","be quartered in any house ,",68
+NY1790_05,state witness,punctuation,delete,13,14,14,14,",",,peace be quartered in any house,without the consent of the Owner,68
+NY1790_06,state witness,punctuation,delete,15,16,15,15,",",,"their persons , houses , papers","and effects , against unreasonable searches",98
+NY1790_06,state witness,punctuation,delete,18,19,17,17,",",,"houses , papers , and effects","against unreasonable searches and seizures ,",98
+NY1790_06,state witness,punctuation,delete,24,25,22,22,",",,", against unreasonable searches and seizures","shall not be violated , and",98
+NY1790_06,state witness,case,replace,32,33,29,30,Warrants,warrants,"not be violated , and no","shall issue , but upon probable",96
+NY1790_06,state witness,punctuation,delete,35,36,32,32,",",,", and no Warrants shall issue","but upon probable cause , supported",90
+NY1790_06,state witness,case,replace,43,44,39,40,Oath,oath,"upon probable cause , supported by","or affirmation , and particularly describing",74
+NY1790_06,state witness,punctuation,delete,46,47,42,42,",",,", supported by Oath or affirmation",and particularly describing the place to,72
+NY1790_06,state witness,punctuation,delete,55,56,50,50,",",,describing the place to be searched,and the persons or things to,62
+NY1790_07,state witness,punctuation,delete,10,11,10,10,",",,held to answer for a capital,"or otherwise infamous crime , unless",104
+NY1790_07,state witness,case,replace,14,15,13,14,crime,Crime,"a capital , or otherwise infamous",", unless on a presentment or",104
+NY1790_07,state witness,case,replace,21,22,20,21,indictment,Indictment,", unless on a presentment or","of a Grand Jury , except",104
+NY1790_07,state witness,case,replace,24,25,23,24,Grand,grand,a presentment or indictment of a,"Jury , except in cases arising",104
+NY1790_07,state witness,case,replace,41,42,40,41,Militia,militia,"naval forces , or in the",", when in actual service in",108
+NY1790_07,state witness,punctuation,delete,42,43,41,41,",",,"forces , or in the Militia",when in actual service in time,106
+NY1790_07,state witness,punctuation,delete,54,55,52,52,;,,time of War or public danger,nor shall any person be subject,109
+NY1790_07,state witness,punctuation,delete,75,76,72,72,;,,in jeopardy of life or limb,nor shall be compelled in any,109
+NY1790_07,state witness,case,replace,87,88,83,84,witness,Witness,any criminal case to be a,"against himself , nor be deprived",106
+NY1790_07,state witness,punctuation,delete,96,97,92,92,",",,", nor be deprived of life","liberty , or property , without",90
+NY1790_07,state witness,punctuation,delete,107,108,102,102,;,,", without due process of law",nor shall private property be taken,72
+NY1790_07,state witness,case,replace,116,117,110,111,use,Use,private property be taken for public,", without just compensation .",54
+NY1790_07,state witness,punctuation,delete,117,118,111,111,",",,property be taken for public use,without just compensation .,53
+NY1790_08,state witness,case,replace,16,17,16,17,trial,Trial,right to a speedy and public,", by an impartial jury of",110
+NY1790_08,state witness,punctuation,delete,17,18,17,17,",",,to a speedy and public trial,by an impartial jury of the,110
+NY1790_08,state witness,case,replace,21,22,20,21,jury,Jury,"public trial , by an impartial",of the State and district wherein,110
+NY1790_08,state witness,case,replace,29,30,28,29,crime,Crime,the State and district wherein the,"shall have been committed , which",110
+NY1790_08,state witness,punctuation,replace,57,58,56,57,;,",",nature and cause of the accusation,to be confronted with the witnesses,106
+NY1790_08,state witness,case,replace,63,64,62,63,witnesses,Witnesses,; to be confronted with the,against him ; to have compulsory,97
+NY1790_08,state witness,punctuation,replace,66,67,65,66,;,",",confronted with the witnesses against him,to have compulsory process for obtaining,91
+NY1790_08,state witness,case,replace,73,74,72,73,witnesses,Witnesses,to have compulsory process for obtaining,"in his favor , and to",77
+NY1790_08,state witness,case,replace,82,83,81,82,Assistance,assistance,"favor , and to have the",of Counsel for his defence .,59
+NY1790_09,state witness,case,replace,1,2,1,2,suits,Suits,In,"at common law , where the",76
+NY1790_09,state witness,case,replace,3,5,3,5,common law,Common Law,In suits at,", where the value in controversy",76
+NY1790_09,state witness,punctuation,delete,5,6,5,5,",",,In suits at common law,where the value in controversy shall,76
+NY1790_09,state witness,punctuation,delete,15,16,14,14,",",,in controversy shall exceed twenty dollars,the right of trial by jury,76
+NY1790_09,state witness,case,replace,21,22,19,20,jury,Jury,", the right of trial by","shall be preserved , and no",76
+NY1790_09,state witness,punctuation,delete,25,26,23,23,",",,trial by jury shall be preserved,and no fact tried by a,76
+NY1790_09,state witness,case,replace,32,33,29,30,jury,Jury,and no fact tried by a,", shall be otherwise re -",76
+NY1790_09,state witness,punctuation,delete,33,34,30,30,",",,no fact tried by a jury,shall be otherwise re - examined,76
+NY1790_09,state witness,punctuation,delete,47,48,43,43,",",,any Court of the United States,than according to the rules of,58
+NY1790_09,state witness,case,replace,55,57,50,52,common law,Common Law,according to the rules of the,.,47
+NY1790_11,state witness,case,replace,1,2,1,2,enumeration,Enumeration,The,"in the Constitution , of certain",37
+NY1790_11,state witness,punctuation,delete,5,6,5,5,",",,The enumeration in the Constitution,"of certain rights , shall not",37
+NY1790_11,state witness,punctuation,delete,9,10,8,8,",",,"the Constitution , of certain rights",shall not be construed to deny,37
+LOC_print_XIII,parallel witnesses,lexical,replace,16,17,16,17,punishments,punishment,"imposed , nor cruel and unusual",inflicted .,35
+June_proposals,speech editions,punctuation,replace,1,2,1,2,.,",",First,That there be prefixed to the,125
+June_proposals,speech editions,punctuation,insert,200,200,200,202,,- -,amounts to - - - -,", after which the proportion shall",112
+June_proposals,speech editions,punctuation,insert,224,224,226,228,,- -,less than - - - -,", nor more than - -",108
+June_proposals,speech editions,punctuation,insert,232,232,236,238,,- -,more than - - - -,", but each State shall ,",112
+June_proposals,speech editions,lexical,delete,387,388,393,393,or,,"of their right to speak ,","to write , or to publish",124
+June_proposals,speech editions,lexical,insert,442,442,447,448,,or,"to the Legislature by petitions ,","remonstrances , for redress of their",124
+June_proposals,speech editions,lexical,replace,500,501,506,507,soldiers,soldier,military service in person . No,shall in time of peace be,125
+June_proposals,speech editions,punctuation,replace,636,637,642,643,",",;,to be secured in their persons,"their houses , their papers ,",125
+June_proposals,speech editions,punctuation,insert,918,918,924,926,,- -,amount to - - - -,dollars : nor shall any fact,120
+June_proposals,speech editions,punctuation,delete,1247,1248,1255,1255,",",,vested in the Executive or Judicial,nor the Executive exercise the powers,124
+June_Founders,cached edition,case,replace,8,9,8,9,Constitution,constitution,That there be prefixed to the,"a declaration , that all power",110
+June_Founders,cached edition,lexical,replace,11,13,11,13,", that",— That,prefixed to the Constitution a declaration,all power is originally vested in,110
+June_Founders,cached edition,punctuation,delete,24,25,24,24,",",,"in , and consequently derived from",the people . That Government is,110
+June_Founders,cached edition,case,replace,29,30,28,29,Government,government,"from , the people . That",is instituted and ought to be,110
+June_Founders,cached edition,punctuation,insert,32,32,31,32,,",",people . That Government is instituted,and ought to be exercised for,108
+June_Founders,cached edition,case,replace,90,91,90,91,Government,government,right to reform or change their,", whenever it be found adverse",122
+June_Founders,cached edition,punctuation,replace,112,113,112,113,",",.,Secondly . That in article 1st,"section 2 , clause 3 ,",110
+June_Founders,cached edition,punctuation,replace,127,129,127,129,": """,", “","be struck out , to wit",The number of Representatives shall not,106
+June_Founders,cached edition,case,replace,132,133,132,133,Representatives,representatives,"wit : "" The number of",shall not exceed one for every,101
+June_Founders,cached edition,case,replace,144,145,144,145,State,state,"every thirty thousand , but each",shall have at least one Representative,98
+June_Founders,cached edition,case,replace,150,151,150,151,Representative,representative,State shall have at least one,", and until such enumeration shall",98
+June_Founders,cached edition,lexical,replace,159,162,159,162,"; "" and",. ” And,until such enumeration shall be made,that in place thereof be inserted,101
+June_Founders,cached edition,punctuation,replace,173,175,173,175,": """,", “","inserted these words , to wit","After the first actual enumeration ,",81
+June_Founders,cached edition,case,replace,185,186,185,186,Representative,representative,"enumeration , there shall be one","for every thirty thousand , until",84
+June_Founders,cached edition,lexical,replace,194,195,194,195,amounts,amount,"thirty thousand , until the number","to - - - - ,",77
+June_Founders,cached edition,punctuation,delete,196,201,196,196,"- - - - ,",,", until the number amounts to",after which the proportion shall be,73
+June_Founders,cached edition,case,replace,210,211,205,206,Congress,congress,proportion shall be so regulated by,", that the number shall never",51
+June_Founders,cached edition,punctuation,delete,220,225,215,215,"- - - - ,",,number shall never be less than,nor more than - - -,35
+June_Founders,cached edition,punctuation,delete,228,233,218,218,"- - - - ,",,"- - , nor more than","but each State shall , after",66
+June_Founders,cached edition,case,replace,235,236,220,221,State,state,"- - - , but each","shall , after the first enumeration",59
+June_Founders,cached edition,punctuation,delete,237,238,222,222,",",,"- , but each State shall","after the first enumeration , have",63
+June_Founders,cached edition,case,replace,247,248,231,232,Representatives,representatives,"enumeration , have at least two","; and prior thereto . """,83
+June_Founders,cached edition,punctuation,replace,253,254,237,238,"""",”,Representatives ; and prior thereto .,Thirdly . That in article 1st,89
+June_Founders,cached edition,punctuation,replace,283,285,267,269,": """,", “",", these words , to wit",But no law varying the compensation,114
+June_Founders,cached edition,case,replace,301,302,285,286,Representatives,representatives,before the next ensuing election of,". "" Fourthly . That in",113
+June_Founders,cached edition,punctuation,replace,303,304,287,288,"""",”,next ensuing election of Representatives .,Fourthly . That in article 1st,113
+June_Founders,cached edition,punctuation,replace,327,328,311,312,:,",","inserted these clauses , to wit",The civil rights of none shall,119
+June_Founders,cached edition,punctuation,delete,370,371,354,354,",",,"manner , or on any pretext",infringed . The people shall not,120
+June_Founders,cached edition,lexical,delete,387,388,370,370,or,,"of their right to speak ,","to write , or to publish",120
+June_Founders,cached edition,case,replace,438,439,420,421,Legislature,legislature,; nor from applying to the,"by petitions , remonstrances , for",115
+June_Founders,cached edition,lexical,insert,442,442,424,425,,or,"to the Legislature by petitions ,","remonstrances , for redress of their",115
+June_Founders,cached edition,punctuation,delete,443,444,426,426,",",,"the Legislature by petitions , remonstrances",for redress of their grievances .,115
+June_Founders,cached edition,punctuation,insert,468,468,450,451,,",",be infringed ; a well armed,and well regulated militia being the,112
+June_Founders,cached edition,punctuation,insert,489,489,472,473,,",",person religiously scrupulous of bearing arms,shall be compelled to render military,117
+June_Founders,cached edition,lexical,replace,500,501,484,485,soldiers,soldier,military service in person . No,shall in time of peace be,121
+June_Founders,cached edition,punctuation,insert,548,548,532,533,,",",", to more than one punishment",or one trial for the same,122
+June_Founders,cached edition,punctuation,delete,577,578,562,562,",",,"life , liberty , or property",without due process of law ;,122
+June_Founders,cached edition,punctuation,delete,647,648,631,631,",",,"papers , and their other property",from all unreasonable searches and seizures,124
+June_Founders,cached edition,case,replace,764,765,747,748,Constitution,constitution,exceptions here or elsewhere in the,", made in favor of particular",122
+June_Founders,cached edition,punctuation,replace,791,792,774,775,",",;,other rights retained by the people,or as to enlarge the powers,119
+June_Founders,cached edition,case,replace,801,802,784,785,Constitution,constitution,enlarge the powers delegated by the,; but either as actual limitations,122
+June_Founders,cached edition,case,replace,845,846,828,829,State,state,"clause , to wit : No",shall violate the equal rights of,117
+June_Founders,cached edition,lexical,delete,873,875,856,856,", in",,criminal cases . Sixthly . That,"article 3d , section 2 ,",110
+June_Founders,cached edition,punctuation,delete,892,893,873,873,",",,"of clause 2d , these words",to wit : But no appeal,97
+June_Founders,cached edition,case,replace,896,897,876,877,But,but,"these words , to wit :",no appeal to such court shall,97
+June_Founders,cached edition,punctuation,delete,914,918,894,894,- - - -,,in controversy shall not amount to,dollars : nor shall any fact,105
+June_Founders,cached edition,punctuation,delete,1010,1011,986,986,",",,the militia when on actual service,in time of war or public,124
+June_Founders,cached edition,punctuation,insert,1069,1069,1044,1045,,",",or indictment by a grand jury,"shall be an essential preliminary ,",124
+June_Founders,cached edition,lexical,replace,1109,1110,1085,1086,authorized,authorised,the trial may by law be,in some other county of the,122
+June_Founders,cached edition,case,replace,1117,1118,1093,1094,State,state,some other county of the same,", as near as may be",122
+June_Founders,cached edition,lexical,insert,1218,1218,1194,1195,,constitution,: The powers delegated by this,Constitution are appropriated to the departments,104
+June_Founders,cached edition,lexical,replace,1218,1219,1195,1196,Constitution,",",: The powers delegated by this,are appropriated to the departments to,103
+June_Founders,cached edition,case,replace,1234,1236,1211,1213,Legislative Department,legislative department,respectively distributed : so that the,shall never exercise the powers vested,91
+June_Founders,cached edition,case,replace,1244,1245,1221,1222,Executive,executive,exercise the powers vested in the,"or Judicial , nor the Executive",82
+June_Founders,cached edition,lexical,replace,1246,1248,1223,1225,"Judicial ,",judicial ;,powers vested in the Executive or,nor the Executive exercise the powers,83
+June_Founders,cached edition,case,replace,1250,1251,1227,1228,Executive,executive,"Executive or Judicial , nor the",exercise the powers vested in the,86
+June_Founders,cached edition,case,replace,1257,1258,1234,1235,Legislative,legislative,exercise the powers vested in the,"or Judicial , nor the Judicial",83
+June_Founders,cached edition,lexical,replace,1259,1261,1236,1238,"Judicial ,",judicial ;,powers vested in the Legislative or,nor the Judicial exercise the powers,83
+June_Founders,cached edition,case,replace,1263,1264,1240,1241,Judicial,judicial,"Legislative or Judicial , nor the",exercise the powers vested in the,83
+June_Founders,cached edition,case,replace,1270,1271,1247,1248,Legislative,legislative,exercise the powers vested in the,or Executive Departments . The powers,87
+June_Founders,cached edition,case,replace,1272,1274,1249,1251,Executive Departments,executive departments,powers vested in the Legislative or,. The powers not delegated by,85
+June_Founders,cached edition,case,replace,1281,1282,1258,1259,Constitution,constitution,The powers not delegated by this,", nor prohibited by it to",87
+June_Founders,cached edition,case,replace,1289,1290,1266,1267,States,states,nor prohibited by it to the,", are reserved to the States",76
+June_Founders,cached edition,punctuation,insert,1303,1303,1280,1281,,",",. Ninthly . That article 7th,be numbered as article 8th .,62

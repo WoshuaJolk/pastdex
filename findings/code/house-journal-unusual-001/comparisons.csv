@@ -1,0 +1,127 @@
+pair,role,left,right,distance,runs,case,punctuation,lexical
+heading,known,4,4,1,1,0,0,1
+constitution,edition,4938,4938,22,21,9,6,6
+bor01_nara,edition,51,51,0,0,0,0,0
+bor01_senate,edition,51,51,0,0,0,0,0
+bor01_house,edition,51,51,0,0,0,0,0
+bor01_avalon,edition,51,51,0,0,0,0,0
+bor02_nara,edition,31,31,0,0,0,0,0
+bor02_senate,edition,31,31,0,0,0,0,0
+bor02_house,edition,31,31,0,0,0,0,0
+bor02_avalon,edition,31,32,3,3,2,1,0
+bor03_nara,edition,37,37,0,0,0,0,0
+bor03_senate,edition,37,37,0,0,0,0,0
+bor03_house,edition,37,37,0,0,0,0,0
+bor03_avalon,edition,37,37,2,2,2,0,0
+bor04_nara,edition,65,65,0,0,0,0,0
+bor04_senate,edition,65,65,0,0,0,0,0
+bor04_house,edition,65,65,0,0,0,0,0
+bor04_avalon,edition,65,65,2,2,2,0,0
+bor05_nara,edition,122,122,0,0,0,0,0
+bor05_senate,edition,122,122,0,0,0,0,0
+bor05_house,edition,122,122,0,0,0,0,0
+bor05_avalon,edition,122,121,4,4,2,1,1
+bor06_nara,edition,89,89,0,0,0,0,0
+bor06_senate,edition,89,89,0,0,0,0,0
+bor06_house,edition,89,89,0,0,0,0,0
+bor06_avalon,edition,89,89,3,3,2,0,1
+bor07_nara,edition,58,58,1,1,1,0,0
+bor07_senate,edition,58,58,1,1,1,0,0
+bor07_house,edition,58,58,1,1,1,0,0
+bor07_avalon,edition,58,55,5,4,1,1,2
+bor08_nara,edition,19,19,0,0,0,0,0
+bor08_senate,edition,19,19,0,0,0,0,0
+bor08_house,edition,19,19,0,0,0,0,0
+bor08_avalon,edition,19,19,0,0,0,0,0
+bor09_nara,edition,24,24,0,0,0,0,0
+bor09_senate,edition,24,24,0,0,0,0,0
+bor09_house,edition,24,24,0,0,0,0,0
+bor09_avalon,edition,24,24,0,0,0,0,0
+bor10_nara,edition,32,32,0,0,0,0,0
+bor10_senate,edition,32,32,0,0,0,0,0
+bor10_house,edition,32,32,0,0,0,0,0
+bor10_avalon,edition,32,32,0,0,0,0,0
+XI_senate,edition,46,46,0,0,0,0,0
+XII_senate,edition,468,462,11,8,1,5,2
+XI_house,edition,46,46,0,0,0,0,0
+XII_house,edition,468,464,10,8,0,6,2
+salary,later enactment,28,26,2,2,0,2,0
+NH01,parallel witnesses,32,32,6,6,3,3,0
+MA_NH01,legislative,29,32,8,7,3,3,1
+NH02,parallel witnesses,34,32,7,7,2,4,1
+MA_NH02,legislative,33,34,8,8,3,2,3
+NH03,parallel witnesses,75,74,9,8,3,4,1
+MA_NH03,legislative,61,75,27,16,7,4,5
+NH04,parallel witnesses,123,122,25,24,6,9,9
+MA_NH04,legislative,126,123,48,33,9,8,16
+NH05,parallel witnesses,16,16,3,3,0,2,1
+MA_NH05,legislative,15,16,4,4,1,2,1
+NH06,parallel witnesses,53,52,12,11,3,4,4
+MA_NH06,legislative,52,53,16,14,3,3,8
+NH07,parallel witnesses,53,55,9,9,3,5,1
+MA_NH07,legislative,82,53,65,16,0,1,15
+NH08,parallel witnesses,36,38,10,10,2,6,2
+MA_NH08,legislative,36,36,13,10,4,2,4
+NH09,parallel witnesses,45,45,8,8,3,4,1
+MA_NH09,legislative,44,45,13,12,6,2,4
+NH10,parallel witnesses,51,50,10,9,4,4,1
+NH11,parallel witnesses,17,17,4,4,0,2,2
+NH12,parallel witnesses,19,21,5,5,1,2,2
+MA_NY_tax,legislative,125,132,40,35,4,3,28
+MA_NY_merchants,legislative,14,17,12,6,2,0,4
+MA_VA_rep,legislative,32,78,51,11,0,1,10
+LOC_preface,different copies,230,226,19,13,1,8,4
+LOC01,different copies,115,118,4,4,0,4,0
+LOC02,different copies,34,35,1,1,0,1,0
+LOC03,different copies,57,58,1,1,0,1,0
+LOC04,different copies,37,38,2,2,1,1,0
+LOC05,different copies,43,45,3,3,1,2,0
+LOC06,different copies,71,70,4,3,1,1,1
+LOC07,different copies,128,129,5,4,1,3,0
+LOC08,different copies,95,95,5,5,2,2,1
+LOC09,different copies,64,66,3,3,0,2,1
+LOC10,different copies,25,26,1,1,0,1,0
+LOC11,different copies,30,31,1,1,0,1,0
+LOC12,different copies,38,39,2,2,0,1,1
+LOC_attest,different copies,46,51,7,7,1,5,1
+bor01_CRS,edition,51,51,0,0,0,0,0
+bor02_CRS,edition,31,31,0,0,0,0,0
+bor03_CRS,edition,37,37,0,0,0,0,0
+bor04_CRS,edition,65,65,0,0,0,0,0
+bor05_CRS,edition,122,122,0,0,0,0,0
+bor06_CRS,edition,89,89,0,0,0,0,0
+bor07_CRS,edition,58,57,2,2,1,1,0
+bor08_CRS,edition,19,19,0,0,0,0,0
+bor09_CRS,edition,24,24,0,0,0,0,0
+bor10_CRS,edition,32,32,0,0,0,0,0
+XI_CRS,edition,46,46,0,0,0,0,0
+XII_CRS,edition,468,463,9,7,0,5,2
+vote_house,followup,16,16,0,0,0,0,0
+vote_avalon,followup,16,16,3,3,3,0,0
+vote_CRS2012,followup,16,16,1,1,0,0,1
+vote_CRS2026,followup,16,16,0,0,0,0,0
+vote_senate,followup,16,16,1,1,0,0,1
+HouseVIII_workbook,followup,19,19,1,1,0,0,1
+HouseVIII_proposed,followup,19,19,1,1,0,0,1
+HouseVIII_Madison,followup,19,19,1,1,0,0,1
+constitution_CRS,edition,5135,5136,19,18,1,14,3
+journal_by,image reading,5,5,2,2,1,0,1
+journal_put,image reading,4,4,1,1,0,0,1
+journal_vested,image reading,23,23,2,2,0,0,2
+journal_words,image reading,7,7,1,1,0,0,1
+journal_penalty,image reading,21,21,1,1,0,0,1
+NY1790_01,state witness,109,104,7,7,1,6,0
+NY1790_02,state witness,28,27,3,3,2,1,0
+NY1790_03,state witness,51,48,8,8,3,5,0
+NY1790_04,state witness,31,29,6,6,4,2,0
+NY1790_05,state witness,37,37,2,2,0,2,0
+NY1790_06,state witness,65,59,8,8,2,6,0
+NY1790_07,state witness,122,115,13,13,6,7,0
+NY1790_08,state witness,89,88,9,9,6,3,0
+NY1790_09,state witness,58,53,12,10,5,5,0
+NY1790_10,state witness,19,19,0,0,0,0,0
+NY1790_11,state witness,24,22,3,3,1,2,0
+NY1790_12,state witness,32,32,0,0,0,0,0
+LOC_print_XIII,parallel witnesses,19,19,1,1,0,0,1
+June_proposals,speech editions,1309,1316,14,10,0,7,3
+June_Founders,cached edition,1309,1287,90,64,26,26,12

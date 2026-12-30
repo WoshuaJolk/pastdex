@@ -1,0 +1,256 @@
+{
+  "objects": [
+    {
+      "id": "1944.100.42498",
+      "weight_g": "3.64",
+      "diameter_mm": "18",
+      "die_axis": "6",
+      "date_str": "92",
+      "mint": "Rome",
+      "obv_legend": "IMP CAES DOMIT AVG GERM P M TR P XI",
+      "rev_legend": "IMP XXI COS XVI CENS P P P",
+      "type_refs": [
+        "http://numismatics.org/ocre/id/ric.2_1(2).dom.728"
+      ],
+      "record": "https://numismatics.org/collection/1944.100.42498",
+      "images": {
+        "obv": {
+          "plate_url": "https://images.numismatics.org/collectionimages%2F19001949%2F1944%2F1944.100.42498.obv.noscale.jpg/full/1000,/0/default.jpg",
+          "screen_url": "https://images.numismatics.org/collectionimages%2F19001949%2F1944%2F1944.100.42498.obv.noscale.jpg/full/350,/0/default.jpg",
+          "plate_jpeg_sha256": "d5c4e9027a7495fb0e28db18d4835453e5e769ba9fca9e23afcb9a05db2cc871",
+          "screen_jpeg_sha256": "ccbb70f29b52b6074c579b226c12d13702d54d678543b92b98e3c8d2c49c944e"
+        },
+        "rev": {
+          "plate_url": "https://images.numismatics.org/collectionimages%2F19001949%2F1944%2F1944.100.42498.rev.noscale.jpg/full/1000,/0/default.jpg",
+          "screen_url": "https://images.numismatics.org/collectionimages%2F19001949%2F1944%2F1944.100.42498.rev.noscale.jpg/full/350,/0/default.jpg",
+          "plate_jpeg_sha256": "3d2f6a8aaff6e9465ff1150c80fb708aea14d1e8c87c6ce982aa67b545b5f9d8",
+          "screen_jpeg_sha256": "7efaadf036f88f5a3db30b42df2a8efa88381e1644da30692daf3d19f98a8804"
+        }
+      }
+    },
+    {
+      "id": "1957.172.1600",
+      "weight_g": "3.4",
+      "diameter_mm": "18",
+      "die_axis": "6",
+      "date_str": "92",
+      "mint": "Rome",
+      "obv_legend": "IMP CAES DOMIT AVG GERM P M TR P XI",
+      "rev_legend": "IMP XXI COS XVI CENS P P P",
+      "type_refs": [
+        "http://numismatics.org/ocre/id/ric.2_1(2).dom.728"
+      ],
+      "record": "https://numismatics.org/collection/1957.172.1600",
+      "images": {
+        "obv": {
+          "plate_url": "https://images.numismatics.org/collectionimages%2F19501999%2F1957%2F1957.172.1600.obv.noscale.jpg/full/1000,/0/default.jpg",
+          "screen_url": "https://images.numismatics.org/collectionimages%2F19501999%2F1957%2F1957.172.1600.obv.noscale.jpg/full/350,/0/default.jpg",
+          "plate_jpeg_sha256": "6d60e81eba13f84158bf49bb49b5d942175dc63bb6519e3864509289e320d8c9",
+          "screen_jpeg_sha256": "eb20e9f2b8ceb4f60d3157a5454434a1e8c396309e574947d9eec29371d92baf"
+        },
+        "rev": {
+          "plate_url": "https://images.numismatics.org/collectionimages%2F19501999%2F1957%2F1957.172.1600.rev.noscale.jpg/full/1000,/0/default.jpg",
+          "screen_url": "https://images.numismatics.org/collectionimages%2F19501999%2F1957%2F1957.172.1600.rev.noscale.jpg/full/350,/0/default.jpg",
+          "plate_jpeg_sha256": "153cf49e318ec149427c3b9aed35731deeb791edc425ad7f3c224e669053cdcf",
+          "screen_jpeg_sha256": "205de26799e7919202e8aed5b2b7d98e0f239a217bb9967b33c5414ff33692eb"
+        }
+      }
+    }
+  ],
+  "prefix_screen": {
+    "greek_alexander_ar": 189,
+    "roman_imperial_early_ar": 499,
+    "roman_republic_ar": 900
+  },
+  "angular_shifts": 128,
+  "synthetic_obverses": {
+    "trials": 25,
+    "seed": 42,
+    "recall_at_1": 0.36,
+    "recall_at_5": 0.36
+  },
+  "screen": [
+    {
+      "side": "obv",
+      "id_a": "1956.127.1371",
+      "id_b": "1956.127.1377",
+      "disposition": "Excluded, possible repeat specimen",
+      "angle_deg": -353.875,
+      "scale": 1.0,
+      "dx_px": 0.0,
+      "dy_px": 0.0,
+      "ncc_hf": 0.937,
+      "octant_scores": {
+        "0_to_45": 0.962,
+        "45_to_90": 0.9187,
+        "90_to_135": 0.9451,
+        "135_to_180": 0.9178,
+        "180_to_225": 0.9101,
+        "225_to_270": 0.9368,
+        "270_to_315": 0.9533,
+        "315_to_360": 0.9635
+      }
+    },
+    {
+      "side": "obv",
+      "id_a": "1944.100.28045",
+      "id_b": "1944.100.28095",
+      "disposition": "Excluded, possible repeat specimen",
+      "angle_deg": -3.812,
+      "scale": 1.0,
+      "dx_px": 0.0,
+      "dy_px": -1.25,
+      "ncc_hf": 0.86507,
+      "octant_scores": {
+        "0_to_45": 0.8348,
+        "45_to_90": 0.9087,
+        "90_to_135": 0.8932,
+        "135_to_180": 0.8846,
+        "180_to_225": 0.8893,
+        "225_to_270": 0.8511,
+        "270_to_315": 0.8949,
+        "315_to_360": 0.8253
+      }
+    },
+    {
+      "side": "obv",
+      "id_a": "1944.100.42498",
+      "id_b": "1957.172.1600",
+      "disposition": "Strong candidate",
+      "angle_deg": -1.5,
+      "scale": 1.02,
+      "dx_px": 0.0,
+      "dy_px": -4.25,
+      "ncc_hf": 0.82027,
+      "octant_scores": {
+        "0_to_45": 0.8681,
+        "45_to_90": 0.8579,
+        "90_to_135": 0.7879,
+        "135_to_180": 0.814,
+        "180_to_225": 0.8568,
+        "225_to_270": 0.6986,
+        "270_to_315": 0.8062,
+        "315_to_360": 0.88
+      }
+    },
+    {
+      "side": "obv",
+      "id_a": "1957.172.1489",
+      "id_b": "1935.117.355",
+      "disposition": "Rejected, insufficient correspondence",
+      "angle_deg": -3.0,
+      "scale": 0.98,
+      "dx_px": 2.25,
+      "dy_px": -5.0,
+      "ncc_hf": 0.64482,
+      "octant_scores": {
+        "0_to_45": 0.7938,
+        "45_to_90": 0.6875,
+        "90_to_135": 0.735,
+        "135_to_180": 0.5983,
+        "180_to_225": 0.609,
+        "225_to_270": 0.5455,
+        "270_to_315": 0.5741,
+        "315_to_360": 0.7393
+      }
+    },
+    {
+      "side": "rev",
+      "id_a": "1956.127.1371",
+      "id_b": "1956.127.1377",
+      "disposition": "Excluded, possible repeat specimen",
+      "angle_deg": -355.875,
+      "scale": 1.0,
+      "dx_px": 0.0,
+      "dy_px": 0.0,
+      "ncc_hf": 0.90674,
+      "octant_scores": {
+        "0_to_45": 0.9155,
+        "45_to_90": 0.9008,
+        "90_to_135": 0.9147,
+        "135_to_180": 0.8781,
+        "180_to_225": 0.9125,
+        "225_to_270": 0.9076,
+        "270_to_315": 0.9129,
+        "315_to_360": 0.9047
+      }
+    },
+    {
+      "side": "rev",
+      "id_a": "1944.100.28045",
+      "id_b": "1944.100.28095",
+      "disposition": "Excluded, possible repeat specimen",
+      "angle_deg": -356.188,
+      "scale": 1.0,
+      "dx_px": 0.0,
+      "dy_px": 0.0,
+      "ncc_hf": 0.87679,
+      "octant_scores": {
+        "0_to_45": 0.8001,
+        "45_to_90": 0.8051,
+        "90_to_135": 0.8766,
+        "135_to_180": 0.9198,
+        "180_to_225": 0.899,
+        "225_to_270": 0.9033,
+        "270_to_315": 0.8902,
+        "315_to_360": 0.8968
+      }
+    },
+    {
+      "side": "rev",
+      "id_a": "1944.100.42498",
+      "id_b": "1957.172.1600",
+      "disposition": "Possible link, wear and glare",
+      "angle_deg": 0.0,
+      "scale": 1.02,
+      "dx_px": -2.75,
+      "dy_px": 7.0,
+      "ncc_hf": 0.63758,
+      "octant_scores": {
+        "0_to_45": 0.7048,
+        "45_to_90": 0.5752,
+        "90_to_135": 0.602,
+        "135_to_180": 0.4754,
+        "180_to_225": 0.7382,
+        "225_to_270": 0.6218,
+        "270_to_315": 0.6931,
+        "315_to_360": 0.5143
+      }
+    }
+  ],
+  "plate_transform_order": [
+    "angle_deg",
+    "scale",
+    "dx_px_at_256",
+    "dy_px_at_256"
+  ],
+  "plates": {
+    "obv": {
+      "transform": [
+        -1.5,
+        1.02,
+        0.0,
+        -4.25
+      ],
+      "disk_ncc": 0.7418,
+      "files": [
+        "coin_a-large.webp",
+        "coin_b-large.webp"
+      ]
+    },
+    "rev": {
+      "transform": [
+        0.0,
+        1.005,
+        -2.75,
+        7.0
+      ],
+      "disk_ncc": 0.5616,
+      "files": [
+        "reverse_a-large.webp",
+        "reverse_b-large.webp"
+      ]
+    }
+  },
+  "octant_convention": "Degrees clockwise from the positive horizontal axis, lower endpoint included."
+}

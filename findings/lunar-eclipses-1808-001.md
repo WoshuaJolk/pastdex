@@ -106,7 +106,7 @@ known_check:
   - Museo Nacional de Colombia, Caldas, item 29, https://www.museonacional.gov.co/Publicaciones/Expo_en_casa/Documents/CALDAS.WEB.pdf#page=42
   - NASA lunar eclipse catalogue, https://eclipse.gsfc.nasa.gov/LEcat5/LE1801-1900.html
   - Boissel and Guillet v1, https://zenodo.org/records/18461205
-  - Pastdex catalogue, https://github.com/WoshuaJolk/pastdex/tree/b96162b9d1c93a226cfac12f7e4378bba3b19126/findings
+  - Pastdex catalogue, https://github.com/dexes-org/pastdex/tree/b96162b9d1c93a226cfac12f7e4378bba3b19126/findings
   - Caldas, Semanario, no. 21, p. 199, https://babel.banrepcultural.org/digital/collection/p17054coll26/id/1566/
   - Giesecke, Meddelelser om Grønland 35 (1910), p. 177, https://archive.org/details/meddelelseromgr351910denm/page/n228/mode/1up
   - Historical astronomical day convention, NIST, https://www.nist.gov/blogs/taking-measure/everyday-time-and-atomic-time-part-4

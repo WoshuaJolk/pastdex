@@ -1,0 +1,44 @@
+{
+  "product": "eclipses",
+  "files": {
+    "de441_part-1.bsp": {
+      "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de441_part-1.bsp",
+      "sha256": "13757827f5db41b835a24bbd637488636ce79a8ca754062fed17844f7d5b618e"
+    },
+    "hmnao_a_2021.eop": {
+      "url": "https://hpiers.obspm.fr/eoppc/series/longterm/hmnao_a_2021.eop",
+      "sha256": "01c393b418e008fa4abde069a16b2031bf0b8b5ce98dce87dfcfc42aa70864a4"
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/rpinho/goryeosa-eclipse-audit-2026/474c0b2a7572d2e84ed1559e567c2b9f472a3162/README.md",
+      "sha256": "d91d5e889afb5297a0f2a0e7e0b4148e92e0869599aff6853a0657f08599daf6"
+    },
+    "REPORT.md": {
+      "url": "https://raw.githubusercontent.com/rpinho/goryeosa-eclipse-audit-2026/474c0b2a7572d2e84ed1559e567c2b9f472a3162/REPORT.md",
+      "sha256": "5eff4d545f071895ac09f282ab6710d9802949e9aabc5f38a2f3fb8e33ad2e61"
+    },
+    "goryeosa_47.json": {
+      "url": "https://api.github.com/repos/rpinho/goryeosa-eclipse-audit-2026/git/blobs/f5a6130e262453ba672c6f2eb6f0c7ec2df87ab1",
+      "sha256": "bec3b1736631a6617d7efb655e4040dc8f0b3908bc8b347ebf900934bd198729",
+      "headers": {
+        "Accept": "application/vnd.github.raw+json"
+      }
+    },
+    "goryeosa_audit.csv": {
+      "url": "https://raw.githubusercontent.com/rpinho/goryeosa-eclipse-audit-2026/474c0b2a7572d2e84ed1559e567c2b9f472a3162/results/goryeosa_audit.csv",
+      "sha256": "3eb9ba037bf8693cfbc59a8ed751219e4a7c8157b72c00d20e34e5d7f8be27f5"
+    },
+    "solar_eclipses_audit.csv": {
+      "url": "https://raw.githubusercontent.com/rpinho/history/66514ffcff2cb6975aa6aa59a32eb0090326174c/chronicles_astronomy_audit_2026/results/solar_eclipses_audit.csv",
+      "sha256": "f64d265c62d4262ab05c525752ca0e623b5cb57e8c7b93639675a5ba2a0e591b"
+    },
+    "audit.py": {
+      "url": "https://raw.githubusercontent.com/rpinho/goryeosa-eclipse-audit-2026/474c0b2a7572d2e84ed1559e567c2b9f472a3162/src/audit.py",
+      "sha256": "04ca9eb4bae5b05bde09a55ebf7c5e38f0872008df6b0a7724cc8da301557eb5"
+    },
+    "build_master_audit.py": {
+      "url": "https://raw.githubusercontent.com/rpinho/history/66514ffcff2cb6975aa6aa59a32eb0090326174c/chronicles_astronomy_audit_2026/scripts/build_master_audit.py",
+      "sha256": "d9448feb7ed61ff4826d8bfb11fa58c19b4fc99ed2ff2e54ae29f24dc03cde5a"
+    }
+  }
+}

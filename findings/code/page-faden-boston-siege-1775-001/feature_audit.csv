@@ -1,0 +1,23 @@
+feature_id,feature_name,sector,visual_verdict,visual_note
+M01_copps_hill_battery,Copp's Hill Battery,S2_NorthEnd,matched_unchanged,Parapet and barracks correspond. Parallel strokes appear offshore.
+M02_hudsons_point_guard,Hudson's Point Guard Post,S2_NorthEnd,matched_unchanged,Guard post and shore outlines correspond.
+M03_north_battery,North Battery,S2_NorthEnd,matched_unchanged,Battery wharf outlines correspond. One alignment point falls inside this window.
+M04_bartons_point_battery,Barton's Point Shoreline Bastion & Barracks,S3_WestEnd_MillPond,style_artifact_rejected,Barracks and bastion correspond. Parallel lines appear offshore.
+M05_bartons_point_redoubt,Barton's Point Square Redoubt (Gravel St),S3_WestEnd_MillPond,matched_unchanged,Square redoubt between Gravel and Wiltshire Streets appears on both.
+M06_west_boston_fort_magazine,"West Boston Fort, Magazine & Grenadiers",S5_WestBoston_CommonEdge,label_revised_geometry_matched,"Fort, magazine and troop bars correspond. The shoreline label expands."
+M07_mount_whoredom_light_horse,Mount Whoredom Redoubt & Light Horse,S5_WestBoston_CommonEdge,matched_unchanged,Redoubt and Light Horse bar correspond.
+M08_beacon_hill_redoubt,Beacon Hill Summit Oval Redoubt,S5_WestBoston_CommonEdge,style_artifact_rejected,Oval redoubt and blockhouse correspond. Slope hachures differ.
+M09_common_nw_shore_battery,Common Northwest Shore Battery,S5_WestBoston_CommonEdge,style_artifact_rejected,Breastwork and redoubt correspond. Parallel lines in the water complicate comparison.
+M10_common_ridge_redoubt,Common Central Ridge Square Redoubt,S5_WestBoston_CommonEdge,matched_unchanged,Square redoubt on the ridge corresponds.
+M11_common_artillery_marines_camp,Common Artillery Park & Marines Encampment,S5_WestBoston_CommonEdge,style_artifact_rejected,Guns and regimental bars correspond. Hill shading and stipple differ.
+M12_fox_hill_island_redoubt,Fox Hill (The Island) Pentagonal Redoubt,S5_WestBoston_CommonEdge,label_revised_geometry_matched,Fox Hill appears beside the Island. The pentagonal outline persists.
+M13_burying_ground_star_bastion,Burying Ground SW Star Bastion & Frog Lane Outbuilding,S5_WestBoston_CommonEdge,style_artifact_rejected,Star bastion corresponds. The rectangle at Frog Lane changes from wash to stipple.
+M14_fort_hill_star_fort,Fort Hill Star Fort & NW Detached Parapet,S6_SouthEnd_Harbor,matched_unchanged,"Both show the star fort, inner bar and detached parapet."
+M15_south_battery,South Battery (Harbor Point),S6_SouthEnd_Harbor,matched_unchanged,Shore outline corresponds. The nearby Apthorp's label gives way to Rowes Wharf.
+M16_windmill_point_battery,Windmill Point,S6_SouthEnd_Harbor,depiction_added,"Only the print shows this projection, Hatchs Wharf and a battery label. See wider display box for lettering."
+M17_neck_floating_battery_o,Floating Battery 'o' (2 Guns) & Stockade Line,S7_SouthNeck_OrangeSt,matched_unchanged,Floating battery and stockade correspond.
+M18_neck_blockhouse_n,Blockhouse for Musquetry 'n' & Stockade,S7_SouthNeck_OrangeSt,matched_unchanged,Blockhouse and northern stockade correspond.
+M19_neck_gate_fortification,Upper Neck Fortified Gate & Causeway Entrance,S7_SouthNeck_OrangeSt,matched_unchanged,Gate bastions and causeway correspond.
+M20_neck_right_bastion_g_glacis,"Neck Right Bastion 'g', Magazine 'k', Abattis 'l' & Trous de Loups 'm'",S7_SouthNeck_OrangeSt,revision,Face letters g and k disappear. Magazine square persists. Western shading and abatis marks differ.
+M21_neck_left_bastion_f_outbuilding,"Neck Left Bastion 'f', Traverses 'i', Guard-House 'h' & Roxbury Outbuilding",S7_SouthNeck_OrangeSt,minor_revision,"Bastion, traverses and outbuilding persist. Obstacle marks differ. See also the wolf pit wording in the key."
+M22_neck_redoubt_a_blockhouse_b_batteries_cde,"Neck East Flank Redoubt 'a', Blockhouse 'b' & Batteries 'c, d, e'",S7_SouthNeck_OrangeSt,style_artifact_rejected,"Redoubt, blockhouse and batteries correspond. Marsh and water shading differ."

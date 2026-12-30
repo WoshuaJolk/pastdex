@@ -1,0 +1,111 @@
+{
+  "sources": {
+    "manuscript": {
+      "record": "https://www.loc.gov/item/gm71000621/",
+      "jp2_url": "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/ct000250.jp2",
+      "jp2_sha256": "0742778ea9224a1094bde329a3c4fd70ae9d971f67fec63ed5484ac1f285cd0d",
+      "width_px": 3929,
+      "height_px": 5504
+    },
+    "engraving": {
+      "record": "https://www.loc.gov/item/gm71000620/",
+      "jp2_url": "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/ar093400.jp2",
+      "jp2_sha256": "f04d4509aabf9f1588b5f748e623c708e028c0e1afcbf4f865624a447440adb3",
+      "width_px": 3248,
+      "height_px": 4662
+    },
+    "pelham": {
+      "record": "https://www.loc.gov/item/gm71000619/",
+      "jp2_url": "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/ar093500.jp2",
+      "jp2_sha256": "d4e7b3383a3a005957c2009ac346ec08d1e85a53d7c53cbef4015b8ff637e7bc",
+      "width_px": 8591,
+      "height_px": 12836
+    }
+  },
+  "pelham_context_xyxy": [
+    3600,
+    4800,
+    6400,
+    7400
+  ],
+  "pelham_detail_xyxy": [
+    4020,
+    6724,
+    4608,
+    7270
+  ],
+  "geometry": {
+    "neatline_page_px": {
+      "x_left": 111,
+      "x_right": 3813,
+      "y_top": 107,
+      "y_bottom": 5378,
+      "neat_w_px": 3702,
+      "neat_h_px": 5271
+    },
+    "neatline_faden_px": {
+      "x_left": 111,
+      "x_right": 3135,
+      "y_top": 135,
+      "y_bottom": 4500,
+      "neat_w_px": 3024,
+      "neat_h_px": 4365
+    },
+    "mm_per_px_mean": 0.085906,
+    "crop_box_page_px": [
+      135,
+      130,
+      3790,
+      5355
+    ],
+    "locked_export_wh": [
+      1679,
+      2400
+    ]
+  },
+  "registration": {
+    "input": "engraving pixels",
+    "output": "manuscript pixels",
+    "tps_normalization": 4000,
+    "lambdas": {
+      "strong": 0.1,
+      "selected": 0.01,
+      "weak": 0.003,
+      "weakest": 0.001
+    },
+    "split_seed": 17750617,
+    "holdout_fraction": 0.3,
+    "patch_radius": 44,
+    "north_battery_exclusion_xyxy": [
+      3320,
+      1200,
+      3490,
+      1380
+    ],
+    "filter_rounds": 3
+  },
+  "calibration": {
+    "n_null": 200,
+    "n_injected": 200,
+    "injected_shift_mm": 0.75,
+    "threshold_mm": 0.4,
+    "null_median_mm": 0.0433,
+    "null_p95_mm": 0.1099,
+    "null_false_positives": 0,
+    "null_fpr": 0.0,
+    "null_fpr_wilson95": [
+      0.0,
+      0.0188
+    ],
+    "injected_median_mm": 0.2432,
+    "injected_p05_mm": 0.2336,
+    "injected_recovered": 0,
+    "injected_recovery_rate": 0.0,
+    "injected_recovery_wilson95": [
+      0.0,
+      0.0188
+    ]
+  },
+  "score_units": "Micrometers on manuscript paper. Stored distances have 0.1 micrometer increments from rounding to four decimal places in millimeters. This is storage precision only.",
+  "ink_method": "Subtract maximum RGB from its Gaussian blur (sigma 21 px), floor at zero, divide by the 99.3rd percentile plus 1e-6 and clip at one. Warp engraving ink into the manuscript frame using all ties. Threshold both maps at 0.24. For each window take nearest-ink distances on the full opposing map, in both directions (p2f and f2p). Pool both lists for symmetric summaries."
+}

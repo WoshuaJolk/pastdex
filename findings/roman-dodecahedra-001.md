@@ -88,7 +88,7 @@ known_check:
   - "Robert Nouwen’s 1993 catalogue in J. Thiel’s archived German adaptation, checked for hole measurements and opposite pairs."
   - "Michael Guggenberger, 260 Jahre Dodekaeder-Forschung, Ferdinandeum 80 (2000), pp. 67–84, a German review of proposed uses."
   - "Ebiclioglu’s 2026 dataset and English account of tests of 25 proposed uses."
-  result: "Guggenberger had already argued in 2000 that the holes lacked a common standard. He reported that the two largest holes faced each other on 26 of 36 objects and linked them to casting. Ebiclioglu tested 25 uses, including a workshop gauge. None met all its predictions. Our comparison asks how average hole width varies with height. The Portable Antiquities Scheme blocked automated access. We could not check its records."
+  result: "Guggenberger had already argued in 2000 that the holes lacked a common standard. The author reported that the two largest holes faced each other on 26 of 36 objects and linked them to casting. Ebiclioglu tested 25 uses, including a workshop gauge. None met all its predictions. Our comparison asks how average hole width varies with height. The Portable Antiquities Scheme blocked automated access. We could not check its records."
 reported_to: "not yet"
 community_contact: null
 ---
@@ -101,7 +101,7 @@ Taller Roman dodecahedra tended to have wider holes. That weighs against a share
 
 These hollow bronze objects have twelve five-sided faces, each with a round hole. A gauge measures a rod’s thickness by the smallest hole it fits through.
 
-With standard gauges, the same rod should fit equally well across workshops. In 2000 Michael Guggenberger argued that the holes lacked a common standard. He noted the equal holes at Goodrich Castle. The catalogue gives 14.28 mm for each.
+With standard gauges, the same rod should fit equally well across workshops. In 2000 Michael Guggenberger argued that the holes lacked a common standard. The author noted the equal holes at Goodrich Castle. The catalogue gives 14.28 mm for each.
 
 ## Methods
 

@@ -99,8 +99,8 @@ known_check:
   date: "2026-12-23"
   sources:
   - "Roelof Nicolai (2014), A critical review of the hypothesis of a medieval origin for portolan charts. We read chapters 5 to 9 and Appendix III of this Utrecht University doctoral thesis."
-  - "Tome Marelić (2026), Hist. Geo Space Sci. 17, 83–112. We read his article on how the Carta Riccardiana may have been assembled."
-  result: "We checked two studies in English. Nicolai came closest. Drawing on Waldo Tobler, he described how map errors can grow less alike with distance (section 6.1.4, p. 173). We saw no use of this particular regional test on Dulcert’s chart in what we read. We could not read the papers by Nicolai (2024) and J. A. Gaspar (2023) that Marelić cited. We cannot say whether others have used this test."
+  - "Tome Marelić (2026), Hist. Geo Space Sci. 17, 83–112. We read the article on how the Carta Riccardiana may have been assembled."
+  result: "We checked two studies in English. Nicolai came closest. Drawing on Waldo Tobler, the author described how map errors can grow less alike with distance (section 6.1.4, p. 173). We saw no use of this particular regional test on Dulcert’s chart in what we read. We could not read the papers by Nicolai (2024) and J. A. Gaspar (2023) that Marelić cited. We cannot say whether others have used this test."
 reported_to: "not yet"
 community_contact: null
 ---
@@ -129,13 +129,13 @@ Scores rose with distance from 12.5 through 17.1 and 19.3 to 20.5 km. Dividing t
 
 With one voyage per stretch, 10 km of drawing error gave the closest match. The chart’s ratio fell within the middle 90% of simulations with either 5 or 10 km of drawing error.
 
-We set a separate test in advance. Could we reproduce Nicolai’s estimates of position errors? Our simulation fell short in all three regions. In the eastern Mediterranean we got about 30 km against his roughly 100 km.
+We set a separate test in advance. Could we reproduce Nicolai’s estimates of position errors? Our simulation fell short in all three regions. In the eastern Mediterranean we got about 30 km against the published figure of roughly 100 km.
 
 ## Discussion
 
 We measured one chart and misidentified some places. We chose the regional test after seeing the pattern across the whole chart.
 
-Nicolai may have had reasons for choices we could not reconstruct. We have not contacted him. The medieval sailing guide he studied, the Compasso de Navegare, gives less precise directions and distances than our model assumes.
+Nicolai may have had reasons for choices we could not reconstruct. We have not contacted the author. The medieval sailing guide in that study, the Compasso de Navegare, gives less precise directions and distances than our model assumes.
 
 The pattern alone cannot tell us how Dulcert’s chart was made. To see whether copying could produce the same pattern, repeat the test on a chart known to have been copied from separate sheets.
 

@@ -119,7 +119,7 @@ known_check:
   - "Search summaries about the 2014 work of David McInnis and Matthew Steggle on lost plays."
   - "Greg’s catalogue in Henslowe’s Diary and Adams’s edition of Herbert’s records, for earlier identifications of plays."
   - "A search summary mentioning Forman’s casebook, for evidence of Cox of Collumpton."
-  result: "McInnis already described the uncertainty of using one playhouse to estimate output elsewhere. He cited his work with Steggle for the counts of known plays. We saw an estimate attributed to them only in search summaries. We could not verify that estimate in the book. The summaries may leave out the authors’ reasons for their estimate. We have not contacted the authors. Only English sources are documented. We did not consult Martin Wiggins’s catalogue. The Lost Plays Database barred our automated access, so we did not search it."
+  result: "McInnis already described the uncertainty of using one playhouse to estimate output elsewhere. McInnis cited joint work with Steggle for the counts of known plays. We saw an estimate attributed to them only in search summaries. We could not verify that estimate in the book. The summaries may leave out the authors’ reasons for their estimate. We have not contacted the authors. Only English sources are documented. We did not consult Martin Wiggins’s catalogue. The Lost Plays Database barred our automated access, so we did not search it."
 reported_to: "not yet"
 community_contact: null
 ---
@@ -132,7 +132,7 @@ How many plays from London’s professional stage between 1567 and 1642 left no 
 
 On 18 August 1598, Philip Henslowe recorded a £6 payment for *Hot Anger Soon Cold*. We found no independent mention of it. Without his diary, even the title might have vanished.
 
-David McInnis reports that 543 plays survive and about 744 more left traces. He explains why estimates based on one playhouse are uncertain.
+David McInnis reports that 543 plays survive and about 744 more left traces. McInnis explains why estimates based on one playhouse are uncertain.
 
 ## Methods
 

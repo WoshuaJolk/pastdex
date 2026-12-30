@@ -100,7 +100,7 @@ known_check:
   - "Matczak and colleagues on Polish weather proverbs, Weather, Climate, and Society 12, 405 (2020). We read the abstract and coverage in Polish Science."
   - "Moser’s University of Graz thesis on Austrian weather sayings (2006). We read a news report about the thesis."
   - "Abraham Itzhak Weinberg, preprint on two Hebrew rain proverbs in Israel (2026), arXiv 2605.10960."
-  result: "The Polish and Austrian studies found little support for most sayings tested. Weinberg made the closest comparison. In Israel’s rainy season, a wet start to a Hebrew month raised the odds of a rainy month. The first day ranked near the middle when he tested other days of the month. Rain on one day told little about rain a week later. We found no study in these sources that tried every date in several countries and compared each saying’s region with other regions. We did not read the full Polish paper or Austrian thesis. The search languages were not recorded."
+  result: "The Polish and Austrian studies found little support for most sayings tested. Weinberg made the closest comparison. In Israel’s rainy season, a wet start to a Hebrew month raised the odds of a rainy month. The first day ranked near the middle when the author tested other days of the month. Rain on one day told little about rain a week later. We found no study in these sources that tried every date in several countries and compared each saying’s region with other regions. We did not read the full Polish paper or Austrian thesis. The search languages were not recorded."
 reported_to: "not yet"
 community_contact: null
 ---

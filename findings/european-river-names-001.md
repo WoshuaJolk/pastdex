@@ -86,7 +86,7 @@ known_check:
   - "English Wikipedia articles on river names and language history (Old European hydronymy, Vasconic substrate hypothesis and Hydronym)."
   - "German Wikipedia article Alteuropäische Hydronymie, a summary of Hans Krahe’s proposal."
   - "Search summary of Jacob King’s 2008 Edinburgh doctoral thesis, Analytical Tools for Toponymy: Their Application to Scottish Hydronymy."
-  result: "The closest work we found was King’s. A search summary says he compared watercourse size with the language of names in Scotland. We could not open the thesis. Peust found Greek or Latin records for 92 large European rivers. He estimated that 87% of those names survived for 2,000 years. Our limited search found no earlier comparison across countries or test of Krahe’s proposal with random roots. Either may exist."
+  result: "The closest work we found was King’s. A search summary says King compared watercourse size with the language of names in Scotland. We could not open the thesis. Peust found Greek or Latin records for 92 large European rivers. King estimated that 87% of those names survived for 2,000 years. Our limited search found no earlier comparison across countries or test of Krahe’s proposal with random roots. Either may exist."
 reported_to: "not yet"
 community_contact: null
 ---

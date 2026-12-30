@@ -2,7 +2,7 @@
 id: "nickiforov-list-of-nova-stars-001"
 name: "List of nova stars (Nickiforov, 2010)"
 batch_count: null
-short_description: "Before AD 300, records placed 14 of 26 guest stars and 4 of 42 comets in the celestial court"
+short_description: "Before AD 300, we counted 14 of 26 guest star reports and 4 of 42 comet first sightings in the celestial court"
 claim: "Before AD 300, 14 of 26 guest star reports and 4 of 42 comet first sightings had more than half their weighted sky area inside the celestial court. This candidate pattern emerged in an exploratory comparison using Nickiforov’s list and broad court boundaries."
 claim_type: "confirmation"
 kind: "event"
@@ -24,7 +24,7 @@ provenance: "no-object"
 provenance_note: "This study compares reports in a published list and digital editions of historical texts. It concerns how people recorded sightings."
 human_remains: false
 exposes_living_people: false
-tested_on: "No reports were held out for the court comparison. In a separate test, all five known supernovae ranked in the top 20 only when we included how long each light lasted. With position and date alone, one ranked 48th."
+tested_on: "No reports were held out to test the court pattern. In a separate test of 101 reports, all five known supernovae ranked in the top 20 only when we gave longer sightings extra weight. We had to guess that weight. With position and date alone, one ranked 48th."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
 viewer: "table"
@@ -107,7 +107,7 @@ known_check:
   - "Mihael G. Nickiforov (2010), Estimate of the Chinese astronomy development through the descriptions of nova observations, a study of the distribution of recorded guest stars."
   - "D. L. Neuhäuser, R. Neuhäuser and colleagues (2025), a reassessment of proposed historical novae."
   - "Guo and colleagues (2026), a study of possible guest stars in Chinese accounts of the Moon passing in front of planets."
-  result: "Nickiforov already described clusters among the early reports. He questioned how well they traced stellar explosions and suggested that beliefs may have influenced the records. The brief search found no earlier comparison with comet first sightings in the same histories. The review excluded a withdrawn critique. The search notes do not establish which languages or print catalogues were covered. Priority remains open."
+  result: "Nickiforov already described clusters among the early reports. The author questioned how well they traced stellar explosions and suggested that beliefs may have influenced the records. The brief search found no earlier comparison with comet first sightings in the same histories. The review excluded a withdrawn critique. The search notes do not establish which languages or print catalogues were covered. Priority remains open."
 reported_to: "not yet"
 community_contact: null
 ---
@@ -120,28 +120,28 @@ Before AD 300, guest star reports placed lights in the emperor’s part of the s
 
 A note in the *Hou Han shu* describes a light outside a gate of the Supreme Palace in AD 64. Stars marked the palace walls. The light remained visible for 75 days.
 
-In 2010, Mihael G. Nickiforov described clusters in early reports and questioned how well they traced stellar explosions. We adapted his list of Chinese, Korean and Japanese accounts. We use “guest stars” for reports of possible stellar explosions, including descriptions of fuzzy lights.
+In 2010, Mihael G. Nickiforov described clusters in early reports and questioned how well they traced stellar explosions. We adapted the author’s list of Chinese, Korean and Japanese accounts. Here “guest stars” include fuzzy lights classed as possible stellar explosions.
 
 ## Methods
 
-Comet reports from the same histories and periods served as our main control. An AI looked for accounts that mentioned a tail, length or motion. It marked where each comet first appeared. No specialist checked these readings.
+We excluded five known supernovae (exploding stars). Comets from the same histories and periods served as our main control. An AI selected accounts mentioning a tail, length or motion and marked each comet’s first position. No specialist checked these readings.
 
-Our court map included the Purple Palace, Supreme Palace, Celestial Market, Dipper, Xuanyuan and nearby star patterns. It covered about 15% of the visible sky.
+Our court covered about 15% of the visible sky. It included the Purple Palace, Supreme Palace, Celestial Market, Dipper, Xuanyuan and nearby star patterns.
 
-Each description gave a patch of sky. If a name could mean a star pattern or a wider strip, we weighted the pattern more heavily. We counted a report if more than half its weighted patch fell inside the court. We averaged the shares for each group. We shuffled the labels on early reports to test the gap between the averages.
+Each description gave a patch of sky. When a name meant either a star pattern or a wider strip, we gave the pattern more weight. We counted reports with over half the weighted patch inside the court. We averaged the shares by group. We shuffled the labels on early reports to test the gap between averages.
 
 ## Results
 
-Before AD 300, 14 of 26 guest star reports met the rule, compared with 4 of 42 comet first sightings. Average overlap was 57% for guest stars and 18% for comets. Shuffling rarely produced so wide a gap. From AD 900 the averages were 26% and 28%.
+Before AD 300, 14 of 26 guest star reports and 4 of 42 comet first sightings met the rule. Average overlap was 57% for guest stars and 18% for comets. Shuffling rarely produced so wide a gap. From AD 900 the averages were 26% and 28%.
 
-Our planned test for explosions among 96 uncertain reports failed. Positions relative to the Milky Way suggested that 10% were explosions. Distances from the Sun in the sky suggested 96%. We discarded the combined estimate of 43%.
+Our planned test for explosions among 96 uncertain reports failed. Positions relative to the Milky Way suggested about 10% were explosions. Distances from the Sun in the sky suggested 96%. We discarded the combined estimate of 43%. The test suggested some explosions even in simulations with only comets.
 
 ## Discussion
 
-We chose the court test and tried different boundaries after seeing the data. The difference in counts for the broad court stood out even after allowing for roughly 60 comparisons. With just the three walled enclosures, the adjusted result was inconclusive.
+We chose the test and court boundaries after seeing the data. The gap in counts for the broad court stood out even after allowing for roughly 60 comparisons. With just the three walled enclosures, the adjusted result was inconclusive.
 
-The early sample is small. We used a later star map and checked only some positions against the original accounts. An AD 85 sighting may appear in both groups. That may reflect our choice of comets. The authors of the source catalogues may have reasons for their selections that we cannot see. We have not contacted them.
+The early sample is small. We used a later star map and checked only some positions against original accounts. One AD 85 sighting may appear in both groups. The catalogue authors may have reasons for their choices that we cannot see. We have not contacted them.
 
-Observers may have watched the court more closely. Scribes may have favoured those accounts or placed lights nearer the court. We cannot tell which. Someone else could test the pattern by marking comets and court stars independently in Ho Peng Yoke’s 1962 catalogue of 581 records.
+Observers may have watched the court more closely. Scribes may have favoured those accounts or placed lights nearer the court. We cannot tell which. Someone else could independently mark comets and court stars in Ho Peng Yoke’s 1962 catalogue of 581 records.
 
 AI agents (mainly Claude) did this analysis and an AI drafted the entry. No specialist has reviewed it. A longer write-up is at <https://explore.xhelio.ai/guest-stars/>.

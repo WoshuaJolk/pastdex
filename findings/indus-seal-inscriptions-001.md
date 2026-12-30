@@ -93,7 +93,7 @@ known_check:
   - "Richard Sproat (2014), A statistical comparison of written language and nonlinguistic symbol systems. Excerpts and the accompanying symbol collections were checked."
   - "Ashish Nair (2026), How Non-Linguistic Is the Indus Sign System? A Synthetic-Baseline Scorecard. This preprint compares Indus signs with simulated and real symbol systems."
   - "Yadav and colleagues (2010), Statistical analysis of the Indus script using n-grams. Excerpts of this study of recurring sign sequences were checked."
-  result: "Sproat came closest. He found overlap in how predictable signs were in writing and other symbol systems. Other measures scored about 80% on longer texts, and repetition still gave some separation with texts limited to six signs. Rao and colleagues (2009) and Farmer, Sproat and Witzel (2004) were known only through other papers. The search did not cover the full Sproat or Yadav articles, and no wider multilingual search is documented."
+  result: "Sproat came closest. The author found overlap in how predictable signs were in writing and other symbol systems. Other measures scored about 80% on longer texts, and repetition still gave some separation with texts limited to six signs. Rao and colleagues (2009) and Farmer, Sproat and Witzel (2004) were known only through other papers. The search did not cover the full Sproat or Yadav articles, and no wider multilingual search is documented."
 reported_to: "not yet"
 community_contact: null
 ---

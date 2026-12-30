@@ -127,7 +127,7 @@ known_check:
   - "Brian Wichmann, Symmetry in Islamic Geometric Art (2020), counts from a pattern book and site photographs."
   - "Mehmet Erbudak and Selim Onat’s 2020 study and accompanying count sheets, including Arab and Seljuk designs."
   - "Mehmet Erbudak and Armen Kyurkchyan, Symmetry in Armenian Mediaeval Ornaments (2022), counts by symmetry class."
-  result: "Hann came closest. His tables show few threefold or sixfold patterns in several textile samples. He suggested comparing Sindhi block prints with local tiles. He also found broadly similar symmetries in woven and resist-dyed Japanese cloth. Wichmann’s counts varied by source. The search did not establish priority. We did not read Symmetries of Culture or a 2025 preprint on nine civilisations. Access to the preprint was blocked. The notes record no multilingual search."
+  result: "Hann came closest. The tables show few threefold or sixfold patterns in several textile samples. The author suggested comparing Sindhi block prints with local tiles. The author also found broadly similar symmetries in woven and resist-dyed Japanese cloth. Wichmann’s counts varied by source. The search did not establish priority. We did not read Symmetries of Culture or a 2025 preprint on nine civilisations. Access to the preprint was blocked. The notes record no multilingual search."
 reported_to: "not yet"
 community_contact: null
 ---
@@ -140,7 +140,7 @@ Among 108 cloth patterns from Islamic lands, only 2 were possible matches after 
 
 Trace the gold discs on a piece of velvet. Turn the tracing around one disc. Do its neighbours line up again? If the smallest turn that works is a sixth, the pattern has sixfold symmetry. If it takes a third, the symmetry is threefold.
 
-Michael Andrew Hann’s 1991 tables showed few such patterns in several cloth samples. He suggested comparing Sindhi block prints with local tiles. Before seeing the museum photographs, we predicted similarly low rates on cloth from Islamic lands and elsewhere.
+Michael Andrew Hann’s 1991 tables showed few such patterns in several cloth samples. The author suggested comparing Sindhi block prints with local tiles. Before seeing the museum photographs, we predicted similarly low rates on cloth from Islamic lands and elsewhere.
 
 ## Methods
 

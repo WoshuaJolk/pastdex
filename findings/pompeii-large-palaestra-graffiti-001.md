@@ -94,7 +94,7 @@ known_check:
   sources:
   - "Polly Lohmann (2017), Private Inscriptions in Public Places? The Ambiguous Nature of Graffiti from Pompeian Houses. We read parts of this study."
   - "Eeva-Maria Viitanen, Laura Nissinen and Kalle Korhonen (2013), Street Activity, Dwellings and Wall Inscriptions in Ancient Pompeii: A Holistic Study of Neighbourhood Relations. We read parts of this study."
-  result: "Lohmann came closest. She found that graffiti clustered in entrances, atria and peristyles of Pompeian houses. She suggested that what people saw on a wall influenced what they added. Viitanen, Nissinen and Korhonen mapped wall writing in relation to street life. One search found no earlier statistical test of copying. The notes do not specify the search languages or service. We could not access a 2015 University of Texas dissertation on twelve buildings. Earlier tests may exist."
+  result: "Lohmann came closest. The study found that graffiti clustered in entrances, atria and peristyles of Pompeian houses. Lohmann suggested that what people saw on a wall influenced what they added. Viitanen, Nissinen and Korhonen mapped wall writing in relation to street life. One search found no earlier statistical test of copying. The notes do not specify the search languages or service. We could not access a 2015 University of Texas dissertation on twelve buildings. Earlier tests may exist."
 reported_to: "not yet"
 community_contact: null
 ---

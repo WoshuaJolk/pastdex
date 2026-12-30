@@ -128,7 +128,7 @@ known_check:
   - "Rongorongo, tested (2026), a study of whether the proposed lunar calendar on Mamari is specifically Rapanui."
   - "Gorman and Sproat’s reply to Ferrara, seen only in a search summary."
   - "Wikipedia, Rongorongo text Q, a secondary account of the cut end and Fischer’s copying proposal."
-  result: "Konstantin Pozdniakov and Paul Horley had already matched the passages by hand. The closest proposal came from Steven R. Fischer. He suggested that one of H, P and Q was the model for the others. We saw this only in a secondary account. We could not access Horley’s 2009 paper. This limited search found no earlier test using Greek copies and ballads. The search record shows English sources and gives no details of searches in other languages or in print."
+  result: "Konstantin Pozdniakov and Paul Horley had already matched the passages by hand. The closest proposal came from Steven R. Fischer. The author suggested that one of H, P and Q was the model for the others. We saw this only in a secondary account. We could not access Horley’s 2009 paper. This limited search found no earlier test using Greek copies and ballads. The search record shows English sources and gives no details of searches in other languages or in print."
 reported_to: "not yet"
 community_contact: null
 ---

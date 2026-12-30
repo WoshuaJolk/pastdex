@@ -103,7 +103,7 @@ known_check:
   sources:
   - "R. P. Duncan-Jones, Age-rounding, Illiteracy and Social Differentiation in the Roman Empire, Chiron 7 (1977). This study compares rounding by region, sex and rank."
   - "Christian Laes, Latin Inscriptions and the Life Course. Regio III (Bruttium and Lucania) as a Test Case, Arctos 46 (2012). This study compares ages and day counts in southern Italian inscriptions."
-  result: "W. Levison and A. Mocsy studied age rounding before Duncan-Jones. Christian Laes came closest in 2012. He found round years alongside day counts in southern Italy. The limited search found no earlier estimate across the Roman Empire for ages given to the day. We did not read W. Scheidel’s Digit Preference in Age Records from Roman Egypt (1996) or Mediterranean Timescapes by Ray Laurence and F. Trifilò in full. Either may give a similar estimate. The search languages were not recorded."
+  result: "W. Levison and A. Mocsy studied age rounding before Duncan-Jones. Christian Laes came closest in 2012. That study found round years alongside day counts in southern Italy. The limited search found no earlier estimate across the Roman Empire for ages given to the day. We did not read W. Scheidel’s Digit Preference in Age Records from Roman Egypt (1996) or Mediterranean Timescapes by Ray Laurence and F. Trifilò in full. Either may give a similar estimate. The search languages were not recorded."
 reported_to: "not yet"
 community_contact: null
 ---
@@ -114,7 +114,7 @@ Some Roman tombstones give a person’s age down to the day. For adults aged 23 
 
 ## Introduction
 
-Christian Laes found that epitaphs in southern Italy often paired round years with day counts. He suggested that people might remember birthdays but lose track of years. How common were round years in a larger sample?
+Christian Laes found that epitaphs in southern Italy often paired round years with day counts. The author suggested that people might remember birthdays but lose track of years. How common were round years in a larger sample?
 
 ## Methods
 

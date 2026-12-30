@@ -106,7 +106,7 @@ known_check:
   - "Emily Shartrand, study of snails and knights in Different Visions 9 (2023), especially note 8 on the Arras book."
   - "Julián Monge-Nájera, review of explanations for snails in medieval and Renaissance manuscript margins in Revista de Biología Tropical."
   - "Published descriptions of the Arras prayer book, its moon table and a search excerpt from the main catalogue."
-  result: "Shartrand reported the 92 fights in 2023 and explained why she left them out of her comparison. She did not discuss the date of the book. We read the two studies in English. We know Randall’s 1962 article only through later work. We could not read the full catalogue entry. Others may already have discussed the early date."
+  result: "Shartrand reported the 92 fights in 2023 and explained why they were left out of the comparison. Shartrand did not discuss the date of the book. We read the two studies in English. We know Randall’s 1962 article only through later work. We could not read the full catalogue entry. Others may already have discussed the early date."
 reported_to: "not yet"
 community_contact: null
 ---
@@ -119,7 +119,7 @@ Soldiers fight snails at the ends of lines in a prayer book from Arras in northe
 
 On the front of leaf 61, a soldier in a helmet and chain mail hurls a javelin at a snail. A search limited to the margins would miss him.
 
-Emily Shartrand wrote that most books in Lilian Randall’s 1962 study date to 1290–1310 CE. In 2023 Shartrand reported 92 fights between snails and people in the Arras book. She wanted to know which opponent stood higher. She left these fights out because the narrow gaps put both on level ground.
+Emily Shartrand wrote that most books in Lilian Randall’s 1962 study date to 1290–1310 CE. In 2023 Shartrand reported 92 fights between snails and people in the Arras book. Shartrand wanted to know which opponent stood higher. Shartrand left these fights out because the narrow gaps put both on level ground.
 
 ## Methods
 

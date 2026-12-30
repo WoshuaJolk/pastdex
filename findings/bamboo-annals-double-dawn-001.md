@@ -111,10 +111,10 @@ data:
 known_check:
   date: "2026-12-23"
   sources:
-  - "F. Richard Stephenson (2008), a review of ancient reports of large solar eclipses. Section 3.1 discusses the double dawn and cites his 1992 study."
+  - "F. Richard Stephenson (2008), a review of ancient reports of large solar eclipses. Section 3.1 discusses the double dawn and cites the author’s 1992 study."
   - "Douglas J. Keenan (2002), a critique of astronomical dating in early Chinese history."
   - "Wang Sheng-hao (2024), a reassessment of the eclipse explanation for the double dawn."
-  result: "Stephenson raised the timing objection in 1992. In 2008 he put the Sun 9° to 11° below the horizon at peak. Keenan also questioned the match. Wang still favored 899 BC given the uncertainty in Earth’s rotation. The search record does not specify languages, a direct check of the 1992 paper or a search of print catalogues."
+  result: "Stephenson raised the timing objection in 1992. In 2008 the author put the Sun 9° to 11° below the horizon at peak. Keenan also questioned the match. Wang still favored 899 BC given the uncertainty in Earth’s rotation. The search record does not specify languages, a direct check of the 1992 paper or a search of print catalogues."
 reported_to: "not yet"
 community_contact: null
 ---

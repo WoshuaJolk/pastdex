@@ -1,0 +1,227 @@
+{
+  "1917": {
+    "counts": {
+      "raw": 3510,
+      "positive": 3510,
+      "groups": 667,
+      "ngdc": 3511,
+      "joined": 3502,
+      "bracket": 2333,
+      "one_day_code": 202,
+      "diff_t": 0,
+      "diff_L": 2,
+      "diff_B": 10,
+      "diff_U": 34,
+      "diff_A": 2,
+      "matched": 3457,
+      "clean_flags": 1
+    },
+    "tests": {
+      "day-1": [
+        3457,
+        3457
+      ],
+      "day+1": [
+        3457,
+        3457
+      ],
+      "sign_B": [
+        3436,
+        3457
+      ],
+      "sign_C": [
+        3397,
+        3455
+      ],
+      "nearest_swap": [
+        2093,
+        2299
+      ],
+      "limb_day": [
+        576,
+        576
+      ],
+      "single_day": [
+        192,
+        192
+      ]
+    },
+    "audit": {
+      "NASA differs from print": 26,
+      "unresolved suffix mapping": 2,
+      "NASA matches print": 1,
+      "inconsistent in print": 1
+    },
+    "secondary": {
+      "coherent_single_B": [
+        2263,
+        3457
+      ],
+      "coherent_track_B": [
+        1,
+        3457
+      ],
+      "coherent_date": [
+        3332,
+        3457
+      ],
+      "limb_B": [
+        575,
+        576
+      ],
+      "day_across_limb": [
+        198,
+        198
+      ]
+    }
+  },
+  "1918": {
+    "counts": {
+      "raw": 2905,
+      "positive": 2904,
+      "groups": 603,
+      "ngdc": 2891,
+      "joined": 2891,
+      "bracket": 1843,
+      "one_day_code": 192,
+      "diff_t": 13,
+      "diff_L": 4,
+      "diff_B": 5,
+      "diff_U": 22,
+      "diff_A": 2,
+      "matched": 2848,
+      "clean_flags": 0
+    },
+    "tests": {
+      "day-1": [
+        2848,
+        2848
+      ],
+      "day+1": [
+        2848,
+        2848
+      ],
+      "sign_B": [
+        2801,
+        2845
+      ],
+      "sign_C": [
+        2808,
+        2847
+      ],
+      "limb_day": [
+        475,
+        475
+      ],
+      "nearest_swap": [
+        1659,
+        1806
+      ],
+      "single_day": [
+        184,
+        184
+      ]
+    },
+    "audit": {
+      "NASA differs from print": 18,
+      "NASA matches print": 5,
+      "duplicate values under second ID": 1
+    },
+    "secondary": {
+      "coherent_single_B": [
+        1725,
+        2845
+      ],
+      "coherent_track_B": [
+        0,
+        2845
+      ],
+      "coherent_date": [
+        2768,
+        2845
+      ],
+      "limb_B": [
+        469,
+        474
+      ],
+      "day_across_limb": [
+        157,
+        157
+      ]
+    }
+  },
+  "1919": {
+    "counts": {
+      "raw": 2249,
+      "positive": 2249,
+      "groups": 450,
+      "ngdc": 2250,
+      "joined": 2244,
+      "bracket": 1448,
+      "one_day_code": 141,
+      "diff_t": 9,
+      "diff_L": 3,
+      "diff_B": 10,
+      "diff_U": 8,
+      "diff_A": 0,
+      "matched": 2214,
+      "clean_flags": 0
+    },
+    "tests": {
+      "day-1": [
+        2214,
+        2214
+      ],
+      "day+1": [
+        2214,
+        2214
+      ],
+      "sign_B": [
+        2210,
+        2214
+      ],
+      "sign_C": [
+        2178,
+        2213
+      ],
+      "single_day": [
+        139,
+        139
+      ],
+      "nearest_swap": [
+        1241,
+        1394
+      ],
+      "limb_day": [
+        364,
+        364
+      ]
+    },
+    "audit": {
+      "NASA differs from print": 10,
+      "NASA matches print": 3
+    },
+    "secondary": {
+      "coherent_single_B": [
+        1358,
+        2214
+      ],
+      "coherent_track_B": [
+        0,
+        2214
+      ],
+      "coherent_date": [
+        2150,
+        2214
+      ],
+      "limb_B": [
+        364,
+        364
+      ],
+      "day_across_limb": [
+        125,
+        125
+      ]
+    }
+  }
+}

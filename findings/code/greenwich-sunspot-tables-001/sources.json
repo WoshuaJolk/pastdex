@@ -1,0 +1,47 @@
+{
+  "1917_greenwich-observations.pdf": {
+    "url": "https://www.ngdc.noaa.gov/stp/space-weather/online-publications/greenwich/1917_greenwich-observations.pdf",
+    "bytes": 14441695,
+    "sha256": "ea2715a29121049e60192160c729c6e5f4da30806e457987c1c916aaba9f2fd2"
+  },
+  "g1917.txt": {
+    "url": "https://solarscience.msfc.nasa.gov/greenwch/g1917.txt",
+    "bytes": 266760,
+    "sha256": "e0ea7903132b7297d9d48b3dc98bc10ac00f52ae4a8ca7a2467672adcf96353c"
+  },
+  "1918_greenwich-observations.pdf": {
+    "url": "https://www.ngdc.noaa.gov/stp/space-weather/online-publications/greenwich/1918_greenwich-observations.pdf",
+    "bytes": 12488903,
+    "sha256": "da637cb5672fd042eb7590badac326d35485d7840c656fa016964531769d30ec"
+  },
+  "g1918.txt": {
+    "url": "https://solarscience.msfc.nasa.gov/greenwch/g1918.txt",
+    "bytes": 220780,
+    "sha256": "aeafdfc7a989b7080d405b75aa06bbc5d8afb5833275e541fb1c455d2587e13e"
+  },
+  "1919_greenwich-observations.pdf": {
+    "url": "https://www.ngdc.noaa.gov/stp/space-weather/online-publications/greenwich/1919_greenwich-observations.pdf",
+    "bytes": 10463745,
+    "sha256": "9b3c32aa7973d0f91eeffd55a41668dd88f3d71fff9de1089585a20f4b6c02cb"
+  },
+  "g1919.txt": {
+    "url": "https://solarscience.msfc.nasa.gov/greenwch/g1919.txt",
+    "bytes": 170924,
+    "sha256": "83b483d9550c101cb5afa76c2ebecece65644f99988884372b2ab82f78932c61"
+  },
+  "1917.FIN": {
+    "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-white-light-faculae/Greenwich_Faculae/1917/1917.FIN",
+    "sha256": "fceb9329b2e292b2193abcd80f51bf6e605105074fdaec7f42d15597616d4574",
+    "bytes": 566944
+  },
+  "1918.REV3.txt": {
+    "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-white-light-faculae/Greenwich_Faculae/1918/1918.REV3.txt",
+    "sha256": "e57a48a8e9dc5aa4f79dccde1f2852e22d075ea0b738781b550c0d175c7c2c68",
+    "bytes": 515780
+  },
+  "1919.REV3.txt": {
+    "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-white-light-faculae/Greenwich_Faculae/1919/1919.REV3.txt",
+    "sha256": "29e13fff93ed3d6ff22e4230bbb7888a1a765635710184be7014baacb0da609c",
+    "bytes": 428614
+  }
+}

@@ -52,6 +52,10 @@
       "at": "2026-12-30T06:52:41Z",
       "sha": "57d4889"
     },
+    "bm45967-nisannu-001": {
+      "at": "2026-12-31T20:06:45Z",
+      "sha": "9897ef0"
+    },
     "boisleux-psalter-hours-001": {
       "at": "2026-12-29T20:31:04Z",
       "sha": "cea2305"
@@ -490,6 +494,7 @@
     "87": "/asjp-word-lists-001",
     "88": "/bamboo-annals-double-dawn-001",
     "90": "/lunar-eclipses-1808-001",
-    "91": "/greenwich-sunspot-tables-001#followup-printed-disk-measures"
+    "91": "/greenwich-sunspot-tables-001#followup-printed-disk-measures",
+    "92": "/bm45967-nisannu-001"
   }
 }

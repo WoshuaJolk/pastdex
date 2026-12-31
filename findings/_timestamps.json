@@ -32,6 +32,10 @@
       "at": "2026-12-29T20:39:37Z",
       "sha": "db27653"
     },
+    "barcelona-1780-seasonal-homogenization-001": {
+      "at": "2026-12-31T22:12:14Z",
+      "sha": "cee5d0f"
+    },
     "barnatt-stone-circle-catalogue-001": {
       "at": "2026-12-29T20:46:48Z",
       "sha": "d1f74c4"
@@ -495,6 +499,7 @@
     "88": "/bamboo-annals-double-dawn-001",
     "90": "/lunar-eclipses-1808-001",
     "91": "/greenwich-sunspot-tables-001#followup-printed-disk-measures",
-    "92": "/bm45967-nisannu-001"
+    "92": "/bm45967-nisannu-001",
+    "93": "/barcelona-1780-seasonal-homogenization-001"
   }
 }

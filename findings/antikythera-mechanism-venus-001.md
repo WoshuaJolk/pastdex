@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "We hid the tooth counts for four known sets of back gears. The search included the published counts among its answers for all four, with several answers each time. We held out no text and propose no new reading."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -53,6 +53,18 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/antikythera-mechanism-venus-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Other shaft positions with a match (%)"
+    unit: "%"
+    mark: [1]
+    rows:
+      - "Full surviving range"
+      - "More typical sizes"
+      - "Narrowest range"
+    series:
+      - label: "Match rate"
+        values: [100, 90, 61]
   table:
     columns:
     - "Tooth sizes allowed"
@@ -77,7 +89,9 @@ viewer_data:
     caption: "We kept the 63-tooth gear last and tested positions every half millimetre from 20 to 40 mm. We counted a position if any combination gave the exact Venus ratio. Our cutoff was under 5%. Percentages are rounded."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/antikythera-mechanism-venus-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Freeth and colleagues (2021), A Model of the Cosmos in the ancient Greek Antikythera Mechanism, corrected supplement, Table S8 and Fig. S12c (doi 10.1038/s41598-021-84310-w). Freeth and colleagues (2006), Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism, Supplementary Notes 3, gear r1 (doi 10.1038/nature05357). Both consulted 2026-12-23. The 2021 supplement quotes Anastasiou and colleagues (2016), The Front Cover Inscription, and shows the Venus number in Fragment G, line 6 (Fig. S4b)."
 credit:

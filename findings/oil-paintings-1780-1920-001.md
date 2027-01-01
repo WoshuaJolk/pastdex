@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "No paintings or titles were held out for a separate test."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -52,6 +52,18 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/oil-paintings-1780-1920-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Change in red-to-green ratio (%)"
+    unit: "%"
+    mark: [3]
+    rows:
+      - "Lowest quarter of the sky"
+      - "Outside the sky (control)"
+      - "Low sky relative to control"
+    series:
+      - label: "Change"
+        values: [9.1, 8.8, 0.3]
   table:
     columns:
     - "Part of the picture"
@@ -73,7 +85,9 @@ viewer_data:
     caption: "Of 412 paintings, 19 matched the title search for dusk or dawn. We compared them with other works by the same painters. Each p value estimates how often shuffling titles within each painter’s work would give a result at least as large."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/oil-paintings-1780-1920-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "We used catalogue records and images from The Metropolitan Museum of Art, the National Gallery of Art in Washington, the Art Institute of Chicago and the Cleveland Museum of Art. We collected the images on 2026-12-23. The separate analysis used colour, year and sun angle from Table B1 in Zerefos and colleagues (2007), DOI 10.5194/acp-7-4027-2007."
 credit:

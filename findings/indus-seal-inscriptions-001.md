@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "No Indus reading was claimed. No Indus words or texts were held out for decipherment, so none were explained. For classification, each of the 18 comparison collections was held out with its entire family in turn, using samples of 120 examples per collection. The 49% score gives equal weight to the two groups."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -50,6 +50,22 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/indus-seal-inscriptions-001/comparison.csv", "rows": "row", "value": ["value", "comparison", "comparison_2"]}
+    x_label: "Accuracy (%)"
+    unit: "%"
+    mark: [1]
+    rows:
+      - "First 3 to 5 signs (main test)"
+      - "Last 3 to 5 signs"
+      - "No further trimming"
+    series:
+      - label: "Accuracy"
+        values: [49, 53, 63]
+      - label: "Chance"
+        values: [50, 50, 50]
+      - label: "Pass mark"
+        values: [85, 85, 85]
   table:
     columns:
     - "Signs used per example"
@@ -74,7 +90,9 @@ viewer_data:
     caption: "Each test drew 120 examples from each of the same 18 comparison collections. Accuracy averages the success rates for writing and badges equally. Some examples were already excerpts."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/indus-seal-inscriptions-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Collections used on 2026-12-23 included the public ICIT transcription of Indus inscriptions and the Cuneiform Digital Library Initiative catalogue and texts for Mesopotamian seals and bricks. Other writing came from Linear B word transcriptions, the Chinese Names Corpus (Chinese and Japanese names), Chinese Xinhua idioms, Chinese Poetry (Tang verse) and Latin and Māori Bible texts. The comparison symbols came from Richard Sproat’s collections (totem poles, Pictish stones, weather icons and emoticons), the SCA armorial, Lichess chess openings and The Session tune openings in ABC notation."
 credit:

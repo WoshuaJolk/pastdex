@@ -25,7 +25,7 @@ exposes_living_people: false
 tested_on: "We held out no texts or words for an independent test of authorship. In a separate exploratory check, we left out one book at a time. Small words correctly identified the source poem for 23 of 24 books of the Iliad and 22 of 24 books of the Odyssey."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -49,6 +49,22 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/iliad-odyssey-001/comparison.csv", "rows": "row", "value": ["value"], "range": ["low", "high"], "log": true}
+    x_label: "Difference in rhythm (bar: 95% range)"
+    mark: [2]
+    log: true
+    rows:
+      - "Two halves of the Odyssey"
+      - "Iliad and Odyssey"
+      - "Two halves of the Iliad"
+      - "Works and Days and the Shield"
+      - "Theogony and Works and Days"
+    series:
+      - label: "Difference"
+        values: [0.03, 0.08, 0.09, 0.43, 2]
+        low: [null, 0.04, null, null, null]
+        high: [null, 0.13, null, null, null]
   table:
     columns:
     - "Test"
@@ -87,7 +103,9 @@ viewer_data:
     caption: "The Greek and Latin word test compared pairs by one poet with pairs by different poets. It excluded lines marked as speech. The rhythm scores use SEDES tables and combine speech and narration. Scores near zero mean similar rhythms."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/iliad-odyssey-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "We accessed all datasets on 2026-12-23. The texts came from the Perseus Digital Library and Open Greek and Latin’s First1KGreek. SEDES revision b4de03d supplied Greek texts and metre tables. DICES revision 2badeef supplied speech ranges from release 1_0."
 credit:

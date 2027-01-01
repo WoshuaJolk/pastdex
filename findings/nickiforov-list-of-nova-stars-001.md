@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "No reports were held out to test the court pattern. In a separate test of 101 reports, all five known supernovae ranked in the top 20 only when we gave longer sightings extra weight. We had to guess that weight. With position and date alone, one ranked 48th."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -57,6 +57,20 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/nickiforov-list-of-nova-stars-001/comparison.csv", "rows": "row", "value": ["value", "comparison"]}
+    x_label: "Average overlap with the celestial court (%)"
+    unit: "%"
+    mark: [1]
+    rows:
+      - "Before AD 300"
+      - "AD 300–899"
+      - "From AD 900"
+    series:
+      - label: "Guest stars"
+        values: [57, 41, 26]
+      - label: "Comet first sightings"
+        values: [18, 29, 28]
   table:
     columns:
     - "Period"
@@ -86,7 +100,9 @@ viewer_data:
     caption: "We counted reports with more than half their weighted sky area inside the court. Percentages show each group’s mean share inside. Before AD 300, two-sided tests gave p = 0.00012 for counts (Fisher’s exact test) and p = 0.00006 for means (400,000 shuffles). Both values are unadjusted."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/nickiforov-list-of-nova-stars-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Mihael G. Nickiforov (2010), List of nova stars, appendix to Estimate of the Chinese astronomy development through the descriptions of nova observations, Bulgarian Astronomical Journal 13, 116–139. The list draws on Xu, Pankenier and Jiang (2000), East Asian Archaeoastronomy. Chinese Wikisource supplied the dynastic histories and Goryeosa. The AD 64 account appears in a note in the Hou Han shu (後漢書, 卷101). The map used Stellarium’s Chinese star patterns and star positions from the Hipparcos part of The Hipparcos and Tycho Catalogues (ESA, 1997, VizieR I/239). The separate explosion test used the General Catalogue of Variable Stars (VizieR B/gcvs). We accessed the list, digital texts and sky data on 2026-12-23."
 credit:

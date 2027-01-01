@@ -25,7 +25,7 @@ exposes_living_people: false
 tested_on: "Nothing was held out for decipherment. Pre-registered synthetic power checks injected a +10% rain signal into 16 shifted calendars (detected in 1/16; 13/16 required about +35%), causing the study to report INCONCLUSIVE (UNDERPOWERED) under its frozen rule."
 discoverer: "Ricardo Pinho (@rpinho)"
 discovered_date: "2026-12-12"
-viewer: table
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -54,6 +54,23 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet (2 blind AI referee rounds, ACCEPT)"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/rain-after-bombing-raids-2026/comparison.csv", "rows": "row", "value": ["value", "comparison"], "range": ["low", "high"]}
+    x_label: "Change in rain (%, bars: range in the table)"
+    unit: "%"
+    line: {"at": 0, "label": "No change"}
+    mark: [3]
+    rows:
+      - "Downwind, raid day + 3 days"
+      - "Upwind, raid day + 3 days"
+      - "Downwind relative to upwind"
+    series:
+      - label: "Frozen exposure (n = 429)"
+        values: [-20, -13.4, -6.6]
+        low: [-36, -30.8, -18.3]
+        high: [-2.2, 6.3, 8]
+      - label: "De-duplicated (n = 258)"
+        values: [-17, -9.7, -7.7]
   table:
     columns:
     - "Station group (25-300 km)"
@@ -71,7 +88,9 @@ viewer_data:
       - "-7.7% [-23.1, +10.5]"
 reproduce:
   command: "sh run_all.sh"
-  files: []
+  files:
+    - path: findings/code/rain-after-bombing-raids-2026/comparison.csv
+      label: The numbers in the chart
   repo: "https://github.com/rpinho/rain-after-bombing-raids"
   data_inputs: "USAF THOR WWII mission database (THOR_WWII_DATA_CLEAN.csv), ECA&D blended daily station precipitation (Klein Tank et al. 2002), and NOAA-CIRES-DOE 20th Century Reanalysis V3 winds (Slivinski et al. 2019)."
 credit:

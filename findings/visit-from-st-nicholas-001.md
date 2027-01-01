@@ -23,7 +23,7 @@ exposes_living_people: false
 tested_on: "We claim no attribution. We ran leave-one-poem-out cross-validation on 63 undisputed poems (31 by Clement Clarke Moore, 32 by Henry Livingston Jr.) and 1,000 open-set General Impostors trials against 26 poems by 10 19th-century contemporaries. Head-to-head lexical accuracy reached 88.9% to 96.8%, but open-set recall for Livingston was 46.9% and neither author passed open-set verification on the disputed 545-word poem."
 discoverer: "Ricardo Pinho (@rpinho)"
 discovered_date: "2026-12-24"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -49,6 +49,17 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet (3-agent cross-lab AI audit completed)"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/visit-from-st-nicholas-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Known poems assigned correctly (%)"
+    unit: "%"
+    rows:
+      - "Cosine Delta: points to Livingston"
+      - "Character n-grams: points to Livingston"
+      - "Prosody and meter: points to Moore"
+    series:
+      - label: "Correct"
+        values: [88.9, 96.8, 85.7]
   table:
     columns:
     - "Test family"
@@ -83,7 +94,9 @@ viewer_data:
     caption: "Leave-one-poem-out (LOPO) accuracy covers 31 Moore and 32 Livingston poems. Open-set General Impostors tests against 26 poems by 10 19th-century contemporaries (all deceased before 1895) reject both candidates."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/visit-from-st-nicholas-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "1823 Troy Sentinel text of A Visit from St. Nicholas (545 words); 31 poems (21,258 words) from Clement C. Moore, Poems (New York: Bartlett & Welford, 1844, Archive.org poemsmoor00moorrich, excluding the disputed poem); 32 poems (6,398 words) from Henry Livingston Jr. manuscript transcriptions (henrylivingston.com, 1775-1788); 26 impostor poems (11,844 words) by 10 19th-century poets from Wikisource."
 credit:

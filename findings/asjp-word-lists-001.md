@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "We held out each region in turn. We learned from families with no lists there and tested word pairs in families assigned to that region. The score beat chance in 6 of 6 held-out regions. Across 373 families it averaged 58.7%, with half credit for ties. In separate tests, the clues helped identify 13 of 40 meanings, including “tongue” and “knee”, after allowing for repeated tests. No new reading is claimed."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -52,6 +52,25 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/asjp-word-lists-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Matching score (%)"
+    unit: "%"
+    line: {"at": 50, "label": "Chance"}
+    mark: [1]
+    rows:
+      - "All 373 families"
+      - "Mean of 20 shuffles"
+      - "Best shuffle"
+      - "Africa"
+      - "Australia"
+      - "North America"
+      - "Papua-Pacific"
+      - "Eurasia"
+      - "South America"
+    series:
+      - label: "Matching score"
+        values: [58.7, 50.1, 51.3, 60.8, 60.8, 59.1, 58, 57.9, 57.6]
   table:
     columns:
     - "Test or comparison"
@@ -82,7 +101,9 @@ viewer_data:
     caption: "Each family counted equally. Ties earned half a point. We learned the clues outside each test region. The shuffle scores combine all regions. Some shuffles also met the planned rule for a positive result."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/asjp-word-lists-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Søren Wichmann and colleagues (eds.), The ASJP Database, version 21 (2025), CLDF release, doi:10.5281/zenodo.16736409."
 credit:

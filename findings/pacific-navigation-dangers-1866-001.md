@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "We held out 746 usable entries south of 5° north for the pair test. The rule flagged 16 entries in 8 pairs. The test alone could not confirm copying for any of the 16."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -59,6 +59,22 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/pacific-navigation-dangers-1866-001/comparison.csv", "rows": "row", "value": ["value", "comparison"], "log": true}
+    x_label: "Number found (log scale)"
+    mark: [1]
+    log: true
+    rows:
+      - "Pairs among 746 held-out entries"
+      - "Right coast, 32 controls"
+      - "Right coast, 274 phantoms"
+      - "Near land after reversing directions"
+      - "Near land after a shift of 1 or 10 degrees"
+    series:
+      - label: "Found"
+        values: [8, 15, 86, 39, 91]
+      - label: "Expected by chance"
+        values: [2, 8.8, 62, 36, 70]
   table:
     columns:
     - "Test"
@@ -85,7 +101,9 @@ viewer_data:
     caption: "We shuffled longitudes 5,000 times for the pair count. For coast tests, we moved positions north or south in deep water to estimate chance. The 32 phantoms with shared names formed a control. The last three rows cover 274 phantoms. A 1-degree shift worked no better than 1.25 degrees."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/pacific-navigation-dangers-1866-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "U.S. Navy, Bureau of Navigation, A List of the Reported Dangers to Navigation in the Pacific Ocean (1866). Bavarian State Library scan, Internet Archive 10059912bsb. GSHHG 2.3.7 full-resolution shorelines and ETOPO 2022 ocean floor elevations."
 credit:

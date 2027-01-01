@@ -1,0 +1,4 @@
+row,value,comparison,low,high
+"Downwind, raid day + 3 days",-20.0,-17.0,-36.0,-2.2
+"Upwind, raid day + 3 days",-13.4,-9.7,-30.8,6.3
+Downwind relative to upwind,-6.6,-7.7,-18.3,8.0

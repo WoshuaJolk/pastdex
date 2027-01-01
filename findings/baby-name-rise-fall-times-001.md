@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "We set aside six datasets while developing the test on US records. The proposed law passed in 0 of 5 usable datasets (France, Norway, Ontario, Israel’s Jewish sector and Scotland). Quebec had only 29 usable names. The separate slow-fade test passed in 4 of 5, all except Scotland."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -57,6 +57,23 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/baby-name-rise-fall-times-001/comparison.csv", "rows": "row", "value": ["value", "comparison"], "range": ["low", "high"]}
+    x_label: "Link between rise and fall, b (bars: 95% range)"
+    rows:
+      - "US"
+      - "France"
+      - "Norway"
+      - "Ontario"
+      - "Israel (Jewish sector)"
+      - "Scotland"
+    series:
+      - label: "Real names"
+        values: [0.18, 0.08, 0.18, 0.16, 0.16, 0.09]
+        low: [0.14, 0.02, 0.1, 0.05, -0.04, -0.21]
+        high: [0.23, 0.14, 0.27, 0.26, 0.41, 0.47]
+      - label: "Highest control"
+        values: [0.12, 0.34, 0.33, 0.35, 0.12, 0.36]
   table:
     columns:
     - "Place"
@@ -105,7 +122,9 @@ viewer_data:
     caption: "The link b measures how rise and fall times vary together. Only the US, where we developed the test, had a 95% range entirely above all three selected random controls. Fall/rise divides the typical fall time by the typical rise time."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/baby-name-rise-fall-times-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Yearly first-name counts by sex, accessed 2026-12-23. US (babynames 1.0.1), Scotland (ukbabynames 0.3.0), Ontario (onbabynames 0.0.1), Quebec (prenoms 0.0.1) and Israel’s Jewish sector (babynamesIL 0.2.3) came from CRAN packages. Statistics Norway supplied names in table 10467 and births in table 05803. For France we used a copy of INSEE’s national first-name file."
 credit:

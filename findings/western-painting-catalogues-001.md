@@ -25,7 +25,7 @@ exposes_living_people: false
 tested_on: "No catalogue items were held out, so no held-out items were explained. Detection was checked by planting golden rectangles in shuffled samples, with 40 trials at each setting."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -49,6 +49,21 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/western-painting-catalogues-001/comparison.csv", "rows": "row", "value": ["value", "comparison"]}
+    x_label: "Paintings within 1% of the golden ratio"
+    mark: [1, 2]
+    rows:
+      - "All paintings"
+      - "All paintings, adjusted for nearby shapes"
+      - "22,107 French records initially missed"
+      - "1600 to 1799 CE"
+      - "1600 to 1799 CE, each size once per painter"
+    series:
+      - label: "Found"
+        values: [1024, 1024, 330, 241, 201]
+      - label: "Expected by chance"
+        values: [1101, 1003, 363, 220, 190]
   table:
     columns:
     - "Catalogue sample"
@@ -76,7 +91,9 @@ viewer_data:
     caption: "Matches fall within 1% of the golden ratio. The ± figures give one standard deviation, a measure of how much counts varied across shuffles. The adjustment and the count of distinct sizes came later. The French records and period samples are part of the total."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/western-painting-catalogues-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Museum data used on 2026-12-23 included the Metropolitan Museum of Art Open Access catalogue, National Gallery of Art (Washington) open data, Art Institute of Chicago collection data, Cleveland Museum of Art Open Access data, Tate artwork data (2014 release), Museum of Modern Art (MoMA) collection data and the French Ministry of Culture's Collections des musées de France, base Joconde."
 credit:

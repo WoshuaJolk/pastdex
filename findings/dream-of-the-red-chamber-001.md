@@ -25,7 +25,7 @@ exposes_living_people: false
 tested_on: "We used the split after chapter 80 in the 1791 edition of Dream of the Red Chamber. We held out each chapter in turn, along with up to two chapters on either side. The test placed 116 of 120 held-out chapters on the correct side. It missed chapters 11, 67, 83 and 85. A separate sharpness test held out 10 chapters on each side of each split and scored the groups as a whole. We claim no new reading."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -49,6 +49,17 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/dream-of-the-red-chamber-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Sharpness of the style shift"
+    mark: [2]
+    rows:
+      - "998 places in 20 novels (median)"
+      - "After chapter 80, 1791 edition"
+      - "42 joins between seven sequels (median)"
+    series:
+      - label: "Score"
+        values: [0.65, 2.69, 7.72]
   table:
     columns:
     - "Where we tested"
@@ -69,7 +80,9 @@ viewer_data:
     caption: "Higher scores mean sharper shifts. The median is the middle score. A quarter of the novels credited to one writer had a sharper break somewhere. A few joins between sequels by different writers scored lower under other settings. Texts from Chinese Wikisource."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/dream-of-the-red-chamber-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Chinese Wikisource collection dated 2026-12-03. We used the 1791 Cheng-Jia (程甲本) and 1792 Cheng-Yi (程乙本) editions of Dream of the Red Chamber and a mixed manuscript transcription (脂硯齋重評石頭記). The wider study included 21 novels credited to one writer, eight Red Chamber sequels, Water Margin and its continuations. Four sequels also appear among the 21 novels."
 credit:

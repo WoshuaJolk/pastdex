@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "Nothing was held out. We used all 28 medieval figures in the 16 comparisons. The American Civil War cases were a separate control."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -51,6 +51,38 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/medieval-war-chronicles-001/comparison.csv", "rows": "row", "value": ["value"], "range": ["low", "high"], "log": true}
+    x_label: "Army size in the chronicle ÷ size in the records (log scale)"
+    unit: "×"
+    line: {"at": 1, "label": "Matches the records"}
+    mark: [1]
+    log: true
+    rows:
+      - "Medieval sample, 16 comparisons (middle 95%)"
+      - "French men-at-arms to Scotland, 1385: Froissart"
+      - "English at Agincourt, 1415: English, four figures"
+      - "English landing in Normandy, 1417: the chaplain"
+      - "English at Agincourt, 1415: French, three figures"
+      - "English at Crécy, 1346: Froissart"
+      - "Knolles’s raid, 1370: Froissart"
+      - "English at Formigny, 1450: French writers"
+      - "Edward IV in France, 1475: Commynes and Basin"
+      - "Falkirk riders, 1298: Hemingburgh"
+      - "English in Scotland, 1385: Froissart"
+      - "English at Bannockburn, 1314: Scottish tradition"
+      - "Falkirk foot soldiers, 1298: cited by Ramsay"
+      - "French at Agincourt, 1415: French writers"
+      - "French at Agincourt, 1415: English, five figures"
+      - "English in Scotland, 1385: English writers"
+      - "Irish at Rouen, 1418: Monstrelet"
+      - "US Civil War control, the enemy"
+      - "US Civil War control, own army"
+    series:
+      - label: "Ratio"
+        values: [2.5, 0.76, 0.99, 1.64, 1.67, 1.87, 1.93, 2, 2.22, 2.92, 4.88, 5.56, 6.4, 7.22, 10, 12.61, 16, 1.7, 0.77]
+        low: [1.7, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 1, null]
+        high: [6.4, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 2.4, null]
   table:
     columns:
     - "Force or test"
@@ -140,7 +172,9 @@ viewer_data:
     caption: "Divide the reported count by the comparison estimate. A ratio of 1 means agreement. The highlighted rows are the two middle cases. Dates refer to campaigns in CE. The Civil War controls are separate."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/medieval-war-chronicles-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Comparison table compiled on 2026-12-23. We used Ramsay’s English Historical Review articles (1903 and 1914) and Lancaster and York (volumes I and II). We also used Nicolas (1833, pp. 75 and 109), Morris (1901) and Froissart’s Chronicles in Thomas Johnes’s translation (volumes I and II). English Wikipedia supplied Battle of Agincourt (revision 1387925342, summarising Curry and Rogers) and English invasion of Scotland (1385) (revision 1383694166). The American Civil War control used Thomas L. Livermore, Numbers and Losses in the Civil War in America (1901), the Official Records of the Union and Confederate Armies and Battles and Leaders of the Civil War, part II."
 credit:

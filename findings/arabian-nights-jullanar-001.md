@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "No tales or phrases were held out for the phrase comparison. We used Hindawi to identify the tales in Alwaraq."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -55,6 +55,20 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/arabian-nights-jullanar-001/comparison.csv", "rows": "row", "value": ["value", "comparison"]}
+    x_label: "Share of distinctive phrases found in Mahdi’s text (%)"
+    unit: "%"
+    mark: [1]
+    rows:
+      - "Jullanar of the Sea"
+      - "Nima and Num (continuation)"
+      - "All other controls, at most"
+    series:
+      - label: "Hindawi edition"
+        values: [11.4, 7.9, 0.6]
+      - label: "Alwaraq edition"
+        values: [10.7, 7.4, 0.5]
   table:
     columns:
     - "Tale or group"
@@ -78,7 +92,9 @@ viewer_data:
     caption: "Each percentage gives the share of a tale’s distinctive four-word phrases found in Mahdi’s main text, including the continuation. A phrase counts as distinctive if it occurs in only one tale in that Egyptian text. The ranges cover the nine known tales."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/arabian-nights-jullanar-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "OpenITI v2025.1.9 (DOI 10.5281/zenodo.17767721). We compared the Hindawi and Alwaraq Egyptian texts of the Arabian Nights with a machine transcription of part 1 of Muhsin Mahdi’s 1984 Arabic edition."
 credit:

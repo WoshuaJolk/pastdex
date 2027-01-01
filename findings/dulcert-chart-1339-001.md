@@ -25,7 +25,7 @@ exposes_living_people: false
 tested_on: "Nothing was held out. We used all 104 landmarks on one chart. We later repeated the test without six doubtful identifications."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -53,6 +53,21 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/dulcert-chart-1339-001/comparison.csv", "rows": "row", "value": ["value", "comparison", "comparison_2"]}
+    x_label: "Disagreement between corrections (km)"
+    rows:
+      - "0–100 km apart"
+      - "100–200 km apart"
+      - "200–400 km apart"
+      - "400–800 km apart"
+    series:
+      - label: "Dulcert’s chart"
+        values: [12.5, 17.1, 19.3, 20.5]
+      - label: "Independent errors"
+        values: [18.9, 18.8, 18.6, 18.2]
+      - label: "Sailing model"
+        values: [12.6, 15.9, 18.3, 19.4]
   table:
     columns:
     - "Distance within a region"
@@ -82,7 +97,9 @@ viewer_data:
     caption: "Higher scores mean less agreement between corrections within a region. The two simulations show median scores. The best match used one voyage per leg and 10 km of drawing error. Our reconstruction failed a separate check against Nicolai’s estimates."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/dulcert-chart-1339-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "We used the Bibliothèque nationale de France scan of Dulcert’s 1339 CE chart via Wikimedia Commons (btv1b52503220z) and the Natural Earth 1:10m coastline on 2026-12-23. We also read Roelof Nicolai’s 2014 Utrecht University thesis (handle 1874/291367) and Tome Marelić’s 2026 study of the Carta Riccardiana (DOI 10.5194/hgss-17-83-2026)."
 credit:

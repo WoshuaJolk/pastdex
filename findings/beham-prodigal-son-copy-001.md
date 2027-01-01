@@ -25,7 +25,7 @@ exposes_living_people: false
 tested_on: "Ten known visual pairs were kept aside, and 9 were explained by the matching rule. No text was held out, and no reading or translation is claimed."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -50,6 +50,17 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/beham-prodigal-son-copy-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Fine-detail points that match"
+    mark: [2, 3]
+    rows:
+      - "Two Beham impressions (same plate)"
+      - "Unnamed print and Beham impression A"
+      - "Unnamed print and Beham impression B"
+    series:
+      - label: "Matching points"
+        values: [1789, 18, 23]
   table:
     columns:
     - "Comparison"
@@ -78,7 +89,9 @@ viewer_data:
     caption: "Fine-detail matching points counted between prints. The first row is the same-plate control. The lower counts support a different plate, while the last two rows show false matches in broader controls."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/beham-prodigal-son-copy-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Met Open Access collection data, National Gallery of Art open data, Art Institute of Chicago public collection data and Cleveland Museum of Art Open Access data, accessed 2026-12-23. Public object images from the Met, Cleveland and National Gallery of Art records were compared."
 credit:

@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "No texts or words were held aside for a blind test, so there were no explained items. Controls comprised four known joins and five long poems, and Judith was compared with 18 other texts."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -52,6 +52,21 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/beowulf-copyist-style-shift-001/comparison.csv", "rows": "row", "value": ["value", "comparison", "comparison_2"]}
+    x_label: "Difference in style (0 = the same habits)"
+    rows:
+      - "Letter groups as spelled"
+      - "Letter groups, variants merged"
+      - "Consonants only"
+      - "Small words"
+    series:
+      - label: "Beowulf, at the copyist change"
+        values: [0.27, 0.11, 0.05, 0.1]
+      - label: "Within one poem (control)"
+        values: [0.13, 0.13, 0.14, 0.25]
+      - label: "Closest different poems"
+        values: [0.16, 0.15, 0.1, 0.21]
   table:
     columns:
     - "Comparison"
@@ -83,7 +98,9 @@ viewer_data:
     caption: "Difference scores are compared within each row. Zero means the same habits. The control is the largest gap between halves of five long poems."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/beowulf-copyist-style-shift-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "The Anglo-Saxon Poetic Records, Oxford Text Archive item 1936, accessed 2026-12-23, CC BY-NC-SA 3.0. Replication code and notebook cited in the report, accessed 2026-12-23, licence not recorded in our notes."
 credit:

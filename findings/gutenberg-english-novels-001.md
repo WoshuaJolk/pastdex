@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "No reading is claimed. For each prediction in the main sample, we held out the author during punctuation training. The models matched 2 of 2 period averages within 1%. The early test covered 79 books dated 1800–1849 and the later test covered 146 dated 1900–1930. We did not score how many individual books the models explained. In a separate check, predictions differed by less than 5% for 17 of 17 edition pairs with the early model and 15 of 17 with the later model. Some of these books also appeared in training."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -60,6 +60,17 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/gutenberg-english-novels-001/comparison.csv", "rows": "row", "value": ["value", "comparison"]}
+    x_label: "Predicted words per sentence"
+    rows:
+      - "Early model (1800–1849)"
+      - "Later model (1900–1930)"
+    series:
+      - label: "Novels from 1900–1930"
+        values: [19.6, 15.3]
+      - label: "Novels from 1800–1830"
+        values: [26.2, 21.8]
   table:
     columns:
     - "Prose or test"
@@ -88,7 +99,9 @@ viewer_data:
     caption: "The first two rows show predictions. Read across to change the model and down to change the prose. Both misses were in Defoe novels. In a separate test, 94.4% of 1,000 shuffles of book dates showed no clear trend. The target was at least 95%."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/gutenberg-english-novels-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Project Gutenberg novels in English, matched to dates inferred from HathiTrust records in NovelTM Datasets for English-Language Fiction, 1700–2009. The edition check paired Text Creation Partnership transcriptions with Gutenberg texts. A separate check used Gutenberg’s US State of the Union messages (1790–2008). Accessed 2026-12-23."
 credit:

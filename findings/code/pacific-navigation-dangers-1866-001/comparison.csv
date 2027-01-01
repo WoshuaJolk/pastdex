@@ -1,0 +1,6 @@
+row,value,comparison
+Pairs among 746 held-out entries,8,2.0
+"Right coast, 32 controls",15,8.8
+"Right coast, 274 phantoms",86,62
+Near land after reversing directions,39,36
+Near land after a shift of 1 or 10 degrees,91,70

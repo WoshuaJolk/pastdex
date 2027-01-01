@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "No museum items were held out. In a separate blind control, the AI identified the correct turn for 44 of 51 computer-made patterns."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -54,6 +54,19 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/islamic-textiles-and-ornament-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Patterns that line up after a third or sixth of a turn (%)"
+    unit: "%"
+    mark: [1]
+    rows:
+      - "Cloth from Islamic lands (2 of 108)"
+      - "Cloth from elsewhere (1 of 160)"
+      - "Arab and Seljuk ornament (259 of 714)"
+      - "Sindhi block prints (0 of 71)"
+    series:
+      - label: "Patterns"
+        values: [1.9, 0.6, 36.3, 0]
   table:
     columns:
     - "Sample"
@@ -107,7 +120,9 @@ viewer_data:
     caption: "A match means the whole design lines up after the turn. The AI counted near matches on museum cloth. The partial turn rows include only designs from each sample that line up before a full turn. We combined Erbudak and Onat’s figures for ornament. Hann recorded the block prints."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/islamic-textiles-and-ornament-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Open access photographs from the Cleveland Museum of Art and the Metropolitan Museum, sampled 2026-12-23. Mehmet Erbudak and Selim Onat, ornament symmetry tables for their 2020 study (arXiv 2011.10973). Michael Andrew Hann, Classification and Analysis of Regular Geometric Patterns with Particular Reference to Textiles, University of Leeds doctoral thesis (1991), appendices 1 to 5. We consulted the tables and thesis on 2026-12-23. We made the controls and labelled the photographs that day. The first two Cleveland numbers identify the velvets. The third identifies the match from elsewhere."
 credit:

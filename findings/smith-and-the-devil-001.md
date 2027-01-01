@@ -24,7 +24,7 @@ exposes_living_people: false
 tested_on: "We held nothing out. We used all 275 recorded tales and tested the method on invented tales as a control."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -49,6 +49,20 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/smith-and-the-devil-001/comparison.csv", "rows": "row", "value": ["value", "comparison"], "range": ["low", "high"]}
+    x_label: "Tales per run (bars: range over 56 runs)"
+    rows:
+      - "Clustered on the tree"
+      - "Clustered and at least 50%"
+      - "Clustered and at least 87%"
+    series:
+      - label: "Invented tales, mean"
+        values: [54, 21, 4]
+        low: [32, 12, 1]
+        high: [82, 31, 8]
+      - label: "Recorded tales"
+        values: [97, 20, 2]
   table:
     columns:
     - "Test"
@@ -74,7 +88,9 @@ viewer_data:
     caption: "Each set began with 275 tales. The percentages give the estimated chance that Proto-Indo-European speakers knew a tale. Both thresholds apply only to tales that clustered on the tree. We skipped the neighbour check for both recorded and invented tales. The means are rounded."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/smith-and-the-devil-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Sara Graça da Silva and Jamshid J. Tehrani (2016), Comparative phylogenetic analyses uncover the ancient roots of Indo-European folktales, article and supplementary tables. Bouckaert et al. (2012), Indo-European language tree from Phlorest. The separate worldwide comparison used a copy of Yuri Berezkin and E. Duvakin’s catalogue of mythological motifs on 2026-12-23."
 credit:

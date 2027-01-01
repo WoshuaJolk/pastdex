@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "No texts were held out. The study counts recorded ages and proposes no new reading."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -52,6 +52,20 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/latin-epitaphs-001/comparison.csv", "rows": "row", "value": ["value"], "range": ["low", "high"]}
+    x_label: "Rounding score (bars: 95% range)"
+    mark: [1, 3]
+    rows:
+      - "Age down to the day"
+      - "Years and months, no days"
+      - "Years alone"
+      - "“More or less”"
+    series:
+      - label: "Score"
+        values: [21, 27, 51, 66]
+        low: [18, 21, 50, 60]
+        high: [25, 32, 53, 71]
   table:
     columns:
     - "How age was recorded"
@@ -85,7 +99,9 @@ viewer_data:
     caption: "Ages 23 to 62. Some inscriptions give several ages. If ages are evenly spread, 20% end in 0 or 5 and the score is 0. A smaller share gives a negative score. If all end in 0 or 5, the score is 100. The Wikidata scores follow birth years 1880, 1900 and 1915 in that order."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/latin-epitaphs-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Latin Inscriptions in Space and Time (LIST) v1.2, Zenodo 10473706. It includes texts from Heidelberg (EDH) and Clauss-Slaby (EDCS) and hand-recorded ages from Heidelberg. The control used Wikidata birth and death dates on 2026-12-23 for people born in 1880, 1900 and 1915."
 credit:

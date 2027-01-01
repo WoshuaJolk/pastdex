@@ -25,7 +25,7 @@ exposes_living_people: false
 tested_on: "No movements were held out. The later test used the same music with a new set of random numbers."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -63,6 +63,18 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/bach-humdrum-dcmlab-scores-001/comparison.csv", "rows": "row", "value": ["value", "comparison"]}
+    x_label: "Matches"
+    mark: [1]
+    rows:
+      - "Six planned counts"
+      - "Three note counts, chosen later"
+    series:
+      - label: "Found"
+        values: [94, 58]
+      - label: "Expected from nearby counts"
+        values: [149, 53.7]
   table:
     columns:
     - "Bach test"
@@ -83,7 +95,9 @@ viewer_data:
     caption: "One movement can have several matches. The last column shows how often random sets scored as well as or better than Bach’s numbers. With the three later counts, other composers had 26 matches against 25.7 expected in 562 movements."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/bach-humdrum-dcmlab-scores-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "All scores were accessed on 2026-12-23. The Humdrum scores are J. S. Bach’s The Well-Tempered Clavier, 370 Four-Part Chorales, Inventions, The Art of the Fugue and Musical Offering. They also include Vivaldi’s Op. 6. DCMLab supplied note and measure tables for J. S. Bach’s English and French Suites and Solo Pieces. Other DCMLab collections include Corelli’s Trio Sonatas, Couperin’s L’art de toucher le clavecin and Concerts Royaux, C. P. E. Bach’s Works for Keyboard, Frescobaldi’s Fiori Musicali and Handel’s The Harmonious Blacksmith. We also used J. C. Bach’s Keyboard Sonatas, Schütz’s Kleine Geistliche Konzerte, Pergolesi’s Stabat Mater, Scarlatti’s Keyboard Sonatas, Sweelinck’s Organ Pieces and W. F. Bach’s Piano Sonatas. The Zenodo identifiers follow that order. DCMLab’s The Chorales was used only to compare editions."
 credit:

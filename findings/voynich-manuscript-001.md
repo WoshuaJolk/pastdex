@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "We held out 529 comparison passages of 1,000 words each. These included Arabic and French texts, four kinds of cipher and four ways to make nonsense. The test correctly classified 389 passages. It got 207 of 209 ordinary language passages right, 91 of 160 cipher passages and 91 of 160 nonsense passages. We claim no reading. None of the six Voynich page groups had a known answer to score."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -49,6 +49,18 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/voynich-manuscript-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Balanced accuracy (%)"
+    unit: "%"
+    mark: [1, 2]
+    rows:
+      - "Familiar methods"
+      - "Unfamiliar methods"
+      - "Same unfamiliar passages, labels shuffled"
+    series:
+      - label: "Accuracy"
+        values: [95, 71, 35]
   table:
     columns:
     - "Test passages"
@@ -70,7 +82,9 @@ viewer_data:
     caption: "The test sorted 1,000-word comparison passages with known answers. Balanced accuracy gives equal weight to ordinary language, cipher and nonsense. We set the pass mark at 80% in advance. Shuffling the training labels averaged 35%, close to three-way chance."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/voynich-manuscript-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "We obtained the data on 2026-12-23. We used René Zandbergen and Gabriel Landini’s Voynich transcription, version 3b, dated 2025-05-13. Daniel E. Gaskell and Claire L. Bowern’s collection supplied meaningful texts and volunteer gibberish. Luke Lindemann and Claire Bowern’s collection supplied historical texts and Wikipedia samples. We used Michael A. Greshko’s tables from The Naibbe cipher: a substitution cipher that encrypts Latin and Italian as Voynich Manuscript-like ciphertext (Cryptologia, 2025). We also used sample text from Torsten Timm and Andreas Schinner’s supporting materials."
 credit:

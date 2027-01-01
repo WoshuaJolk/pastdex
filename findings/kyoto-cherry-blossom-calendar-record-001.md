@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "Nothing was held out. We tested an association in published dates. We propose no new reading of any text."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -54,6 +54,19 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/kyoto-cherry-blossom-calendar-record-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Bloom date compared with nearby years (days)"
+    line: {"at": 0, "label": "Nearby years"}
+    caption: "Negative numbers mean earlier blooms."
+    rows:
+      - "Month starts on days 82–89"
+      - "Month starts on days 90–97"
+      - "Month starts on days 98–105"
+      - "Month starts on days 106–114"
+    series:
+      - label: "Days later"
+        values: [-1.3, -1.2, 0.8, 1.4]
   table:
     columns:
     - "Group or test"
@@ -130,7 +143,9 @@ viewer_data:
     caption: "The first four rows group springs by the start of the regular third lunar month. January 1 is day one of the Gregorian year. Early and late are averages. Slopes show days of change per day of later start, ± one standard error. The four planned tests required p < 0.0125."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/kyoto-cherry-blossom-calendar-record-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Aono, Kazui and Saito’s Kyoto series, NOAA Paleoclimatology study 26430. DataHub retrieved the spreadsheet on 19 December 2026. Both copies contain the same 827 dates. See Aono and Kazui (2008), section 2.1, and Aono and Saito (2010). Calendar conversions use jcalendaR 0.1.0 and the manakai tables. Ice dates come from NSIDC G01377. Sharma and colleagues (2016) discuss the ice records. Other comparisons use Met Office HadCET monthly means for Central England and eVolv2k version 4, PANGAEA 971968."
 credit:

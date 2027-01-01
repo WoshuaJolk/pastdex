@@ -1,0 +1,5 @@
+row,value,comparison,comparison_2
+Letter groups as spelled,0.27,0.13,0.16
+"Letter groups, variants merged",0.11,0.13,0.15
+Consonants only,0.05,0.14,0.1
+Small words,0.1,0.25,0.21

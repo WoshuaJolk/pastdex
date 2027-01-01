@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "No plays were held out for an independent test. We hid each of the three list sizes in turn, keeping the counts of plays traced elsewhere. Four of 12 predictions passed."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -55,6 +55,23 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/henslowe-diary-herbert-licences-001/comparison.csv", "rows": "row", "value": ["value", "comparison", "comparison_2"]}
+    x_label: "Plays on the list"
+    rows:
+      - "Licences, from purchases"
+      - "Licences, from performances"
+      - "Performances, from purchases"
+      - "Performances, from licences"
+      - "Purchases, from performances"
+      - "Purchases, from licences"
+    series:
+      - label: "Predicted, firm matches"
+        values: [102, 71, 89, 33, 75, 40]
+      - label: "Actual size"
+        values: [38, 38, 62, 62, 108, 108]
+      - label: "Predicted, with possible matches"
+        values: [84, 38, 136, 62, 49, 49]
   table:
     columns:
     - "Share taken from"
@@ -99,7 +116,9 @@ viewer_data:
     caption: "The last two columns give rounded predictions. A prediction failed if the larger count exceeded 1.5 times the smaller before rounding. With firm matches, the largest error was a factor of 2.7. For random halves, 95% of errors were within a factor of about 1.6."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/henslowe-diary-herbert-licences-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Sources accessed 2026-12-23. W. W. Greg, ed., Henslowe’s Diary, part II (1908), catalogue of plays. Joseph Quincy Adams, ed., The Dramatic Records of Sir Henry Herbert (1917), pp. 24–31 and p. 112, note 5. David McInnis, “Lost Plays and Source Study” (2018), author’s copy, University of Melbourne. Additional sources include E. K. Chambers, The Elizabethan Stage, vol. IV (1923), appendix M, W. W. Greg, A List of English Plays (1900), and F. G. Fleay, A Biographical Chronicle of the English Drama (1891)."
 credit:

@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "We held nothing out for a blind test. We had seen all six African chart readings before excluding them from the scale calculation. At Mombasa and Barawa, both of Ibn Majid’s readings came close to the ports’ latitudes. Neither chart reading did. The study gave no overall score for the six."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -55,6 +55,23 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/mao-kun-map-001/comparison.csv", "rows": "row", "value": ["value", "comparison"]}
+    x_label: "Latitude (degrees)"
+    unit: "°"
+    line: {"at": 0, "label": "Equator"}
+    mark: [1, 3]
+    caption: "Negative numbers are south of the equator."
+    rows:
+      - "Mombasa? (the chart)"
+      - "Mombasa (Hawiya, verse 46)"
+      - "Barawa (the chart)"
+      - "Barawa (Hawiya, verse 34)"
+    series:
+      - label: "From the star height"
+        values: [3.5, -4.1, 5, 0.5]
+      - label: "Where the port is"
+        values: [-4, -4, 1.1, 1.1]
   table:
     columns:
     - "Port"
@@ -89,7 +106,9 @@ viewer_data:
     caption: "The marked rows show the chart’s Canopy readings. We treated Ibn Majid’s Guards as the same stars. These estimates allow for readings about 1.2° too low. The Pole Star check failed, although none of 2,000 shuffles matched the 17-port test."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/mao-kun-map-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "The analysis dated 2026-12-23 used Library of Congress scans of the last six pages of the Mao Kun map in the 1628 CE Wubei zhi (g7821rm.gct00058). It also used 順風相送 on Chinese Wikisource and online English translations of Ibn Majid’s Hawiya and Sufaliyya. Star positions came from F. van Leeuwen, Hipparcos, the New Reduction (2007), via VizieR. The English Wikipedia list of places depicted in the Mao Kun map supplied place names. Most latitudes came from individual Wikipedia articles. The analysis used memory for Minicoy and Laamu. The sources of the separate values for Ezhimala and Cape Guardafui are unclear."
 credit:

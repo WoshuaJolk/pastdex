@@ -27,7 +27,8 @@ discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
 viewer: comparison
 images:
-  cutout: null
+  cutout: "findings/assets/beham-prodigal-son-copy-001/print.webp"
+  cutout_label: "Cleveland Museum of Art 1925.43, CC0"
   figure: null
 coords:
   lat_deg: null

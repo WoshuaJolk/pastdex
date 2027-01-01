@@ -28,7 +28,8 @@ discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
 viewer: comparison
 images:
-  cutout: null
+  cutout: "findings/assets/indus-seal-inscriptions-001/example-seal.webp"
+  cutout_label: "An example seal. Cleveland Museum of Art 1973.160, CC0"
   figure: null
 coords:
   lat_deg: null

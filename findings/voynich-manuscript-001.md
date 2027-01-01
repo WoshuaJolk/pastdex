@@ -28,7 +28,8 @@ discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
 viewer: comparison
 images:
-  cutout: null
+  cutout: "findings/assets/voynich-manuscript-001/page-34r.webp"
+  cutout_label: "Page 34r. Beinecke Library, Yale"
   figure: null
 coords:
   lat_deg: null

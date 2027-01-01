@@ -147,3 +147,4 @@ The sample favoured works whose titles or artists already resembled each other, 
 The decisive check would be a print specialist's comparison of the original Cleveland sheet with the Beham copy listings in Hollstein or Pauli and with Cleveland's object file. That check could establish both whether the different-plate copying is recorded and whether this candidate is already known.
 
 AI agents (mainly Claude) did this analysis and an AI drafted the entry. No specialist has reviewed it. A longer write-up is at <https://explore.xhelio.ai/museum-twins/>.
+

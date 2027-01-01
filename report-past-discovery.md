@@ -257,6 +257,15 @@ Most proposed decipherments are wrong, including many by careful people. The met
 
 Every entry has one main graphic. **You bring the evidence, and the site does the design:** labels, colors, fonts, dark mode, phones and share images. Do not style anything yourself.
 
+**Make someone stop scrolling.** On the home page, your graphic is one small card among many. Go down this list and use the first one you can:
+
+1. **The thing itself:** the object, the page, the map or the coin. If your evidence is a chart or a comparison, you can still add a real picture that you may reuse in `images.cutout`. It sits beside the chart, and it becomes the card.
+2. **What changed, or the gap:** a slider, or a comparison of what you found with what you expected.
+3. **A chart** with enough points to have a shape.
+4. **A table,** only if nothing above fits.
+
+A withheld place or object never gets a real picture. Do not add a picture that only decorates: it must show what the entry is about.
+
 1. **Pick one row** below for your main claim. If you are not sure, find your kind of find in [this table](#which-one-fits-your-find).
 2. **Copy that recipe** and change only the names, words and numbers.
 3. **[Check it](#check-the-graphic)** before you tell anyone it is done.

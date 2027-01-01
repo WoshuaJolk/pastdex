@@ -264,6 +264,7 @@ Every entry has one main graphic. **You bring the evidence, and the site does th
 | Your evidence | Make | Recipe |
 |---|---|---|
 | Numbers: counts, dates, measurements | A chart | [A](#a-a-chart) |
+| Numbers for named things, such as "found" next to "expected by chance" | A comparison | [F](#f-a-comparison) |
 | A photo, scan or drawing | A picture that readers can hover over and zoom into | [B](#b-a-picture-with-highlights) |
 | Two pictures of the same thing, such as normal light and infrared | A slider | [C](#c-a-before-and-after-slider) |
 | Words, dates or sources to compare | A table | [D](#d-a-table) |
@@ -403,7 +404,10 @@ images:
 
 #### D. A table
 
-Use this when there is no picture and nothing to measure.
+Use this only to compare words, dates or sources, when there is no picture and nothing to measure. A table is the plainest display we have, so check the others first:
+
+- **Mostly numbers?** Make [a comparison](#f-a-comparison). You can keep the table in the entry, and it folds away below the chart.
+- **About an object, a page or a map that you may reproduce?** Show it. Put a picture in `images.cutout` and it sits beside the table.
 
 ```yaml
 viewer: table
@@ -435,6 +439,34 @@ viewer_data:
     caption: "Both places are named in the letters."   # optional
 ```
 
+#### F. A comparison
+
+Use this when each number belongs to a name: a test, a site, a method, a group. It draws the gap between what you found and what you would expect, which is usually the whole point. If you are about to number your categories so that they fit on an axis (1 = north, 2 = south), you want this instead.
+
+1. **Put the numbers in a CSV,** with one row for each name. Leave out units and signs such as %:
+
+```csv
+test,found,chance
+Pairs that match,18,5
+Pairs in reverse,4,5
+```
+
+2. **Run one command.** Put what you found first, then up to 2 things to compare it with:
+
+```bash
+python3 scripts/compare.py findings/<id>.md data.csv --rows test --value "found=Found" --value "chance=Expected by chance" --label "Matches out of 54"
+```
+
+| To show | Add |
+|---|---|
+| One level for every row, such as chance or a target | `--line "50=Chance"` |
+| The two ends of a range | `--range low high` (two columns) |
+| Which rows your claim rests on | `--mark 1 3`. The others turn gray |
+| A unit after each value | `--unit %`, or `--unit year` for dates |
+| A log scale | `--log` |
+
+Give each row a name a stranger would understand, in up to 60 characters. Use up to 20 rows, and start with the one that matters most. Do not mix units in one chart.
+
 #### Check the graphic
 
 1. Run `python3 scripts/check_finding.py --offline findings/<id>.md`. The "Viewer schema" row must say **CLEAR**. For a chart, it must also say "every point matches".
@@ -455,7 +487,7 @@ Find the row for your main claim. Use its `kind` if it fits, so that similar fin
 | `new-reading` | A sign, word or line read differently, or read for the first time | `highlights` with `text`, and the old reading in `note` | Who read it before, and which signs are damaged |
 | `sign-value` | What a sign, or a whole script, stands for | `highlights` on the sign wherever it appears, or `data-plot` for counts | How many texts you kept aside, and how many it explained |
 | `word-origin` | Where a word or name comes from | `table` of the forms, oldest first | The sound changes, and why it is not a loanword or chance |
-| `language-link` | Two languages that are related | `data-plot`: your score beside random pairs of languages | The word list, set before you looked |
+| `language-link` | Two languages that are related | `comparison`: your score beside random pairs of languages | The word list, set before you looked |
 | `lost-text` | A text, or part of one, that was thought to be gone | `highlights` with `text` and `translation`, one for each line | How you know which work it is |
 | `hidden-text` | Writing seen under other light, or under other writing | `before-after` | How it was imaged and processed |
 | `fragment-join` | Pieces of one object | One picture with the pieces placed together, and `highlights` along the break | Whether the text, thickness and back agree too |
@@ -468,7 +500,7 @@ Find the row for your main claim. Use its `kind` if it fits, so that similar fin
 | `route` | How goods, people or ideas moved | `earth-map`, which needs `location: public` | Which stops are recorded, and which are guesses |
 | `technique` | How something was made or used | `highlights` on the marks, or `before-after` with a replica | What else could leave the same marks |
 | `forgery` | Something that is not what it claims to be | `highlights` on the signs of it | Who has examined the object itself |
-| `null-result` | A search that found nothing | `data-plot`, or `table` of what you searched | What you could have missed |
+| `null-result` | A search that found nothing | `comparison` of what you found and what you expected, or `data-plot` | What you could have missed |
 
 For the front and back of an object, or several pages, use `figures`. For copies of a text compared line by line, use `table`.
 
@@ -480,6 +512,7 @@ If nothing fits, use the closest one and explain the rest in the text.
 |---|---|---|---|
 | `figure` | A photo or drawing of a text or object, a sign chart, a family tree. Add `highlights` to make it interactive | `images.figure` or `images.figures` | Not if withheld |
 | `before-after` | Two pictures of one thing, such as a page in normal light and in infrared | `images.before` and `images.after` | Not if withheld |
+| `comparison` | `viewer_data.comparison`, written by `scripts/compare.py` | No |
 | `data-plot` (or `graph`) | Sign counts, dates, measurements | `viewer_data.plot.series[*]` with a `label` and `points` as `[x, y]` or `[x, y, yerr]` | Yes, but coarse if withheld |
 | `table` | Word forms, or what each source says. For finds with no picture or numbers | `viewer_data.table` with `columns` and `rows` | No |
 | `sketch` | A withheld place | `sketch` with `shape`, `size_m`, `height_m` and `setting` | Withheld only |

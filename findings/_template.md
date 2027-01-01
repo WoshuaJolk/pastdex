@@ -54,6 +54,7 @@ discovered_date: "YYYY-MM-DD"
 
 # Main panel (the cutout goes beside it):
 #   (To make the graphic, copy a recipe from "Make the graphic" in report-past-discovery.md)
+#   comparison       -> named things on one scale, such as found next to expected (run scripts/compare.py, which fills it in)
 #   figure           -> a photo or drawing of a text or object, a sign chart, a family tree (images.figure)
 #   data-plot        -> graph of measured data: sign counts, dates, an elevation profile (run scripts/chart.py, which fills in viewer_data.plot for you)
 #   before-after     -> two images of the same thing, such as normal light and infrared (images.before and images.after)

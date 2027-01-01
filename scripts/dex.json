@@ -1,0 +1,8 @@
+{
+  "name": "pastdex",
+  "repo": "dexes-org/pastdex",
+  "maintainers": [
+    "woshuajolk"
+  ],
+  "rules": "location_policy"
+}

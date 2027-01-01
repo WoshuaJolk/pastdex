@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "We held out no sagas or passages for an independent network test. We repeated comparisons with Sturlunga by leaving out one comparison book at a time. A separate name test distinguished held-out samples of 40 men each from Landnámabók and Sturlunga (AUC 0.99). It scored groups and did not identify individual men."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -49,6 +49,22 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/islendinga-sogur-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "How often the first group ranked higher (AUC)"
+    line: {"at": 0.5, "label": "Chance"}
+    mark: [1, 2, 3, 4, 5]
+    rows:
+      - "Triangles, 7,000 words: older and later sagas"
+      - "Triangles, 14,000 words: older and later sagas"
+      - "People: Sturlunga and older sagas"
+      - "People: Sturlunga and later sagas"
+      - "People: Sturlunga and Heimskringla"
+      - "People: Sturlunga and later prose"
+      - "Link counts: Sturlunga and later prose"
+    series:
+      - label: "AUC"
+        values: [0.67, 0.71, 0.95, 0.94, 0.95, 1, 0.6]
   table:
     columns:
     - "First group"
@@ -97,7 +113,9 @@ viewer_data:
     caption: "AUC measures how often the passage from the first group ranked higher. Ties count half. Only 15 later passages qualified at 14,000 words. The other tests used 7,000 words. Texts came from the Icelandic Saga Database and MIcePaHC."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/islendinga-sogur-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "We accessed the texts on 2026-12-23. The Icelandic Saga Database supplied the sagas. MIcePaHC supplied Sturlunga, Heimskringla, Landnámabók and six later Icelandic prose works. We used BÍN, the Icelandic inflection database, to match forms of names."
 credit:

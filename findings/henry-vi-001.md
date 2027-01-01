@@ -24,7 +24,7 @@ exposes_living_people: false
 tested_on: "We claim no new reading. We held out five accepted collaborations while choosing the rules. They were Henry VIII, The Two Noble Kinsmen, Timon of Athens, Pericles and Titus Andronicus. The first count agreed with the usual division between writers in 49 of 53 decisions. It left most scenes in Pericles and Titus Andronicus undecided. We then tested all three Henry VI plays once with both counts. We cannot score those decisions for accuracy because the authorship of the scenes is disputed."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -49,6 +49,19 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/henry-vi-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Scenes flagged (%)"
+    unit: "%"
+    mark: [1, 3]
+    rows:
+      - "Henry VI, Part 1 (7 of 25)"
+      - "Henry VI, Part 2 (2 of 21)"
+      - "Henry VI, Part 3 (10 of 24)"
+      - "26 undisputed plays (4 of 449)"
+    series:
+      - label: "Scenes flagged"
+        values: [28, 9.5, 41.7, 0.9]
   table:
     columns:
     - "Play or group"
@@ -73,7 +86,9 @@ viewer_data:
     caption: "We tested scenes of at least 250 words. A flag means both counts favoured the five early playwrights as a group over Shakespeare. No undisputed play had more than one flag. With names shuffled, the first count performed near chance."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/henry-vi-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "On 2026-12-23 we used the Text Creation Partnership play texts and catalogue. PlayShakespeare supplied scene numbers and helped us match old spellings. The Renaissance Drama Corpus listed authors and play dates. For Henry VIII we drew on James Spedding’s scene assignments as listed by Petr Plecháč. For the other collaborations we used the Wikipedia articles listed below."
 credit:

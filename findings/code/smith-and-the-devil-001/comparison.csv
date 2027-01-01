@@ -1,0 +1,4 @@
+row,value,comparison,low,high
+Clustered on the tree,54,97,32,82
+Clustered and at least 50%,21,20,12,31
+Clustered and at least 87%,4,2,1,8

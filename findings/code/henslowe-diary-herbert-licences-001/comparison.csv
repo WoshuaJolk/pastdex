@@ -1,0 +1,7 @@
+row,value,comparison,comparison_2
+"Licences, from purchases",102,38,84
+"Licences, from performances",71,38,38
+"Performances, from purchases",89,62,136
+"Performances, from licences",33,62,62
+"Purchases, from performances",75,108,49
+"Purchases, from licences",40,108,49

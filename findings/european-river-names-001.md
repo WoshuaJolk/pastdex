@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "We held out no names for the exploratory comparison by length. We counted spelling matches only. We claim no readings or word origins."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -51,6 +51,16 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/european-river-names-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Rate on long rivers ÷ rate on short rivers"
+    mark: [1]
+    rows:
+      - "Six proposed Old European roots"
+      - "Median of 5,000 random lists"
+    series:
+      - label: "Ratio"
+        values: [2.19, 2.17]
   table:
     columns:
     - "Word beginnings"
@@ -66,7 +76,9 @@ viewer_data:
     caption: "For each list, we divided the match rate for long rivers by the rate for short streams in OpenStreetMap. We added half a match to each group before calculating rates to avoid division by zero. Random lists kept the same vowel and consonant patterns and ending rules."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/european-river-names-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "© OpenStreetMap contributors, named waterways from Geofabrik extracts dated 2026-12-23. GeoNames, stream and settlement names used on 2026-12-23. German Wikipedia contributors, Alteuropäische Hydronymie, consulted on 2026-12-23 for the roots and endings."
 credit:

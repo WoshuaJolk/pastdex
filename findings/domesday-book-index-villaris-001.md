@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "We held nothing out of the main comparison. A later test held out groups of nearby places in turn. It scored all 7,422 places by risk and reported no count of individual losses explained. For map alignment, we held out 3,756 places. Of these, 723 fell within 700 m of an atlas settlement before alignment and 1,297 after. About 15% of randomly shifted points were that close."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -53,6 +53,23 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/domesday-book-index-villaris-001/comparison.csv", "rows": "row", "value": ["value"], "range": ["low", "high"]}
+    x_label: "Odds ratio (1 = equal odds, bars: 99% range)"
+    line: {"at": 1, "label": "Equal odds"}
+    mark: [1, 2, 3]
+    rows:
+      - "Hull’s list, 1.8× the households"
+      - "Index Villaris, 1.8× the households"
+      - "19th-century atlas, 1.8× the households"
+      - "Hull’s list, heavy clay"
+      - "Index Villaris, heavy clay"
+      - "19th-century atlas, heavy clay"
+    series:
+      - label: "Odds ratio"
+        values: [0.48, 0.63, 0.68, 0.8, 1.09, 1.12]
+        low: [0.4, 0.57, 0.61, 0.55, 0.82, 0.87]
+        high: [0.56, 0.69, 0.74, 1.13, 1.42, 1.44]
   table:
     columns:
     - "Sign of possible loss"
@@ -75,7 +92,9 @@ viewer_data:
     caption: "The ratios compare odds after allowing for county and the other factors. A value of 1 means equal odds. Parentheses show 99% uncertainty ranges. All three clay ranges include 1. After we moved locations 40 km, about 9% of names still matched Index Villaris."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/domesday-book-index-villaris-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Data used on 2026-12-23. Open Domesday place index and household counts by J. J. N. Palmer and team, University of Hull. University of Hull, Beresford’s Lost Villages, Lost Villages map layer based on the 1968 gazetteer by Beresford and Hurst with updates. John Adams, Index Villaris (1680), digital edition by Stephen Gadd and Alexis Litvine, version 2.0.4, Zenodo 10660024. Roberts, Wrathmell and Lowerre, Atlas of Rural Settlement in England. Historic England settlement locations from 19th-century Ordnance Survey maps. British Geological Survey, Soil Parent Material Model, 1 km, V1. AWS open terrain tiles, Terrarium elevation data. Itiner-e Roman roads, Zenodo 17122148."
 credit:

@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "Nothing was held out. We tested all 170 selected diameters together."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -53,6 +53,24 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/barnatt-stone-circle-catalogue-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Simulations that matched or did better (%)"
+    unit: "%"
+    mark: [1, 2]
+    rows:
+      - "170 circles, yard (0.829 m)"
+      - "170 circles, double yard (1.658 m)"
+      - "170 circles, best fit (0.63 m)"
+      - "Thom’s 57 records, yard"
+      - "Thom’s 57 records, double yard"
+      - "Scotland, double yard (exploratory)"
+      - "England and Wales, double yard (exploratory)"
+      - "Longer width, yard (exploratory)"
+      - "Shorter width, yard (exploratory)"
+    series:
+      - label: "Simulations"
+        values: [38, 9, 12, 6.5, 6, 3, 44, 19, 4]
   table:
     columns:
     - "Sample"
@@ -92,7 +110,9 @@ viewer_data:
     caption: "Each percentage shows how often simulations without a shared unit matched or beat the observed fit. The highlighted tests each needed less than 2.5%. The search across lengths compared the best fit in each set and needed less than 5%."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/barnatt-stone-circle-catalogue-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "John Barnatt (1987), The Design and Distribution of Stone Circles in Britain, University of Sheffield PhD thesis, volume 2, Appendix 1, White Rose eTheses 14854. Victor Reijs and Thomas Gough (2024), Size of some UK based stone circles, DANS Data Station Archaeology, DOI 10.17026/AR/KNJACQ. Both consulted on 2026-12-23."
 credit:

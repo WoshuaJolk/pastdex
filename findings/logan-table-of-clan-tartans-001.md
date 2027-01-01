@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "Nothing was held out. The 11 checks used designs from the same 54 tartans we counted."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -51,6 +51,19 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/logan-table-of-clan-tartans-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Matches out of 54"
+    mark: [1, 4, 5]
+    rows:
+      - "As transcribed, 40% cutoff"
+      - "Shuffled, 40% cutoff, average"
+      - "Shuffled, 40% cutoff, highest"
+      - "As transcribed, 30% cutoff"
+      - "As transcribed, 50% cutoff"
+    series:
+      - label: "Matches"
+        values: [18, 0.935, 5, 16, 20]
   table:
     columns:
     - "Stripe order"
@@ -79,7 +92,9 @@ viewer_data:
     caption: "The cutoff is a share of the widest stripe in each design. We counted designs whose broad bands repeated blue, black, green and black. Each of 2,000 trials shuffled the stripes within each design before applying the 40% cutoff."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/logan-table-of-clan-tartans-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "James Logan, The Scottish Gael (1831), vol. 2, pp. 401–408, Table of Clan Tartans. We copied the colours and widths from Internet Archive scans on 2026-12-23. For context we read Peter Eslea MacDonald, The Cockburn Collection (2023), and D. W. Stewart, Old and Rare Scottish Tartans (1893), on 2026-12-23."
 credit:

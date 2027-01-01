@@ -24,7 +24,7 @@ exposes_living_people: false
 tested_on: "Nothing was held out to test the two-day rule. In a separate check, the model left out each voyage year when estimating usual winds. It reached the destination on all 18 recorded Hōkūleʻa legs. Winds from other years matched travel times just as well."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -48,6 +48,18 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/samoa-southern-cook-islands-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Simulated canoes that made it (%)"
+    unit: "%"
+    mark: [2]
+    rows:
+      - "All days"
+      - "First signal each season"
+      - "All days with a signal"
+    series:
+      - label: "Success rate"
+        values: [56, 60, 72]
   table:
     columns:
     - "November to April departures"
@@ -68,7 +80,9 @@ viewer_data:
     caption: "The first signal counts once per season (ending 1960 to 2021). Other rows use all available November to April days. One spell can give several signals. With other years’ winds, the gap between all signal days and all days fell from 16 to about 4 percentage points."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/samoa-southern-cook-islands-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Copernicus ERA5 surface winds via WeatherBench2, 1959 to 2022. Contains modified Copernicus Climate Change Service information. NOAA Global Drifter Program monthly mean surface currents, Laurindo, Mariano and Lumpkin (2017). We accessed both datasets on 2026-12-23. We estimated canoe speeds using the Polynesian Voyaging Society’s Estimating the Speed of the Canoe. The separate check used Hōkūleʻa voyage records, including dates for 10 legs from Wikipedia."
 credit:

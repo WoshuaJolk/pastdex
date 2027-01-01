@@ -1,0 +1,4 @@
+row,value,comparison,comparison_2
+First 3 to 5 signs (main test),49,50,85
+Last 3 to 5 signs,53,50,85
+No further trimming,63,50,85

@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "We held out 116 hymns or hymn sections from Books 1, 8, 9 and 10, all outside the relevant family’s home book. We combined the scores by poet or group. The traditional family ranked first for 12 of 28, including 7 of the 19 with no hymn in their home book. We claim no new reading."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -55,6 +55,22 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/rigveda-hymns-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Poets or groups"
+    line: {"at": 4, "label": "Expected by guessing"}
+    mark: [1]
+    rows:
+      - "Own family ranked 1st (closest)"
+      - "2nd"
+      - "3rd"
+      - "4th"
+      - "5th"
+      - "6th"
+      - "7th (least similar)"
+    series:
+      - label: "Found"
+        values: [12, 6, 2, 2, 2, 3, 1]
   table:
     columns:
     - "Traditional family’s rank"
@@ -87,7 +103,9 @@ viewer_data:
     caption: "We ranked seven families by shared phrases in VedaWeb. We inferred family ties from Sanskrit Wikisource credits. Each poet or group counts once. The planned test measured average similarity. It was inconclusive after we removed partly repeated lines."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/rigveda-hymns-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "VedaWeb Rigveda edition (2020), accessed 2026-12-23. We used University of Zurich word annotations, metrical text, hymn addressees and verse classifications. Poet credits came from the December 2026 Sanskrit Wikisource dump."
 credit:

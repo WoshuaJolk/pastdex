@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "Nothing was held out. We saw the translation and the board descriptions before choosing the test. We claim no new reading of the tablet."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -52,6 +52,17 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/royal-game-of-ur-rules-tablet-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Records with no listed mark at any start (of 39)"
+    mark: [1, 2]
+    rows:
+      - "From the wide end, Finkel’s path"
+      - "From the wide end, three other paths"
+      - "From the tail, four paths"
+    series:
+      - label: "Records"
+        values: [38, 39, 9]
   table:
     columns:
     - "Path or check"
@@ -80,7 +91,9 @@ viewer_data:
     caption: "We checked starts 5, 6, 7 and 10 against marks in 39 Digital Ludeme Project records. Some may describe the same board. The chance and control tests use the usual marks. The control also requires a mark after the last start."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/royal-game-of-ur-rules-tablet-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Irving L. Finkel (2007), “On the Rules for the Royal Game of Ur”, in Ancient Board Games in Perspective, pp. 16–32. See BM 33333B, reverse lines 10, 17, 21, 24 and 29, and the path in Fig. 3.5. Digital Ludeme Project, Ludii Portal, 20 Squares board evidence, accessed 2026-12-23."
 credit:

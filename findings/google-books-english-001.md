@@ -26,7 +26,7 @@ exposes_living_people: false
 tested_on: "No reading is claimed. We held out the 2010s outcomes for 38,492 English words in Google Books. Of the 3,232 words that faded, the forecast placed 291 in its top 500. It ranked the fading word higher in 88% of pairs with one fading word and one that did not fade."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -50,6 +50,20 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/google-books-english-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "Words that faded by the 2010s (%)"
+    unit: "%"
+    mark: [1, 5]
+    rows:
+      - "Most spread out"
+      - "Somewhat spread out"
+      - "Middle fifth"
+      - "Somewhat clustered"
+      - "Most clustered"
+    series:
+      - label: "Share"
+        values: [1.3, 2, 4.8, 11.3, 22.6]
   table:
     columns:
     - "Spread across books by 1990"
@@ -71,7 +85,9 @@ viewer_data:
     caption: "Each row covers about a fifth of 38,492 words, grouped after allowing for frequency. A separate forecast ranked the fading word higher in 88% of pairs where only one faded. Frequency, trend and fiction use gave 81%. Random guessing would get half right."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/google-books-english-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Google Books Ngram v3 (20200217), single-word counts for English, English fiction and British English, 1800 to 2019. Webster’s 1913 dictionary via the GNU Collaborative International Dictionary of English 0.54. English Wiktionary entries via Kaikki. HistWords data on word meanings from Hamilton and colleagues (2016). We accessed these sources on 2026-12-23."
 credit:

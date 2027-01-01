@@ -27,7 +27,7 @@ exposes_living_people: false
 tested_on: "Nothing was held out in advance. After seeing the results, we compared halves of the records and checked an extra station. There too, a wet 8 September was linked to more rain in both halves."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -52,6 +52,18 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/swainson-weather-folk-lore-001/comparison.csv", "rows": "row", "value": ["value"]}
+    x_label: "How many other dates the named day beat (%)"
+    unit: "%"
+    line: {"at": 50, "label": "Chance"}
+    mark: [1]
+    rows:
+      - "46 forecasts tied to one day, average"
+      - "St Swithin, England (15 July)"
+    series:
+      - label: "Beat"
+        values: [51, 30]
   table:
     columns:
     - "Test"
@@ -81,7 +93,9 @@ viewer_data:
     caption: "The first two rows compare all 365 dates in each forecast’s region. The last two show the only candidates to pass the stricter test. For these rows we counted wet days from day 8 to the end of the forecast using NOAA station records."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/swainson-weather-folk-lore-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Charles Swainson, A Handbook of Weather Folk-Lore (1873), digitised text from the Internet Archive. NOAA GHCN-Daily station records. Daily sunshine records from Deutscher Wetterdienst for the German Candlemas test. All accessed on 2026-12-23."
 credit:

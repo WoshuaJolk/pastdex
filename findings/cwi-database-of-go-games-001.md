@@ -24,7 +24,7 @@ exposes_living_people: false
 tested_on: "No games were held out in advance for scoring. The retest used 12 positions per move from games unused in that move’s first test. Of the 14 initial successes among the 74 moves, 12 passed again. Across the wider list, 43 of 65 passed again."
 discoverer: "Zesen Huang (@huangzesen)"
 discovered_date: "2026-12-23"
-viewer: "table"
+viewer: comparison
 images:
   cutout: null
   figure: null
@@ -48,6 +48,20 @@ summary_rows:
 - label: "Specialist review"
   value: "None yet"
 viewer_data:
+  comparison:
+    made_from: {"file": "findings/code/cwi-database-of-go-games-001/comparison.csv", "rows": "row", "value": ["value", "comparison"]}
+    x_label: "Moves that passed (%)"
+    unit: "%"
+    mark: [1]
+    rows:
+      - "Nearly forgotten (14 of 74, then 12 of 14)"
+      - "Wider list (65 of 228, then 43 of 65)"
+      - "Random empty spots (0 of 228, then 0 of 125)"
+    series:
+      - label: "First test"
+        values: [18.9, 28.5, 0]
+      - label: "Retest"
+        values: [85.7, 66.2, 0]
   table:
     columns:
     - "Moves"
@@ -68,7 +82,9 @@ viewer_data:
     caption: "Both tests used positions from CWI’s 1950–2015 games. We retested all 74 moves and all other moves that passed. The first two rows show how many initial successes passed again. The last row covers every case in each round."
 reproduce:
   command: null
-  files: []
+  files:
+    - path: findings/code/cwi-database-of-go-games-001/comparison.csv
+      label: The numbers in the chart
   repo: null
   data_inputs: "Database of Go games, public collection hosted by CWI, downloaded 2026-12-23. KataGo 1.19.0 with the KataGo training network b28c512nbt-s9974176512-d5063665568."
 credit:
